@@ -1,0 +1,722 @@
+---
+type: community
+cohesion: 0.01
+members: 685
+---
+
+# Community 4
+
+**Cohesion:** 0.01 - loosely connected
+**Members:** 685 nodes
+
+## Members
+- [[.__del__()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/base.py
+- [[.__init__()_215]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/base.py
+- [[.__init__()_214]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/base.py
+- [[.__init__()_218]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/daytona.py
+- [[.__init__()_220]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/docker.py
+- [[.__init__()_219]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/file_sync.py
+- [[.__init__()_212]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/local.py
+- [[.__init__()_217]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/managed_modal.py
+- [[.__init__()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/mini_swe_runner.py
+- [[.__init__()_221]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/modal.py
+- [[.__init__()_222]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/modal.py
+- [[.__init__()_213]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/singularity.py
+- [[.__init__()_216]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/ssh.py
+- [[.__init__()_123]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_base_environment.py
+- [[._before_execute()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/base.py
+- [[._before_execute()_3]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/daytona.py
+- [[._before_execute()_4]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/modal.py
+- [[._before_execute()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/modal_utils.py
+- [[._before_execute()_2]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/ssh.py
+- [[._build_init_env_args()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/docker.py
+- [[._build_ssh_command()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/ssh.py
+- [[._cancel_exec()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/managed_modal.py
+- [[._cancel_modal_exec()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/managed_modal.py
+- [[._cleanup_env()]] - code - /home/tsukii0607/.hermes/hermes-agent/mini_swe_runner.py
+- [[._convert_to_hermes_format()]] - code - /home/tsukii0607/.hermes/hermes-agent/mini_swe_runner.py
+- [[._create_env()]] - code - /home/tsukii0607/.hermes/hermes-agent/mini_swe_runner.py
+- [[._create_sandbox()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/managed_modal.py
+- [[._daytona_bulk_upload()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/daytona.py
+- [[._daytona_delete()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/daytona.py
+- [[._daytona_upload()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/daytona.py
+- [[._detect_remote_home()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/ssh.py
+- [[._ensure_remote_dirs()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/ssh.py
+- [[._ensure_sandbox_ready()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/daytona.py
+- [[._error_result()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/modal_utils.py
+- [[._establish_connection()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/ssh.py
+- [[._execute_command()]] - code - /home/tsukii0607/.hermes/hermes-agent/mini_swe_runner.py
+- [[._extract_cwd_from_output()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/base.py
+- [[._format_tools_for_system_message()]] - code - /home/tsukii0607/.hermes/hermes-agent/mini_swe_runner.py
+- [[._get_resources_kwargs()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_daytona_environment.py
+- [[._guard_unsupported_credential_passthrough()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/managed_modal.py
+- [[._kill_process()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/base.py
+- [[._kill_process()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/local.py
+- [[._modal_delete()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/modal.py
+- [[._modal_upload()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/modal.py
+- [[._poll_modal_exec()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/managed_modal.py
+- [[._prepare_command()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/base.py
+- [[._prepare_modal_exec()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/modal_utils.py
+- [[._process_message_background()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[._request()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/managed_modal.py
+- [[._result()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/modal_utils.py
+- [[._run_bash()_3]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/base.py
+- [[._run_bash()_5]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/daytona.py
+- [[._run_bash()_6]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/docker.py
+- [[._run_bash()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/local.py
+- [[._run_bash()_7]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/modal.py
+- [[._run_bash()_2]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/singularity.py
+- [[._run_bash()_4]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/ssh.py
+- [[._run_bash()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_base_environment.py
+- [[._run_loop()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/modal.py
+- [[._scp_upload()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/ssh.py
+- [[._send_with_retry()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[._ssh_delete()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/ssh.py
+- [[._start_instance()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/singularity.py
+- [[._start_modal_exec()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/managed_modal.py
+- [[._timeout_result_for_modal()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/managed_modal.py
+- [[._timeout_result_for_modal()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/modal_utils.py
+- [[._update_cwd()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/base.py
+- [[._update_cwd()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/local.py
+- [[._wait_for_process()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/base.py
+- [[._wrap_command()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/base.py
+- [[.cleanup()_7]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/daytona.py
+- [[.cleanup()_8]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/docker.py
+- [[.cleanup()_3]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/local.py
+- [[.cleanup()_6]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/managed_modal.py
+- [[.cleanup()_9]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/modal.py
+- [[.cleanup()_4]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/singularity.py
+- [[.cleanup()_5]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/ssh.py
+- [[.cleanup()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_base_environment.py
+- [[.execute()_2]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/base.py
+- [[.execute()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/modal_utils.py
+- [[.get_temp_dir()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/base.py
+- [[.get_temp_dir()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/local.py
+- [[.handle_message()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[.init_session()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/base.py
+- [[.kill()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/base.py
+- [[.kill()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/base.py
+- [[.play_tts()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[.poll()_2]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/base.py
+- [[.poll()_3]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/base.py
+- [[.run_batch()]] - code - /home/tsukii0607/.hermes/hermes-agent/mini_swe_runner.py
+- [[.run_coroutine()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/modal.py
+- [[.run_task()]] - code - /home/tsukii0607/.hermes/hermes-agent/mini_swe_runner.py
+- [[.send_animation()_3]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[.send_document()_6]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[.send_image()_6]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[.send_image_file()_6]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[.send_video()_6]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[.send_voice()_6]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[.start()_10]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/modal.py
+- [[.stop()_8]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/base.py
+- [[.stop()_9]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/modal.py
+- [[.sync()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/file_sync.py
+- [[.test_all_common_host_prefixes_caught()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_modal_sandbox_fixes.py
+- [[.test_all_tools_skipped_when_interrupted()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_interrupt.py
+- [[.test_base_flags()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_ssh_environment.py
+- [[.test_basic_command()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_daytona_environment.py
+- [[.test_basic_shape()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_base_environment.py
+- [[.test_blocked_vars_are_stripped()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_local_env_blocklist.py
+- [[.test_both_attempts_fail()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_daytona_environment.py
+- [[.test_bulk_upload_rollback_on_failure()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_sync.py
+- [[.test_bulk_upload_used_when_provided()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_sync.py
+- [[.test_cd_failure_exit_126()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_base_environment.py
+- [[.test_changed_file_re_uploaded()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_sync.py
+- [[.test_cleanup_idempotent()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_daytona_environment.py
+- [[.test_cleanup_swallows_errors()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_daytona_environment.py
+- [[.test_cli_interrupt_queue_drain()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_interrupt.py
+- [[.test_create_environment_passes_docker_host_cwd_and_flag()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_modal_sandbox_fixes.py
+- [[.test_custom_cwd_in_command_wrapper()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_daytona_environment.py
+- [[.test_custom_port()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_ssh_environment.py
+- [[.test_cwd_persists()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_ssh_environment.py
+- [[.test_daytona_error_triggers_retry()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_daytona_environment.py
+- [[.test_default_cwd_is_root()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_modal_sandbox_fixes.py
+- [[.test_default_cwd_resolves_home()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_daytona_environment.py
+- [[.test_delete_failure_rolls_back()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_sync.py
+- [[.test_disk_converted_to_gib()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_daytona_environment.py
+- [[.test_docker_default_cwd_maps_current_directory_when_enabled()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_modal_sandbox_fixes.py
+- [[.test_echo()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_ssh_environment.py
+- [[.test_echo()_2]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_ssh_environment.py
+- [[.test_echo_latency()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_sync_perf.py
+- [[.test_echo_latency()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_sync_perf.py
+- [[.test_empty_file_list()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_sync.py
+- [[.test_empty_home_keeps_default_cwd()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_daytona_environment.py
+- [[.test_ensure_ssh_available_raises_clear_error_when_missing()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_ssh_environment.py
+- [[.test_env_var_forces_sync()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_sync.py
+- [[.test_env_var_persists()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_ssh_environment.py
+- [[.test_ephemeral_disk_skipped_when_unsupported()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_modal_sandbox_fixes.py
+- [[.test_exit_code()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_ssh_environment.py
+- [[.test_exit_code()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_ssh_environment.py
+- [[.test_explicit_cwd_not_overridden()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_daytona_environment.py
+- [[.test_extra_auth_vars_covered()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_local_env_blocklist.py
+- [[.test_fallback_to_upload_fn_when_no_bulk()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_sync.py
+- [[.test_falls_back_to_tempfile_when_tmp_missing()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_local_tempdir.py
+- [[.test_file_disappears_between_list_and_upload()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_sync.py
+- [[.test_force_bypasses_rate_limit()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_sync.py
+- [[.test_force_prefix_overrides_os_environ_block()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_local_env_blocklist.py
+- [[.test_force_prefix_passes_blocked_var()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_local_env_blocklist.py
+- [[.test_gateway_pending_messages_append()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_interrupt.py
+- [[.test_gateway_runtime_vars_are_in_blocklist()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_local_env_blocklist.py
+- [[.test_happy_path()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_base_environment.py
+- [[.test_heredoc_format()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_base_environment.py
+- [[.test_home_detection_failure_keeps_default_cwd()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_daytona_environment.py
+- [[.test_home_path_replaced_for_modal()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_modal_sandbox_fixes.py
+- [[.test_interrupt_stops_sandbox_and_returns_130()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_daytona_environment.py
+- [[.test_issue_1002_offenders()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_local_env_blocklist.py
+- [[.test_key_path()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_ssh_environment.py
+- [[.test_large_output()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_ssh_environment.py
+- [[.test_local_backend_uses_getcwd()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_modal_sandbox_fixes.py
+- [[.test_login_flag_when_snapshot_not_ready()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_base_environment.py
+- [[.test_make_run_env_appends_homebrew_on_minimal_path()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_local_env_blocklist.py
+- [[.test_make_run_env_does_not_duplicate_on_full_path()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_local_env_blocklist.py
+- [[.test_marker_contains_session_id()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_base_environment.py
+- [[.test_marker_in_command_output()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_base_environment.py
+- [[.test_memory_converted_to_gib()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_daytona_environment.py
+- [[.test_missing_marker()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_base_environment.py
+- [[.test_modal_environment_creates_image_with_setup_commands()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_modal_sandbox_fixes.py
+- [[.test_modal_environment_uses_native_sdk()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_modal_sandbox_fixes.py
+- [[.test_multiline_output()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_ssh_environment.py
+- [[.test_new_file_detected()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_sync.py
+- [[.test_no_delete_when_no_removals()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_sync.py
+- [[.test_no_restart_when_running()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_daytona_environment.py
+- [[.test_no_snapshot_skips_source()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_base_environment.py
+- [[.test_no_sync_within_interval()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_sync_perf.py
+- [[.test_non_persistent_cleanup_deletes_sandbox()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_daytona_environment.py
+- [[.test_non_persistent_skips_lookup()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_daytona_environment.py
+- [[.test_non_registry_provider_vars_are_in_blocklist()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_local_env_blocklist.py
+- [[.test_non_registry_provider_vars_are_stripped()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_local_env_blocklist.py
+- [[.test_nonzero_exit_code()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_daytona_environment.py
+- [[.test_optional_tool_and_messaging_vars_are_in_blocklist()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_local_env_blocklist.py
+- [[.test_output_cleaned()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_base_environment.py
+- [[.test_persistent_cleanup_stops_sandbox()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_daytona_environment.py
+- [[.test_persistent_creates_new_when_none_found()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_daytona_environment.py
+- [[.test_persistent_resumes_legacy_via_list()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_daytona_environment.py
+- [[.test_persistent_resumes_via_get()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_daytona_environment.py
+- [[.test_prefers_backend_env_tmpdir_override()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_local_tempdir.py
+- [[.test_registry_derived_vars_are_stripped()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_local_env_blocklist.py
+- [[.test_registry_vars_are_in_blocklist()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_local_env_blocklist.py
+- [[.test_removed_file_triggers_delete()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_sync.py
+- [[.test_restarts_stopped_sandbox()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_daytona_environment.py
+- [[.test_safe_vars_are_preserved()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_local_env_blocklist.py
+- [[.test_sane_path_includes_homebrew_bin()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_local_env_blocklist.py
+- [[.test_sane_path_includes_homebrew_sbin()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_local_env_blocklist.py
+- [[.test_sdk_timeout_passed_to_exec()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_daytona_environment.py
+- [[.test_self_env_blocked_vars_also_stripped()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_local_env_blocklist.py
+- [[.test_set_and_check()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_interrupt.py
+- [[.test_single_quote_escaping()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_base_environment.py
+- [[.test_small_values_clamped_to_1()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_daytona_environment.py
+- [[.test_snapshot_ready_false_on_failure()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_base_environment.py
+- [[.test_ssh_environment_checks_availability_before_connect()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_ssh_environment.py
+- [[.test_ssh_environment_connects_when_ssh_exists()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_ssh_environment.py
+- [[.test_ssh_persistent_default_true()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_ssh_environment.py
+- [[.test_ssh_persistent_explicit_false()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_ssh_environment.py
+- [[.test_ssh_persistent_explicit_true()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_ssh_environment.py
+- [[.test_ssh_persistent_respects_config()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_ssh_environment.py
+- [[.test_ssh_preserves_home_paths()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_modal_sandbox_fixes.py
+- [[.test_state_does_not_persist()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_ssh_environment.py
+- [[.test_stderr()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_ssh_environment.py
+- [[.test_stdin_data_wraps_heredoc()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_daytona_environment.py
+- [[.test_sync_overhead_after_interval()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_sync_perf.py
+- [[.test_sync_skipped_within_interval()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_sync.py
+- [[.test_terminal_and_file_toolsets_resolve_all_tools()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_modal_sandbox_fixes.py
+- [[.test_terminal_tool_present()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_modal_sandbox_fixes.py
+- [[.test_thread_safety()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_interrupt.py
+- [[.test_tilde_cwd_resolves_home()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_daytona_environment.py
+- [[.test_tilde_not_quoted()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_base_environment.py
+- [[.test_timeout_includes_partial_output()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_terminal_timeout_output.py
+- [[.test_timeout_returns_exit_code_124()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_daytona_environment.py
+- [[.test_timeout_then_recovery()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_ssh_environment.py
+- [[.test_timeout_with_no_output()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_terminal_timeout_output.py
+- [[.test_tool_and_gateway_vars_are_stripped()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_local_env_blocklist.py
+- [[.test_unchanged_files_not_re_uploaded()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_sync.py
+- [[.test_unique_delimiter_each_call()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_base_environment.py
+- [[.test_unique_per_instance()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_base_environment.py
+- [[.test_upload_failure_rolls_back()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_sync.py
+- [[.test_user_host_suffix()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_ssh_environment.py
+- [[.test_users_path_maps_to_workspace_for_docker_when_enabled()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_modal_sandbox_fixes.py
+- [[.test_users_path_replaced_for_docker_by_default()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_modal_sandbox_fixes.py
+- [[.test_uses_os_tmpdir_for_session_artifacts()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_local_tempdir.py
+- [[.test_windows_path_replaced_for_modal()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_modal_sandbox_fixes.py
+- [[.wait()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/base.py
+- [[.wait()_2]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/base.py
+- [[A command that prints then sleeps past the deadline should         return both t]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_terminal_timeout_output.py
+- [[A command that produces nothing before timeout should still         return a cle]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_terminal_timeout_output.py
+- [[A process that traps SIGTERM should be SIGKILL'd after 1s grace.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_interrupt.py
+- [[Adapter for SDK backends (Modal, Daytona) that have no real subprocess.      Wra]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/environments/base.py
+- [[Agent runner that uses Hermes-Agent's built-in execution environments     and ou]] - rationale - /home/tsukii0607/.hermes/hermes-agent/mini_swe_runner.py
+- [[Alias for cleanup (compat with older callers).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/environments/base.py
+- [[Append stdin as a shell heredoc for transports without stdin piping.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/environments/modal_utils.py
+- [[Background thread with its own event loop for async-safe Modal calls.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/environments/modal.py
+- [[Background thread worker that periodically cleans up inactive environments.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/terminal_tool.py
+- [[Backward-compatible no-op after minisweagent_path.py removal.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/terminal_tool.py
+- [[BaseEnvironment_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/base.py
+- [[BaseEnvironment]] - code
+- [[BaseModalExecutionEnvironment_1]] - code
+- [[BaseModalExecutionEnvironment]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/modal_utils.py
+- [[Batch-delete remote files in one SSH call.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/environments/ssh.py
+- [[Batch-delete remote files via SDK exec.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/environments/daytona.py
+- [[Batch-delete remote files via exec.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/environments/modal.py
+- [[Begin a transport-specific exec.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/environments/modal_utils.py
+- [[Best-effort check that the docker CLI is available before use.      Reuses ``fin]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/environments/docker.py
+- [[Blocked vars in self.env are stripped; non-blocked vars pass through.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_local_env_blocklist.py
+- [[Blocklist includes the main offenders from issue 1002.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_local_env_blocklist.py
+- [[Build -e KEY=VALUE args for injecting host env vars into init_session.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/environments/docker.py
+- [[Build a run environment with a sane PATH and provider-var stripping.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/environments/local.py
+- [[Build a shell ``rm -f`` command for a batch of remote paths.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/environments/file_sync.py
+- [[Build the full bash script that sources snapshot, cd's, runs command,         re]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/environments/base.py
+- [[Bulk upload failure rolls back synced state so next sync retries.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_sync.py
+- [[CWD is handled by _wrap_command() in the command string, not as a kwarg.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_daytona_environment.py
+- [[Callers can opt in to passing a blocked var via _HERMES_FORCE_ prefix.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_local_env_blocklist.py
+- [[Cancel or terminate the active transport exec.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/environments/modal_utils.py
+- [[Capture login shell environment into a snapshot file.          Called once after]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/environments/base.py
+- [[Check for sudo failure and add helpful message for messaging contexts.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/terminal_tool.py
+- [[Check if Docker's storage driver supports --storage-opt size=.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/environments/docker.py
+- [[Check if all requirements for the terminal tool are met.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/terminal_tool.py
+- [[Check if total disk usage exceeds warning threshold.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/terminal_tool.py
+- [[Clean up ALL active environments. Use with caution.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/terminal_tool.py
+- [[Clean up environments that have been inactive for longer than lifetime_seconds.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/terminal_tool.py
+- [[Cleanup the execution environment.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/mini_swe_runner.py
+- [[Clear environment overrides for a task after rollout completes.      Called duri]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/terminal_tool.py
+- [[Common interface and unified execution flow for all Hermes backends.      Subcla]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/environments/base.py
+- [[Concrete subclass for testing base class methods.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_base_environment.py
+- [[Container backends should default to root, not ~.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_modal_sandbox_fixes.py
+- [[Convert internal message format to Hermes trajectory format.                  Th]] - rationale - /home/tsukii0607/.hermes/hermes-agent/mini_swe_runner.py
+- [[Convert registry references or snapshot ids into Modal image objects.      Inclu]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/environments/modal.py
+- [[Create a FileSyncManager with test callbacks.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_sync.py
+- [[Create a few temp files to use as sync sources.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_sync.py
+- [[Create an execution environment for sandboxed command execution.          Args]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/terminal_tool.py
+- [[Create an execution environment using Hermes-Agent's built-in backends.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/mini_swe_runner.py
+- [[Create base ~.hermes directory tree on remote in one SSH call.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/environments/ssh.py
+- [[Create the execution environment.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/mini_swe_runner.py
+- [[Daytona cloud execution environment.  Uses the Daytona Python SDK to run command]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/environments/daytona.py
+- [[Daytona cloud sandbox execution backend.      Spawn-per-call via _ThreadedProces]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/environments/daytona.py
+- [[DaytonaEnvironment]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/daytona.py
+- [[DaytonaError surfaces directly as rc=1 (retry logic was removed).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_daytona_environment.py
+- [[Delegate to consolidated guard (tirith + dangerous cmd) with CLI callback.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/terminal_tool.py
+- [[Derive the blocklist from provider, tool, and gateway config.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/environments/local.py
+- [[Detect the remote user's home directory.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/environments/ssh.py
+- [[Docker execution environment for sandboxed command execution.  Security hardened]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/environments/docker.py
+- [[Docker host cwd and mount flag should reach DockerEnvironment.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_modal_sandbox_fixes.py
+- [[Docker should keep host paths out of the sandbox unless explicitly enabled.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_modal_sandbox_fixes.py
+- [[Docker should map the host cwd into workspace only when explicitly enabled.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_modal_sandbox_fixes.py
+- [[Docker should use workspace when cwd mounting is explicitly enabled.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_modal_sandbox_fixes.py
+- [[DockerEnvironment]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/docker.py
+- [[Duck type that every backend's _run_bash() must return.      subprocess.Popen sa]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/environments/base.py
+- [[Ensure sandbox is ready, then sync files via FileSyncManager.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/environments/daytona.py
+- [[Enumerate all files that should be synced to a remote environment.      Combines]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/environments/file_sync.py
+- [[Every api_key_env_var and base_url_env_var from PROVIDER_REGISTRY         must a]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_local_env_blocklist.py
+- [[Execute a command in the configured terminal environment.      Args         com]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/terminal_tool.py
+- [[Execute a command in the environment.                  Args             command]] - rationale - /home/tsukii0607/.hermes/hermes-agent/mini_swe_runner.py
+- [[Execute a command via LocalEnvironment with mocked Popen     and return the env]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_local_env_blocklist.py
+- [[Execute a command, return {output str, returncode int}.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/environments/base.py
+- [[Execution flow for the managed Modal transport (gateway-owned sandbox).      T]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/environments/modal_utils.py
+- [[Extra provider vars not in PROVIDER_REGISTRY must also be blocked.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_local_env_blocklist.py
+- [[Extract CWD from command output. Override for local file-based read.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/environments/base.py
+- [[Factory that creates a DaytonaEnvironment with a mocked SDK.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_daytona_environment.py
+- [[Fail fast with a clear error when the SSH client is unavailable.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/environments/ssh.py
+- [[Feed sudo via a shell pipe for transports without direct stdin piping.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/environments/modal_utils.py
+- [[File listed by get_files but deleted before _file_mtime_key reads it.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_sync.py
+- [[FileSyncManager]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/file_sync.py
+- [[Filter Hermes-managed secrets from a subprocess environment.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/environments/local.py
+- [[Find bash for command execution.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/environments/local.py
+- [[Force-prefix in self.env wins even when os.environ has the blocked var.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_local_env_blocklist.py
+- [[Format tool definitions for the system message.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/mini_swe_runner.py
+- [[Gateway-owned Modal sandbox with Hermes-compatible executecleanup.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/environments/managed_modal.py
+- [[Get information about currently active environments.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/terminal_tool.py
+- [[Get terminal environment configuration from environment variables.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/terminal_tool.py
+- [[Hardened Docker container execution with resource limits and persistence.      S]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/environments/docker.py
+- [[Hardened SingularityApptainer container with resource limits and persistence.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/environments/singularity.py
+- [[Hook called before each command execution.          Remote backends (SSH, Modal,]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/environments/base.py
+- [[Hook for backends that need pre-exec sync or validation.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/environments/modal_utils.py
+- [[If modal.Sandbox.create doesn't have ephemeral_disk param, skip it.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_modal_sandbox_fixes.py
+- [[If the marker appears in command output AND as the real marker,         rfind gr]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_base_environment.py
+- [[Initialize the Mini-SWE Runner.                  Args             model Model]] - rationale - /home/tsukii0607/.hermes/hermes-agent/mini_swe_runner.py
+- [[Kill the entire process group (all children).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/environments/local.py
+- [[Load a JSON file as a dict, returning ``{}`` on any error.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/environments/base.py
+- [[Load ~.hermes.env values without failing Docker command execution.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/environments/docker.py
+- [[Local backend should use os.getcwd(), not root.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_modal_sandbox_fixes.py
+- [[Local baseline — no file sync, no network. Sets the floor.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_sync_perf.py
+- [[Local execution environment — spawn-per-call with session snapshot.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/environments/local.py
+- [[LocalEnvironment]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/local.py
+- [[Locate the apptainer or singularity CLI binary.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/environments/singularity.py
+- [[Locate the docker CLI binary.      Checks ``shutil.which`` first (respects PATH)]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/environments/docker.py
+- [[Managed Modal does not sync or mount host credential files.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/environments/managed_modal.py
+- [[Managed Modal environment backed by tool-gateway.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/environments/managed_modal.py
+- [[ManagedModalEnvironment]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/managed_modal.py
+- [[Manually clean up a specific environment by task_id.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/terminal_tool.py
+- [[Measure sync cost when the rate-limit window has expired.          Sleep past th]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_sync_perf.py
+- [[MiniSWERunner]] - code - /home/tsukii0607/.hermes/hermes-agent/mini_swe_runner.py
+- [[Mock an interrupted agent and verify no tools execute.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_interrupt.py
+- [[Modal cloud execution environment using the native Modal SDK directly.  Uses ``S]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/environments/modal.py
+- [[Modal cloud execution via native Modal sandboxes.      Spawn-per-call via _Threa]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/environments/modal.py
+- [[ModalEnvironment]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/modal.py
+- [[ModalEnvironment default cwd should be root, not ~.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_modal_sandbox_fixes.py
+- [[ModalEnvironment should use Modal SDK directly, not swe-rex.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_modal_sandbox_fixes.py
+- [[ModalExecStart]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/modal_utils.py
+- [[Non-registry auth vars (ANTHROPIC_TOKEN, CLAUDE_CODE_OAUTH_TOKEN)         must a]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_local_env_blocklist.py
+- [[Normalized command data passed to a transport-specific exec runner.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/environments/modal_utils.py
+- [[OPENAI_BASE_URL and other provider vars must not appear in subprocess env.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_local_env_blocklist.py
+- [[Parse an environment variable with converter, raising a clear error on bad val]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/terminal_tool.py
+- [[Patch the daytona SDK so DaytonaEnvironment can be imported without it.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_daytona_environment.py
+- [[Per-backend env var overrides the global default.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_ssh_environment.py
+- [[Poll-based wait with interrupt checking and stdout draining.          Shared acr]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/environments/base.py
+- [[Preflight check resolve the executable and verify it responds.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/environments/singularity.py
+- [[PreparedModalExec]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/modal_utils.py
+- [[ProcessHandle]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/base.py
+- [[Prompt user for sudo password with timeout.          Returns the password if ent]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/terminal_tool.py
+- [[Protocol]] - code
+- [[Provide a mock daytona SDK module and return it for assertions.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_daytona_environment.py
+- [[Provider env vars loaded from ~.hermes.env must not leak.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_local_env_blocklist.py
+- [[Rapid sequential commands within 5s window — no sync at all.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_sync_perf.py
+- [[Read CWD from temp file (local-only, no round-trip needed).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/environments/local.py
+- [[Read one shell token, preserving quotesescapes, starting at start.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/terminal_tool.py
+- [[Register a callback for dangerous command approval prompts (used by CLI).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/terminal_tool.py
+- [[Register a callback for sudo password prompts (used by CLI).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/terminal_tool.py
+- [[Register environment overrides for a specific taskrollout.      Called by Atrop]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/terminal_tool.py
+- [[Reject workdir values that don't look like a filesystem path.      Uses an allow]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/terminal_tool.py
+- [[Release  terminate a cloud session by its provider session ID.          Returns]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/browser_providers/base.py
+- [[Reproducible perf benchmark for file sync overhead.  Measures actual env.execute]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_sync_perf.py
+- [[Resolve direct vs managed Modal backend selection.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/terminal_tool.py
+- [[Restart sandbox if it was stopped (e.g., by a previous interrupt).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/environments/daytona.py
+- [[Return True if the active environment for task_id is configured for     cross-tu]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/terminal_tool.py
+- [[Return True when token is a leading shell environment assignment.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/terminal_tool.py
+- [[Return True when PTY mode would break stdin-driven commands.      Some CLIs chan]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/terminal_tool.py
+- [[Return ``(mtime, size)`` for cache comparison, or ``None`` if unreadable.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/environments/base.py
+- [[Return a _ThreadedProcessHandle wrapping a blocking Daytona SDK call.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/environments/daytona.py
+- [[Return a _ThreadedProcessHandle wrapping an async Modal sandbox exec.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/environments/modal.py
+- [[Return a deduplicated list of valid environment variable names.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/environments/docker.py
+- [[Return a fake Popen constructor that records the env kwarg.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_local_env_blocklist.py
+- [[Return a final result dict when complete, else ``None``.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/environments/modal_utils.py
+- [[Return a get_files_fn that maps local files to remote paths.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_sync.py
+- [[Return a human-readable note when a non-zero exit code is non-erroneous.      Re]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/terminal_tool.py
+- [[Return a log-safe preview for possibly-invalid command values.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/terminal_tool.py
+- [[Return a shell-safe writable temp dir for local execution.          Termux does]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/environments/local.py
+- [[Return the active BaseEnvironment for task_id, or None.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/terminal_tool.py
+- [[Return the backend temp directory used for session artifacts.          Most sand]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/environments/base.py
+- [[Return the host-side root for all sandbox storage (Docker workspaces,     Singul]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/environments/base.py
+- [[Rewrite only real unquoted sudo command words, not plain text mentions.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/terminal_tool.py
+- [[Run command n times and return per-call wall-clock durations.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_sync_perf.py
+- [[Run SWE tasks with Hermes trajectory format output.          Args         task]] - rationale - /home/tsukii0607/.hermes/hermes-agent/mini_swe_runner.py
+- [[Run a single task and return the result with trajectory.                  Args]] - rationale - /home/tsukii0607/.hermes/hermes-agent/mini_swe_runner.py
+- [[Run a sync cycle upload changed files, delete removed files.          Rate-limi]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/environments/file_sync.py
+- [[Run commands directly on the host machine.      Spawn-per-call every execute()]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/environments/local.py
+- [[Run commands on a remote machine over SSH.      Spawn-per-call every execute()]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/environments/ssh.py
+- [[Run multiple tasks and save trajectories to a JSONL file.                  Args]] - rationale - /home/tsukii0607/.hermes/hermes-agent/mini_swe_runner.py
+- [[SDK native timeout is passed to sandbox.process.exec().]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_daytona_environment.py
+- [[SDK-level timeout surfaces as exit code 124 via _wait_for_process.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_daytona_environment.py
+- [[SSH backend should NOT replace home paths (they're valid remotely).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_modal_sandbox_fixes.py
+- [[SSH persistent defaults to True (via TERMINAL_PERSISTENT_SHELL).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_ssh_environment.py
+- [[SSH remote execution environment with ControlMaster connection persistence.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/environments/ssh.py
+- [[SSH with FileSyncManager — mtime skip should make sync ~0ms.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_sync_perf.py
+- [[SSHEnvironment]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/ssh.py
+- [[Sanity checks that the blocklist covers all known providers.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_local_env_blocklist.py
+- [[Sequential echo commands — measures per-command overhead including sync check.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_sync_perf.py
+- [[Set from one thread, check from another.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_interrupt.py
+- [[Shared Hermes-side execution flow for Modal transports.  This module deliberatel]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/environments/modal_utils.py
+- [[Shared file sync manager for remote execution backends.  Tracks local file chang]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/environments/file_sync.py
+- [[Simulate draining multiple messages from the interrupt queue.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_interrupt.py
+- [[Simulate gateway _pending_messages append logic.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_interrupt.py
+- [[SingularityApptainer persistent container environment.  Security-hardened with]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/environments/singularity.py
+- [[SingularityEnvironment]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/singularity.py
+- [[Snapshot the filesystem (if persistent) then stop the sandbox.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/environments/modal.py
+- [[Spawn a bash process inside the Docker container.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/environments/docker.py
+- [[Spawn a bash process inside the Singularity instance.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/environments/singularity.py
+- [[Spawn a bash process to run cmd_string.          Returns a ProcessHandle (subp]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/environments/base.py
+- [[Spawn a subprocess with standard stdoutstderrstdin setup.      If stdin_data]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/environments/base.py
+- [[Spawn an SSH process that runs bash on the remote host.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/environments/ssh.py
+- [[Standard env vars (PATH, HOME, USER) must still be passed through.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_local_env_blocklist.py
+- [[Start the background cleanup thread if not already running.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/terminal_tool.py
+- [[Stop and remove the container. Bind-mount dirs persist if persistent=True.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/environments/docker.py
+- [[Stop cleanup thread and shut down all remaining sandboxes on exit.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/terminal_tool.py
+- [[Stop the background cleanup thread.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/terminal_tool.py
+- [[Stop the instance. If persistent, the overlay dir survives.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/environments/singularity.py
+- [[Sync files to remote via FileSyncManager (rate-limited internally).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/environments/ssh.py
+- [[Sync files to sandbox via FileSyncManager (rate-limited internally).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/environments/modal.py
+- [[TERMINAL_CWD=homeuser... should be replaced with root for modal.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_modal_sandbox_fixes.py
+- [[TERMINAL_CWD=CUsers... should be replaced for modal.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_modal_sandbox_fixes.py
+- [[TERMINAL_PERSISTENT_SHELL=false disables SSH persistent by default.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_ssh_environment.py
+- [[Terminate a process. Subclasses may override for process-group kill.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/environments/base.py
+- [[Test that SIGTERM-resistant processes get SIGKILL'd.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_interrupt.py
+- [[TestBlocklistCoverage]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_local_env_blocklist.py
+- [[TestBuildSSHCommand]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_ssh_environment.py
+- [[TestBulkUpload]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_sync.py
+- [[TestCleanup]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_daytona_environment.py
+- [[TestCwdHandling]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_modal_sandbox_fixes.py
+- [[TestCwdMarker]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_base_environment.py
+- [[TestCwdResolution]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_daytona_environment.py
+- [[TestDeletion]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_sync.py
+- [[TestEdgeCases_7]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_sync.py
+- [[TestEmbedStdinHeredoc]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_base_environment.py
+- [[TestEnsureSandboxReady]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_daytona_environment.py
+- [[TestEnsurepipFix]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_modal_sandbox_fixes.py
+- [[TestEphemeralDiskCheck]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_modal_sandbox_fixes.py
+- [[TestExecute]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_daytona_environment.py
+- [[TestExtractCwdFromOutput]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_base_environment.py
+- [[TestForceEnvOptIn]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_local_env_blocklist.py
+- [[TestHostPrefixList]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_modal_sandbox_fixes.py
+- [[TestInitSessionFailure]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_base_environment.py
+- [[TestInterrupt_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_daytona_environment.py
+- [[TestInterruptModule]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_interrupt.py
+- [[TestLocalPerf]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_sync_perf.py
+- [[TestLocalTempDir]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_local_tempdir.py
+- [[TestMessageCombining]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_interrupt.py
+- [[TestModalEnvironmentDefaults]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_modal_sandbox_fixes.py
+- [[TestMtimeSkip]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_sync.py
+- [[TestOneShotSSH]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_ssh_environment.py
+- [[TestPersistence_2]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_daytona_environment.py
+- [[TestPersistentSSH]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_ssh_environment.py
+- [[TestPreToolCheck]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_interrupt.py
+- [[TestProviderEnvBlocklist]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_local_env_blocklist.py
+- [[TestRateLimiting_2]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_sync.py
+- [[TestResourceConversion]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_daytona_environment.py
+- [[TestRetryExhausted]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_daytona_environment.py
+- [[TestSIGKILLEscalation]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_interrupt.py
+- [[TestSSHPerf]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_sync_perf.py
+- [[TestSSHPreflight]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_ssh_environment.py
+- [[TestSanePathIncludesHomebrew]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_local_env_blocklist.py
+- [[TestTerminalToolConfig]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_ssh_environment.py
+- [[TestTimeoutPreservesPartialOutput]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_terminal_timeout_output.py
+- [[TestToolResolution]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_modal_sandbox_fixes.py
+- [[TestTransactionalRollback]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_sync.py
+- [[TestWrapCommand]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_base_environment.py
+- [[Tests for BaseEnvironment unified execution model.  Tests _wrap_command(), _extr]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_base_environment.py
+- [[Tests for FileSyncManager — mtime tracking, deletion detection, transactional ro]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_sync.py
+- [[Tests for Modal sandbox infrastructure fixes (TBLite baseline).  Covers the bugs]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_modal_sandbox_fixes.py
+- [[Tests for subprocess env sanitization in LocalEnvironment.  Verifies that Hermes]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_local_env_blocklist.py
+- [[Tests for the SSH remote execution environment backend.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_ssh_environment.py
+- [[Tests for the interrupt system.  Run with python -m pytest teststest_interrupt]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_interrupt.py
+- [[Tests for the optional bulk_upload_fn callback.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_sync.py
+- [[Tests for toolsinterrupt.py]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_interrupt.py
+- [[The host prefix check should catch Users, home, C, C.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_modal_sandbox_fixes.py
+- [[The terminal tool must be present (not silently dropped).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_modal_sandbox_fixes.py
+- [[Tool and gateway secretsconfig must not leak into subprocess env.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_local_env_blocklist.py
+- [[Toolmessaging vars from OPTIONAL_ENV_VARS should stay covered.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_local_env_blocklist.py
+- [[Tracks local file changes and syncs to a remote environment.      Backends insta]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/environments/file_sync.py
+- [[Transform sudo commands if SUDO_PASSWORD is available.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/environments/base.py
+- [[Transform sudo commands to use -S flag if SUDO_PASSWORD is available.      This]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/terminal_tool.py
+- [[Transport response after starting an exec.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/environments/modal_utils.py
+- [[Unit tests for the Daytona cloud sandbox environment backend.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_daytona_environment.py
+- [[Upload a single file via Daytona SDK.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/environments/daytona.py
+- [[Upload a single file via base64-over-exec.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/environments/modal.py
+- [[Upload a single file via scp over ControlMaster.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/environments/ssh.py
+- [[Upload many files in a single HTTP call via Daytona SDK.          Uses ``sandbox]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/environments/daytona.py
+- [[Validate and normalize a docker_env dict to {str str}.      Filters out entries]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/environments/docker.py
+- [[Vars from the provider registry (ANTHROPIC_TOKEN, ZAI_API_KEY, etc.)         mus]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_local_env_blocklist.py
+- [[Verify ModalEnvironment has correct defaults.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_modal_sandbox_fixes.py
+- [[Verify _SANE_PATH includes macOS Homebrew directories.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_local_env_blocklist.py
+- [[Verify ephemeral_disk is only passed when modal supports it.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_modal_sandbox_fixes.py
+- [[Verify get_tool_definitions returns all expected tools for eval.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_modal_sandbox_fixes.py
+- [[Verify host paths are sanitized for container backends.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_modal_sandbox_fixes.py
+- [[Verify multiple interrupt messages are joined.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_interrupt.py
+- [[Verify that _execute_tool_calls skips all tools when interrupted.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_interrupt.py
+- [[Verify that terminal command timeouts preserve partial output.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_terminal_timeout_output.py
+- [[Verify the host prefix list catches common host-only paths.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_modal_sandbox_fixes.py
+- [[Verify the pip fix is applied in the ModalEnvironment init.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_modal_sandbox_fixes.py
+- [[When PATH already has usrbin, _make_run_env should not append.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_local_env_blocklist.py
+- [[When PATH is minimal (no usrbin), _make_run_env should append         _SANE_PA]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_local_env_blocklist.py
+- [[When _snapshot_ready=False, execute() should pass login=True to _run_bash.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_base_environment.py
+- [[When a command times out, any output captured before the deadline     should be]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_terminal_timeout_output.py
+- [[When bulk_upload_fn is set, it's called instead of per-file upload_fn.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_sync.py
+- [[Without bulk_upload_fn, per-file upload_fn is used (backwards compat).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_sync.py
+- [[Write data as pretty-printed JSON to path.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/environments/base.py
+- [[_AsyncWorker]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/modal.py
+- [[_HERMES_FORCE_OPENAI_API_KEY in self.env should inject OPENAI_API_KEY.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_local_env_blocklist.py
+- [[_ManagedModalExecHandle]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/managed_modal.py
+- [[_TestableEnv]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_base_environment.py
+- [[_ThreadedProcessHandle]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/base.py
+- [[_atexit_cleanup()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/terminal_tool.py
+- [[_build_provider_env_blocklist()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/local.py
+- [[_cancel_modal_exec()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/modal_utils.py
+- [[_check_all_guards()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/terminal_tool.py
+- [[_check_disk_usage_warning()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/terminal_tool.py
+- [[_cleanup()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_ssh_environment.py
+- [[_cleanup_inactive_envs()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/terminal_tool.py
+- [[_cleanup_thread_worker()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/terminal_tool.py
+- [[_coerce_number()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/managed_modal.py
+- [[_command_requires_pipe_stdin()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/terminal_tool.py
+- [[_create_environment()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/terminal_tool.py
+- [[_cwd_marker()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/base.py
+- [[_delete_direct_snapshot()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/modal.py
+- [[_detect_macos_system_proxy()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[_direct_snapshot_key()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/modal.py
+- [[_embed_stdin_heredoc()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/base.py
+- [[_ensure_docker_available()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/docker.py
+- [[_ensure_singularity_available()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/singularity.py
+- [[_ensure_ssh_available()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/ssh.py
+- [[_file_mtime_key()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/base.py
+- [[_find_bash()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/local.py
+- [[_find_singularity_executable()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/singularity.py
+- [[_format_error()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/managed_modal.py
+- [[_get_apptainer_cache_dir()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/singularity.py
+- [[_get_env_config()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/terminal_tool.py
+- [[_get_human_delay()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[_get_modal_backend_state()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/terminal_tool.py
+- [[_get_or_build_sif()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/singularity.py
+- [[_get_scratch_dir()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/singularity.py
+- [[_get_snapshot_restore_candidate()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/modal.py
+- [[_handle_sudo_failure()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/terminal_tool.py
+- [[_handle_terminal()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/terminal_tool.py
+- [[_interpret_exit_code()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/terminal_tool.py
+- [[_is_animation_url()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[_is_retryable_error()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[_is_timeout_error()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[_load_hermes_env_vars()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/docker.py
+- [[_load_json_store()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/base.py
+- [[_load_snapshots()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/modal.py
+- [[_load_snapshots()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/singularity.py
+- [[_looks_like_env_assignment()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/terminal_tool.py
+- [[_looks_like_image()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[_make_exec_response()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_daytona_environment.py
+- [[_make_fake_popen()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_local_env_blocklist.py
+- [[_make_get_files()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_sync.py
+- [[_make_manager()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_sync.py
+- [[_make_run_env()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/local.py
+- [[_make_sandbox()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_daytona_environment.py
+- [[_merge_caption()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[_mock_connection()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_ssh_environment.py
+- [[_normalize_env_dict()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/docker.py
+- [[_normalize_forward_env_names()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/docker.py
+- [[_parse_env_var()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/terminal_tool.py
+- [[_patch_daytona_imports()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_daytona_environment.py
+- [[_pipe_stdin()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/base.py
+- [[_poll_modal_exec()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/modal_utils.py
+- [[_popen_bash()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/base.py
+- [[_prompt_for_sudo_password()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/terminal_tool.py
+- [[_read_shell_token()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/terminal_tool.py
+- [[_report()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_sync_perf.py
+- [[_request_timeout_env()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/managed_modal.py
+- [[_resolve_modal_image should create a modal.Image with pip fix.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_modal_sandbox_fixes.py
+- [[_resolve_modal_image()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/modal.py
+- [[_rewrite_real_sudo_invocations()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/terminal_tool.py
+- [[_run()_4]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_ssh_environment.py
+- [[_run_with_env()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_local_env_blocklist.py
+- [[_safe_command_preview()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/terminal_tool.py
+- [[_sanitize_subprocess_env()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/local.py
+- [[_save_json_store()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/base.py
+- [[_save_snapshots()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/modal.py
+- [[_save_snapshots()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/singularity.py
+- [[_setup()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_ssh_environment.py
+- [[_setup_ssh_env()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_ssh_environment.py
+- [[_ssrf_redirect_guard()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[_start_cleanup_thread()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/terminal_tool.py
+- [[_start_modal_exec()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/modal_utils.py
+- [[_stop_cleanup_thread()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/terminal_tool.py
+- [[_storage_opt_supported()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/docker.py
+- [[_store_direct_snapshot()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/modal.py
+- [[_time_executions()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_sync_perf.py
+- [[_transform_sudo_command()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/terminal_tool.py
+- [[_validate_workdir()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/terminal_tool.py
+- [[base.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/browser_providers/base.py
+- [[cache_audio_from_bytes()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[cache_audio_from_url()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[cache_document_from_bytes()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[cache_image_from_bytes()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[cache_image_from_url()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[check_terminal_requirements()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/terminal_tool.py
+- [[cleanup()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/base.py
+- [[cleanup_all_environments()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/terminal_tool.py
+- [[cleanup_document_cache()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[cleanup_image_cache()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[cleanup_vm()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/terminal_tool.py
+- [[clear_task_env_overrides()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/terminal_tool.py
+- [[close_session()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/browser_providers/base.py
+- [[connect()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[create_environment()]] - code - /home/tsukii0607/.hermes/hermes-agent/mini_swe_runner.py
+- [[create_session()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/browser_providers/base.py
+- [[daytona.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/daytona.py
+- [[daytona_sdk()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_daytona_environment.py
+- [[disconnect()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[docker.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/docker.py
+- [[emergency_cleanup()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/browser_providers/base.py
+- [[enabled_toolsets='terminal', 'file' should produce 6 tools.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_modal_sandbox_fixes.py
+- [[ensure_minisweagent_on_path()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/terminal_tool.py
+- [[extract_images()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[extract_local_files()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[extract_media()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[fatal_error_code()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[fatal_error_message()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[fatal_error_retryable()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[file_sync.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/file_sync.py
+- [[find_docker()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/docker.py
+- [[get_active_env()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/terminal_tool.py
+- [[get_active_environments_info()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/terminal_tool.py
+- [[get_audio_cache_dir()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[get_chat_info()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[get_document_cache_dir()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[get_image_cache_dir()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[get_sandbox_dir()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/base.py
+- [[has_fatal_error()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[is_configured()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/browser_providers/base.py
+- [[is_connected()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[is_network_accessible()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[is_persistent_env()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/terminal_tool.py
+- [[iter_sync_files()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/file_sync.py
+- [[local.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/local.py
+- [[local_env()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_sync_perf.py
+- [[main()]] - code - /home/tsukii0607/.hermes/hermes-agent/mini_swe_runner.py
+- [[make_env()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_daytona_environment.py
+- [[managed_modal.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/managed_modal.py
+- [[merge_pending_message_event()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[mini_swe_runner.py]] - code - /home/tsukii0607/.hermes/hermes-agent/mini_swe_runner.py
+- [[modal.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/modal.py
+- [[modal_utils.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/modal_utils.py
+- [[name()_7]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[provider_name()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/browser_providers/base.py
+- [[proxy_kwargs_for_aiohttp()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[proxy_kwargs_for_bot()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[quoted_rm_command()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/file_sync.py
+- [[register_task_env_overrides()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/terminal_tool.py
+- [[resolve_proxy_url()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[returncode()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/base.py
+- [[safe_url_for_log()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[send()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[set_approval_callback()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/terminal_tool.py
+- [[set_sudo_password_callback()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/terminal_tool.py
+- [[singularity.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/singularity.py
+- [[ssh.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/ssh.py
+- [[ssh_env()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_sync_perf.py
+- [[stdout()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/base.py
+- [[terminal_tool()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/terminal_tool.py
+- [[terminal_tool.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/terminal_tool.py
+- [[test_base_environment.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_base_environment.py
+- [[test_daytona_environment.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_daytona_environment.py
+- [[test_default_cwd_is_root_for_container_backends()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_modal_sandbox_fixes.py
+- [[test_file_sync.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_sync.py
+- [[test_file_sync_perf.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_sync_perf.py
+- [[test_interrupt.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_interrupt.py
+- [[test_local_env_blocklist.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_local_env_blocklist.py
+- [[test_local_tempdir.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_local_tempdir.py
+- [[test_modal_sandbox_fixes.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_modal_sandbox_fixes.py
+- [[test_sigterm_trap_killed_within_2s()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_interrupt.py
+- [[test_ssh_environment.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_ssh_environment.py
+- [[test_terminal_timeout_output.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_terminal_timeout_output.py
+- [[tmp_files()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_sync.py
+- [[truncate_message()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[wrap_modal_stdin_heredoc()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/modal_utils.py
+- [[wrap_modal_sudo_pipe()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/environments/modal_utils.py
+
+## Live Query (requires Dataview plugin)
+
+```dataview
+TABLE source_file, type FROM #community/Community_4
+SORT file.name ASC
+```
+
+## Connections to other communities
+- 50 edges to [[_COMMUNITY_Community 0]]
+- 20 edges to [[_COMMUNITY_Community 11]]
+- 13 edges to [[_COMMUNITY_Community 1]]
+- 4 edges to [[_COMMUNITY_Community 9]]
+- 3 edges to [[_COMMUNITY_Community 8]]
+- 2 edges to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 17]]
+- 1 edge to [[_COMMUNITY_Community 33]]
+- 1 edge to [[_COMMUNITY_Community 13]]
+
+## Top bridge nodes
+- [[base.py]] - degree 68, connects to 6 communities
+- [[BaseEnvironment_1]] - degree 97, connects to 2 communities
+- [[LocalEnvironment]] - degree 128, connects to 1 community
+- [[terminal_tool.py]] - degree 35, connects to 1 community
+- [[._process_message_background()]] - degree 21, connects to 1 community

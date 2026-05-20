@@ -1,0 +1,48 @@
+---
+source_file: "/home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent_codex_responses.py"
+type: "code"
+community: "Community 72"
+location: "L33"
+tags:
+  - graphify/code
+  - graphify/INFERRED
+  - community/Community_72
+---
+
+# _build_agent()
+
+## Connections
+- [[_patch_agent_bootstrap()_1]] - `calls` [INFERRED]
+- [[test_build_api_kwargs_codex()]] - `calls` [INFERRED]
+- [[test_chat_messages_to_responses_input_accepts_call_pipe_fc_ids()]] - `calls` [INFERRED]
+- [[test_chat_messages_to_responses_input_reasoning_only_has_following_item()]] - `calls` [INFERRED]
+- [[test_chat_messages_to_responses_input_uses_call_id_for_function_call()]] - `calls` [INFERRED]
+- [[test_dump_api_request_debug_uses_responses_url()]] - `calls` [INFERRED]
+- [[test_duplicate_detection_distinguishes_different_codex_reasoning()]] - `calls` [INFERRED]
+- [[test_normalize_codex_response_marks_commentary_only_message_as_incomplete()]] - `calls` [INFERRED]
+- [[test_normalize_codex_response_marks_reasoning_only_as_incomplete()]] - `calls` [INFERRED]
+- [[test_normalize_codex_response_reasoning_with_content_is_stop()]] - `calls` [INFERRED]
+- [[test_preflight_codex_api_kwargs_allows_reasoning_and_temperature()]] - `calls` [INFERRED]
+- [[test_preflight_codex_api_kwargs_allows_service_tier()]] - `calls` [INFERRED]
+- [[test_preflight_codex_api_kwargs_rejects_function_call_output_without_call_id()]] - `calls` [INFERRED]
+- [[test_preflight_codex_api_kwargs_rejects_unsupported_request_fields()]] - `calls` [INFERRED]
+- [[test_preflight_codex_api_kwargs_strips_optional_function_call_id()]] - `calls` [INFERRED]
+- [[test_run_agent_codex_responses.py]] - `contains` [EXTRACTED]
+- [[test_run_codex_stream_fallback_parses_create_stream_events()]] - `calls` [INFERRED]
+- [[test_run_codex_stream_falls_back_to_create_after_stream_completion_error()]] - `calls` [INFERRED]
+- [[test_run_codex_stream_retries_when_completed_event_missing()]] - `calls` [INFERRED]
+- [[test_run_conversation_codex_continues_after_ack_for_directory_listing_prompt()]] - `calls` [INFERRED]
+- [[test_run_conversation_codex_continues_after_ack_stop_message()]] - `calls` [INFERRED]
+- [[test_run_conversation_codex_continues_after_commentary_phase_message()]] - `calls` [INFERRED]
+- [[test_run_conversation_codex_continues_after_incomplete_interim_message()]] - `calls` [INFERRED]
+- [[test_run_conversation_codex_continues_after_reasoning_only_response()]] - `calls` [INFERRED]
+- [[test_run_conversation_codex_empty_output_no_output_text_retries()]] - `calls` [INFERRED]
+- [[test_run_conversation_codex_empty_output_with_output_text()]] - `calls` [INFERRED]
+- [[test_run_conversation_codex_plain_text()]] - `calls` [INFERRED]
+- [[test_run_conversation_codex_preserves_encrypted_reasoning_in_interim()]] - `calls` [INFERRED]
+- [[test_run_conversation_codex_refreshes_after_401_and_retries()]] - `calls` [INFERRED]
+- [[test_run_conversation_codex_replay_payload_keeps_call_id()]] - `calls` [INFERRED]
+- [[test_run_conversation_codex_tool_round_trip()]] - `calls` [INFERRED]
+- [[test_try_refresh_codex_client_credentials_rebuilds_client()]] - `calls` [INFERRED]
+
+#graphify/code #graphify/INFERRED #community/Community_72

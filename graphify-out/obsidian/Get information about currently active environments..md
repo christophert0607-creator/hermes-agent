@@ -1,0 +1,24 @@
+---
+source_file: "/home/tsukii0607/.hermes/hermes-agent/tools/terminal_tool.py"
+type: "rationale"
+community: "Community 4"
+location: "L942"
+tags:
+  - graphify/rationale
+  - graphify/INFERRED
+  - community/Community_4
+---
+
+# Get information about currently active environments.
+
+## Connections
+- [[DaytonaEnvironment]] - `uses` [INFERRED]
+- [[DockerEnvironment]] - `uses` [INFERRED]
+- [[LocalEnvironment]] - `uses` [INFERRED]
+- [[ManagedModalEnvironment]] - `uses` [INFERRED]
+- [[ModalEnvironment]] - `uses` [INFERRED]
+- [[SSHEnvironment]] - `uses` [INFERRED]
+- [[SingularityEnvironment]] - `uses` [INFERRED]
+- [[get_active_environments_info()]] - `rationale_for` [EXTRACTED]
+
+#graphify/rationale #graphify/INFERRED #community/Community_4

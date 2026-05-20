@@ -1,0 +1,561 @@
+---
+type: community
+cohesion: 0.01
+members: 500
+---
+
+# Community 9
+
+**Cohesion:** 0.01 - loosely connected
+**Members:** 500 nodes
+
+## Members
+- [[.test_docker_profile_active()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/test_hermes_constants.py
+- [[.test_hermes_home_is_custom_path()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/test_hermes_constants.py
+- [[.test_hermes_home_is_docker()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/test_hermes_constants.py
+- [[.test_hermes_home_is_native()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/test_hermes_constants.py
+- [[.test_hermes_home_is_profile()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/test_hermes_constants.py
+- [[.test_no_hermes_home_returns_native()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/test_hermes_constants.py
+- [[Add a new MCP server with discovery-first tool selection.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/mcp_config.py
+- [[Add or overwrite a supporting file within any skill directory.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/skill_manager_tool.py
+- [[Add or update a server entry in config.yaml.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/mcp_config.py
+- [[After migration, offer to rename the source directory to prevent state fragmenta]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/claw.py
+- [[Any HERMES_HOME outside ~.hermes is treated as the root.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/test_hermes_constants.py
+- [[Append or update env vars in .env file.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/memory_setup.py
+- [[Archive leftover OpenClaw directories after migration.      Scans for OpenClaw d]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/claw.py
+- [[Atomically write text content to a file.          Uses a temporary file in the s]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/skill_manager_tool.py
+- [[Auto-detect api_mode from the resolved base URL.      Direct api.openai.com endp]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/runtime_provider.py
+- [[Background thread target download and install tirith.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/tirith_security.py
+- [[Build and print a welcome banner with caduceus on left and info on right.      A]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/banner.py
+- [[Build the directory path for a new skill, optionally under a category.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/skill_manager_tool.py
+- [[Built-in boot-md hook — run ~.hermesBOOT.md on gateway startup.  This hook is]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/builtin_hooks/boot_md.py
+- [[Check how many commits behind originmain the local repo is.      Does a ``git f]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/banner.py
+- [[Check if Wayland clipboard has image content.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/clipboard.py
+- [[Check if Windows clipboard has an image (via powershell.exe).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/clipboard.py
+- [[Check if X11 clipboard has image content.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/clipboard.py
+- [[Check if a credential pool exists for a custom endpoint and return a runtime dic]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/runtime_provider.py
+- [[Check if a log line passes all active filters.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/logs.py
+- [[Check if a recent install failure was persisted to disk.      Returns False (all]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/tirith_security.py
+- [[Check if macOS clipboard contains image data.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/clipboard.py
+- [[Check if the Windows clipboard contains an image.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/clipboard.py
+- [[Check if tinker-atropos submodule is properly set up.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/rl_cli.py
+- [[Check that all required environment variables and services are available.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/rl_cli.py
+- [[Check that content doesn't exceed the character limit for agent writes.      Ret]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/skill_manager_tool.py
+- [[Check webhook is enabled. Print setup guide and return False if not.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/webhook.py
+- [[Check whether a persisted api_mode should be honored for a given provider.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/runtime_provider.py
+- [[Clipboard image extraction for macOS, Windows, Linux, and WSL2.  Provides a sing]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/clipboard.py
+- [[Compute a hash of all file contents in a directory for change detection.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/skills_sync.py
+- [[Compute the destination path in SKILLS_DIR preserving the category structure.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/skills_sync.py
+- [[Convert an image file to PNG in-place (requires Pillow or ImageMagick).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/clipboard.py
+- [[Convert server name to an env-var key like ``MCP_MYSERVER_API_KEY``.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/mcp_config.py
+- [[Count configured MCP servers.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/dump.py
+- [[Count installed skills.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/dump.py
+- [[Create a new user skill with SKILL.md content.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/skill_manager_tool.py
+- [[Credential-pool auth subcommands.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/auth_commands.py
+- [[Derive the Honcho host key from the active Hermes profile.      Resolution order]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/client.py
+- [[Discover memory providers from pluginsmemory.      Returns list of (name, desc]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/memory_setup.py
+- [[Download a URL to a local file.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/tirith_security.py
+- [[Download and install tirith to $HERMES_HOMEbintirith.      Verifies provenance]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/tirith_security.py
+- [[Dump command for hermes CLI.  Outputs a compact, plain-text summary of the user']] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/dump.py
+- [[Dynamically load the migration script as a module.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/claw.py
+- [[Efficiently read the last N lines from a file.      For files under 1MB, reads t]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/logs.py
+- [[Ensure tirith is available, downloading in background if needed.      Quick PATH]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/tirith_security.py
+- [[Entry point for 'hermes webhook' subcommand.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/webhook.py
+- [[Extract a truncated description from parsed frontmatter.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/skill_utils.py
+- [[Extract an image from the system clipboard and save it as PNG.      Returns True]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/clipboard.py
+- [[Extract clipboard image on native Windows via PowerShell → base64 PNG.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/clipboard.py
+- [[Extract clipboard image via powershell.exe → base64 → decode to PNG.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/clipboard.py
+- [[Extract conditional activation fields from parsed frontmatter.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/skill_utils.py
+- [[Extract config variable declarations from parsed frontmatter.      Skills declar]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/skill_utils.py
+- [[Extract model and provider from config.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/dump.py
+- [[Extract the log level from a line.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/logs.py
+- [[Extract the root-cause exception from anyio TaskGroup wrappers.      The MCP SDK]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/mcp_config.py
+- [[Extract timestamp from a log line. Returns None if not parseable.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/logs.py
+- [[Find a skill by name across all skill directories.      Searches the local skill]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/skill_manager_tool.py
+- [[Find all OpenClaw directories on disk.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/claw.py
+- [[Find all SKILL.md files in the bundled directory.     Returns list of (skill_nam]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/skills_sync.py
+- [[Find non-default config values worth reporting.          Returns a flat dict of]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/dump.py
+- [[Find shell configuration files that might have PATH entries.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/uninstall.py
+- [[Find the openclaw_to_hermes.py script in known locations.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/claw.py
+- [[Format a token count for display (e.g. 128000 → '128K', 1048576 → '1M').]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/banner.py
+- [[Gateway startup handler — run BOOT.md if it exists.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/builtin_hooks/boot_md.py
+- [[Generic managed-tool gateway helpers for Nous-hosted vendor passthroughs.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/managed_tool_gateway.py
+- [[Get a branding string from the active skin, or return fallback.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/banner.py
+- [[Get a color from the active skin, or return fallback.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/banner.py
+- [[Get or create the Honcho client singleton.      When no config is provided, atte]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/client.py
+- [[Get result of prefetched check. Returns None if not ready.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/banner.py
+- [[Get the project installation directory._1]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/uninstall.py
+- [[Hermes Agent Uninstaller.  Provides options for - Full uninstall Remove everyt]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/uninstall.py
+- [[Hermes-managed Camofox state helpers.  Provides profile-scoped identity and stat]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/browser_camofox_state.py
+- [[Honcho client initialization and configuration.  Resolution order for config fil]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/client.py
+- [[If raw input matches a custom_providers entry name (case-insensitive), return it]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/auth_commands.py
+- [[Install pip dependencies declared in plugin.yaml.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/memory_setup.py
+- [[Interactive credential pool management when `hermes auth` is called bare.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/auth_commands.py
+- [[Interactive memory provider setup wizard.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/memory_setup.py
+- [[Interactive prompt callbacks for terminal_tool integration.  These bridge termin]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/callbacks.py
+- [[Interactive single-select with arrow keys.      items list of (label, descripti]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/memory_setup.py
+- [[Kick off update check in a background daemon thread.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/banner.py
+- [[Lightweight skill metadata utilities shared by prompt_builder and skills_tool.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/skill_utils.py
+- [[List all configured MCP servers.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/mcp_config.py
+- [[List available environments (synchronous wrapper).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/rl_cli.py
+- [[Load configuration from ~.hermesconfig.yaml.          Returns         dict C]] - rationale - /home/tsukii0607/.hermes/hermes-agent/rl_cli.py
+- [[Load security settings from config.yaml, with env var overrides.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/tirith_security.py
+- [[Load webhook platform config. Returns {} if not configured.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/webhook.py
+- [[Locate the bundled skills directory.      Checks HERMES_BUNDLED_SKILLS env var]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/skills_sync.py
+- [[MCP Server Management CLI — ``hermes mcp`` subcommand.  Implements ``hermes mcp]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/mcp_config.py
+- [[Main dispatcher for ``hermes mcp`` subcommands.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/mcp_config.py
+- [[Manage user-created skills. Dispatches to the appropriate action handler.      R]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/skill_manager_tool.py
+- [[ManagedToolGatewayConfig]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/managed_tool_gateway.py
+- [[Normalize internallegacy toolset identifiers for banner display.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/banner.py
+- [[Normalize legacy recall mode values (e.g. 'auto' → 'hybrid').]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/client.py
+- [[Normalize observation mode values.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/client.py
+- [[Output a compact, copy-pasteable setup summary.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/dump.py
+- [[Parse YAML frontmatter from a markdown string.      Uses yaml with CSafeLoader f]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/skill_utils.py
+- [[Parse YAML with lazy import and CSafeLoader preference.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/skill_utils.py
+- [[Parse a reasoning effort level into a config dict.      Valid levels none, m]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_constants.py
+- [[Parse a relative time string like '1h', '30m', '2d' into a datetime cutoff.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/logs.py
+- [[Persist install failure to disk to avoid retry on next process.      Args]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/tirith_security.py
+- [[Poll a log file for new content and print matching lines.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/logs.py
+- [[Print ANSI-colored text through prompt_toolkit's renderer.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/banner.py
+- [[Print a formatted migration report.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/claw.py
+- [[Print available log files with sizes.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/logs.py
+- [[Prompt for a provider name with auto-complete hints.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/auth_commands.py
+- [[Prompt for a secret value through the TUI (e.g. API keys for skills).      Retur]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/callbacks.py
+- [[Prompt for a value with optional default and secret masking.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/memory_setup.py
+- [[Prompt for clarifying question through the TUI.      Sets up the interactive sel]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/callbacks.py
+- [[Prompt for dangerous command approval through the TUI.      Shows a selection UI]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/callbacks.py
+- [[Query a local server for its model name when only one model is loaded.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/runtime_provider.py
+- [[Quick check does the clipboard currently contain an image      Lighter than sa]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/clipboard.py
+- [[RL Training CLI - Dedicated runner for RL training workflows.          Args]] - rationale - /home/tsukii0607/.hermes/hermes-agent/rl_cli.py
+- [[Read ``skills.external_dirs`` from config.yaml and return validated paths.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/skill_utils.py
+- [[Read a Nous Subscriber OAuth access token from auth store or env override.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/managed_tool_gateway.py
+- [[Read and display log lines, optionally following in real time.      Parameters]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/logs.py
+- [[Read disabled skill names from config.yaml.      Args         platform Explici]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/skill_utils.py
+- [[Read the failure reason from the disk marker.      Returns the reason string, or]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/tirith_security.py
+- [[Read the last num_lines matching lines from a log file.      When filters are]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/logs.py
+- [[Read the manifest as a dict of {skill_name origin_hash}.      Handles both v1 (]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/skills_sync.py
+- [[Reconfigure which tools are enabled for an existing MCP server.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/mcp_config.py
+- [[Redact all but first 4 and last 4 chars.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/dump.py
+- [[Remove Hermes PATH entries from shell configuration files.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/uninstall.py
+- [[Remove a server from config.yaml.  Returns True if it existed.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/mcp_config.py
+- [[Remove a supporting file from any skill directory.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/skill_manager_tool.py
+- [[Remove an MCP server from config.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/mcp_config.py
+- [[Remove the failure marker after successful install.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/tirith_security.py
+- [[Remove the hermes wrapper script if it exists.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/uninstall.py
+- [[Rename an OpenClaw directory to .pre-migration.      Returns the archive path.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/claw.py
+- [[Replace the SKILL.md of any existing skill (full rewrite).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/skill_manager_tool.py
+- [[Reset the Honcho client singleton (useful for testing).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/client.py
+- [[Resolve ``${ENV_VAR}`` references in a string.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/mcp_config.py
+- [[Resolve a Hermes subdirectory with backward compatibility.      New installs get]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_constants.py
+- [[Resolve a bool config field host wins, then root, then default.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/client.py
+- [[Resolve a git revision to an 8-character short hash.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/banner.py
+- [[Resolve a supporting-file path and ensure it stays within the skill directory.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/skill_manager_tool.py
+- [[Resolve current values for skill config vars from config.yaml.      Skill config]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/skill_utils.py
+- [[Resolve per-peer observation booleans.      Config forms       String shorthand]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/client.py
+- [[Resolve provider request from explicit arg, config, then env.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/runtime_provider.py
+- [[Resolve runtime provider credentials for agent execution.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/runtime_provider.py
+- [[Resolve shared managed-tool gateway config for a vendor.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/managed_tool_gateway.py
+- [[Resolve the tirith binary path, auto-installing if necessary.      If the user e]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/tirith_security.py
+- [[Return $HERMES_HOMEbin, creating it if needed.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/tirith_security.py
+- [[Return True if the user explicitly configured a non-default tirith path.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/tirith_security.py
+- [[Return True when gateway URL and Nous access token are available.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/managed_tool_gateway.py
+- [[Return True when running inside WSL (Windows Subsystem for Linux).      Checks `]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_constants.py
+- [[Return True when running inside a Termux (Android) environment.      Checks ``TE]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_constants.py
+- [[Return True when the skill is compatible with the current OS.      Skills declar]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/skill_utils.py
+- [[Return a per-profile HOME directory for subprocesses, or None.      When ``{HERM]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_constants.py
+- [[Return a short gateway status string.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/dump.py
+- [[Return a user-friendly display string for the current HERMES_HOME.      Uses ``~]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_constants.py
+- [[Return all skill directories local ``~.hermesskills`` first, then external.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/skill_utils.py
+- [[Return configured shared gateway URL scheme.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/managed_tool_gateway.py
+- [[Return cron jobs summary.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/dump.py
+- [[Return list of (display_name, pool_key) tuples for custom_providers in config.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/auth_commands.py
+- [[Return list of configured messaging platform names.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/dump.py
+- [[Return short git commit hash, or '(unknown)'.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/dump.py
+- [[Return skills grouped by category, filtered by platform and disabled state.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/banner.py
+- [[Return the Hermes auth store path, respecting HERMES_HOME overrides.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/managed_tool_gateway.py
+- [[Return the Hermes home directory (default ~.hermes).      Reads HERMES_HOME en]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_constants.py
+- [[Return the Hermes home directory, respecting HERMES_HOME env var.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/tirith_security.py
+- [[Return the Rust target triple for the current platform, or None.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/tirith_security.py
+- [[Return the ``mcp_servers`` dict from config, or empty dict.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/mcp_config.py
+- [[Return the active Hermes git checkout, or None if this isn't a git install.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/banner.py
+- [[Return the active Honcho config path.      Resolution order       1. $HERMES_HO]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/client.py
+- [[Return the active memory provider name.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/dump.py
+- [[Return the first available PowerShell executable, or None.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/clipboard.py
+- [[Return the gateway origin for a specific vendor.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/managed_tool_gateway.py
+- [[Return the optional-skills directory, honoring package-manager wrappers.      Pa]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_constants.py
+- [[Return the path to the install-failure marker file.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/tirith_security.py
+- [[Return the profile-scoped root directory for Camofox persistence.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/browser_camofox_state.py
+- [[Return the root Hermes directory for profile-level operations.      In standard]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_constants.py
+- [[Return the stable Hermes-managed Camofox identity for this profile.      The use]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/browser_camofox_state.py
+- [[Return the version label shown in the startup banner title.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/banner.py
+- [[Return upstreamlocal git hashes for the startup banner.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/banner.py
+- [[Route hermes claw subcommands.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/claw.py
+- [[Route memory subcommands.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/memory_setup.py
+- [[Run memory setup for a specific provider, skipping the picker.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/memory_setup.py
+- [[Run the OpenClaw → Hermes migration.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/claw.py
+- [[Run the uninstall process.          Options     - Full uninstall removes code]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/uninstall.py
+- [[Run tirith security scan on a command.      Exit code determines action (0=allow]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/tirith_security.py
+- [[Scan a skill directory after write. Returns error string if blocked, else None.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/skill_manager_tool.py
+- [[Scan all enabled skills and collect their config variable declarations.      Wal]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/skill_utils.py
+- [[Scan an OpenClaw directory for workspace state files that cause confusion.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/claw.py
+- [[Send a test POST to a webhook route.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/webhook.py
+- [[Shared constants for Hermes Agent.  Import-safe module with no dependencies — ca]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_constants.py
+- [[Shared runtime provider resolution for CLI, gateway, cron, and helpers.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/runtime_provider.py
+- [[Show current memory provider config.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/memory_setup.py
+- [[Spawn a one-shot agent session to execute the boot instructions.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/builtin_hooks/boot_md.py
+- [[Stop and uninstall the gateway service if running.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/uninstall.py
+- [[Sync bundled skills into ~.hermesskills using the manifest.      Returns]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/skills_sync.py
+- [[Targeted find-and-replace within a skill file.      Defaults to SKILL.md. Use fi]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/skill_manager_tool.py
+- [[Temporarily connect to one MCP server, list its tools, disconnect.      Returns]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/mcp_config.py
+- [[Test connection to an MCP server.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/mcp_config.py
+- [[TestGetDefaultHermesRoot]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/test_hermes_constants.py
+- [[Tests for get_default_hermes_root() — Dockercustom deployment awareness.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/test_hermes_constants.py
+- [[Tests for hermes_constants module.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/test_hermes_constants.py
+- [[Tirith pre-exec security scanning wrapper.  Runs the tirith binary as a subproce]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/tirith_security.py
+- [[Try clipboard backends in priority order WSL → Wayland → X11.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/clipboard.py
+- [[Try pngpaste first (fast, handles more formats), fall back to osascript.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/clipboard.py
+- [[Use osascript to extract PNG data from clipboard (always available).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/clipboard.py
+- [[Use pngpaste (brew install pngpaste) — fastest, cleanest.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/clipboard.py
+- [[Use wl-paste to extract clipboard image (Wayland sessions).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/clipboard.py
+- [[Use xclip to extract clipboard image (X11 sessions).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/clipboard.py
+- [[Validate a file path for write_fileremove_file.     Must be under an allowed su]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/skill_manager_tool.py
+- [[Validate a skill name. Returns error message or None if valid.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/skill_manager_tool.py
+- [[Validate an api_mode value from config. Returns None if invalid.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/runtime_provider.py
+- [[Validate an optional category name used as a single directory segment.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/skill_manager_tool.py
+- [[Validate that SKILL.md content has proper frontmatter with required fields.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/skill_manager_tool.py
+- [[Verify SHA-256 of the archive against checksums.txt.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/tirith_security.py
+- [[Verify cosign provenance signature on checksums.txt.      Returns         True]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/tirith_security.py
+- [[Walk a nested dict following a dotted key.  Returns None if any part is missing.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/skill_utils.py
+- [[Walk skills_dir yielding sorted paths matching filename.      Excludes ``.git`]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/skill_utils.py
+- [[Welcome banner, ASCII art, skills summary, and update check for the CLI.  Pure d]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/banner.py
+- [[When HERMES_HOME = ~.hermes, returns ~.hermes.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/test_hermes_constants.py
+- [[When HERMES_HOME is a profile under ~.hermes, returns ~.hermes.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/test_hermes_constants.py
+- [[When HERMES_HOME is not set, returns ~.hermes.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/test_hermes_constants.py
+- [[When HERMES_HOME points outside ~.hermes (Docker), returns HERMES_HOME.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/test_hermes_constants.py
+- [[When a Docker profile is active (HERMES_HOME=rootprofilesname),         re]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/test_hermes_constants.py
+- [[Wrap BOOT.md content in a system-level instruction.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/builtin_hooks/boot_md.py
+- [[Write the manifest file atomically in v2 format (namehash).      Uses a temp fi]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/skills_sync.py
+- [[_access_token_is_expiring()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/managed_tool_gateway.py
+- [[_api_key_default_label()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/auth_commands.py
+- [[_archive_directory()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/claw.py
+- [[_atomic_write_text()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skill_manager_tool.py
+- [[_auto_detect_local_model()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/runtime_provider.py
+- [[_background_install()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/tirith_security.py
+- [[_build_boot_prompt()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/builtin_hooks/boot_md.py
+- [[_clear_install_failed()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/tirith_security.py
+- [[_cmd_cleanup()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/claw.py
+- [[_cmd_list()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/webhook.py
+- [[_cmd_migrate()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/claw.py
+- [[_cmd_remove()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/webhook.py
+- [[_cmd_subscribe()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/webhook.py
+- [[_cmd_test()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/webhook.py
+- [[_compute_relative_dest()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_sync.py
+- [[_config_overrides()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/dump.py
+- [[_configured_platforms()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/dump.py
+- [[_confirm()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/mcp_config.py
+- [[_convert_to_png()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/clipboard.py
+- [[_copilot_runtime_api_mode()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/runtime_provider.py
+- [[_count_mcp_servers()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/dump.py
+- [[_count_skills()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/dump.py
+- [[_create_skill()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skill_manager_tool.py
+- [[_cron_summary()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/dump.py
+- [[_curses_select()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/memory_setup.py
+- [[_delete_skill()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skill_manager_tool.py
+- [[_detect_api_mode_for_url()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/runtime_provider.py
+- [[_detect_target()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/tirith_security.py
+- [[_dir_hash()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_sync.py
+- [[_discover_bundled_skills()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_sync.py
+- [[_display_source()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/auth_commands.py
+- [[_display_toolset_name()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/banner.py
+- [[_download_file()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/tirith_security.py
+- [[_edit_skill()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skill_manager_tool.py
+- [[_env_bool()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/tirith_security.py
+- [[_env_int()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/tirith_security.py
+- [[_env_key_for_server()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/mcp_config.py
+- [[_error()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/mcp_config.py
+- [[_extract_level()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/logs.py
+- [[_failure_marker_path()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/tirith_security.py
+- [[_find_migration_script()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/claw.py
+- [[_find_openclaw_dirs()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/claw.py
+- [[_find_powershell()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/clipboard.py
+- [[_find_skill()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skill_manager_tool.py
+- [[_follow_log()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/logs.py
+- [[_format_context_length()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/banner.py
+- [[_format_exhausted_status()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/auth_commands.py
+- [[_gateway_status()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/dump.py
+- [[_get_available_providers()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/memory_setup.py
+- [[_get_bundled_dir()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_sync.py
+- [[_get_custom_provider_names()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/auth_commands.py
+- [[_get_git_commit()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/dump.py
+- [[_get_hermes_home()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/tirith_security.py
+- [[_get_mcp_servers()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/mcp_config.py
+- [[_get_model_and_provider()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/dump.py
+- [[_get_model_config()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/runtime_provider.py
+- [[_get_named_custom_provider()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/runtime_provider.py
+- [[_get_ps_exe()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/clipboard.py
+- [[_get_webhook_base_url()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/webhook.py
+- [[_get_webhook_config()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/webhook.py
+- [[_git_repo_name()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/client.py
+- [[_git_short_hash()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/banner.py
+- [[_hermes_bin_dir()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/tirith_security.py
+- [[_hermes_home()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/webhook.py
+- [[_info()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/mcp_config.py
+- [[_install_dependencies()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/memory_setup.py
+- [[_install_tirith()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/tirith_security.py
+- [[_interactive_add()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/auth_commands.py
+- [[_interactive_auth()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/auth_commands.py
+- [[_interactive_remove()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/auth_commands.py
+- [[_interactive_reset()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/auth_commands.py
+- [[_interactive_strategy()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/auth_commands.py
+- [[_interpolate_value()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/mcp_config.py
+- [[_is_explicit_path()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/tirith_security.py
+- [[_is_install_failed_on_disk()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/tirith_security.py
+- [[_is_webhook_enabled()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/webhook.py
+- [[_linux_save()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/clipboard.py
+- [[_load_migration_module()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/claw.py
+- [[_load_security_config()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/tirith_security.py
+- [[_load_subscriptions()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/webhook.py
+- [[_macos_has_image()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/clipboard.py
+- [[_macos_osascript()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/clipboard.py
+- [[_macos_pngpaste()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/clipboard.py
+- [[_macos_save()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/clipboard.py
+- [[_mark_install_failed()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/tirith_security.py
+- [[_matches_filters()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/logs.py
+- [[_memory_provider()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/dump.py
+- [[_normalize_custom_provider_name()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/runtime_provider.py
+- [[_normalize_observation_mode()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/client.py
+- [[_normalize_provider()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/auth_commands.py
+- [[_normalize_recall_mode()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/client.py
+- [[_normalize_string_set()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/skill_utils.py
+- [[_oauth_default_label()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/auth_commands.py
+- [[_offer_source_archival()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/claw.py
+- [[_parse_api_mode()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/runtime_provider.py
+- [[_parse_line_timestamp()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/logs.py
+- [[_parse_since()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/logs.py
+- [[_parse_timestamp()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/managed_tool_gateway.py
+- [[_patch_skill()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skill_manager_tool.py
+- [[_pick_provider()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/auth_commands.py
+- [[_print_migration_report()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/claw.py
+- [[_probe_single_server()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/mcp_config.py
+- [[_prompt()_2]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/mcp_config.py
+- [[_prompt()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/memory_setup.py
+- [[_provider_base_url()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/auth_commands.py
+- [[_provider_supports_explicit_api_mode()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/runtime_provider.py
+- [[_read_failure_reason()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/tirith_security.py
+- [[_read_last_n_lines()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/logs.py
+- [[_read_manifest()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_sync.py
+- [[_read_nous_provider_state()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/managed_tool_gateway.py
+- [[_read_tail()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/logs.py
+- [[_redact()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/dump.py
+- [[_remove_file()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skill_manager_tool.py
+- [[_remove_mcp_server()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/mcp_config.py
+- [[_require_webhook_enabled()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/webhook.py
+- [[_resolve_bool()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/client.py
+- [[_resolve_custom_provider_input()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/auth_commands.py
+- [[_resolve_dotpath()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/skill_utils.py
+- [[_resolve_explicit_runtime()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/runtime_provider.py
+- [[_resolve_named_custom_runtime()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/runtime_provider.py
+- [[_resolve_observation()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/client.py
+- [[_resolve_openrouter_runtime()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/runtime_provider.py
+- [[_resolve_repo_dir()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/banner.py
+- [[_resolve_runtime_from_pool_entry()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/runtime_provider.py
+- [[_resolve_skill_dir()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skill_manager_tool.py
+- [[_resolve_skill_target()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skill_manager_tool.py
+- [[_resolve_tirith_path()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/tirith_security.py
+- [[_run_boot_agent()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/builtin_hooks/boot_md.py
+- [[_save_mcp_server()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/mcp_config.py
+- [[_save_subscriptions()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/webhook.py
+- [[_scan_workspace_state()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/claw.py
+- [[_security_scan_skill()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skill_manager_tool.py
+- [[_setup_hint()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/webhook.py
+- [[_skin_branding()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/banner.py
+- [[_skin_color()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/banner.py
+- [[_subscriptions_path()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/webhook.py
+- [[_success()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/mcp_config.py
+- [[_try_resolve_from_custom_pool()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/runtime_provider.py
+- [[_unwrap_exception_group()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/mcp_config.py
+- [[_validate_category()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skill_manager_tool.py
+- [[_validate_content_size()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skill_manager_tool.py
+- [[_validate_file_path()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skill_manager_tool.py
+- [[_validate_frontmatter()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skill_manager_tool.py
+- [[_validate_name()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skill_manager_tool.py
+- [[_verify_checksum()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/tirith_security.py
+- [[_verify_cosign()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/tirith_security.py
+- [[_warning()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/mcp_config.py
+- [[_wayland_has_image()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/clipboard.py
+- [[_wayland_save()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/clipboard.py
+- [[_windows_has_image()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/clipboard.py
+- [[_windows_save()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/clipboard.py
+- [[_write_env_vars()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/memory_setup.py
+- [[_write_file()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skill_manager_tool.py
+- [[_write_manifest()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_sync.py
+- [[_wsl_has_image()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/clipboard.py
+- [[_wsl_save()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/clipboard.py
+- [[_xclip_has_image()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/clipboard.py
+- [[_xclip_save()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/clipboard.py
+- [[``hermes logs`` — view and filter Hermes log files.  Supports tailing, following]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/logs.py
+- [[approval_callback()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/callbacks.py
+- [[auth_add_command()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/auth_commands.py
+- [[auth_command()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/auth_commands.py
+- [[auth_commands.py]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/auth_commands.py
+- [[auth_json_path()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/managed_tool_gateway.py
+- [[auth_list_command()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/auth_commands.py
+- [[auth_remove_command()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/auth_commands.py
+- [[auth_reset_command()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/auth_commands.py
+- [[banner.py]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/banner.py
+- [[boot_md.py]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/builtin_hooks/boot_md.py
+- [[browser_camofox_state.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/browser_camofox_state.py
+- [[build_vendor_gateway_url()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/managed_tool_gateway.py
+- [[build_welcome_banner()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/banner.py
+- [[callbacks.py]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/callbacks.py
+- [[check_command_security()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/tirith_security.py
+- [[check_for_updates()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/banner.py
+- [[check_requirements()]] - code - /home/tsukii0607/.hermes/hermes-agent/rl_cli.py
+- [[check_tinker_atropos()]] - code - /home/tsukii0607/.hermes/hermes-agent/rl_cli.py
+- [[check_webhook_requirements()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/webhook.py
+- [[clarify_callback()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/callbacks.py
+- [[claw.py]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/claw.py
+- [[claw_command()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/claw.py
+- [[client.py]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/client.py
+- [[clipboard.py]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/clipboard.py
+- [[cmd_mcp_add()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/mcp_config.py
+- [[cmd_mcp_configure()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/mcp_config.py
+- [[cmd_mcp_list()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/mcp_config.py
+- [[cmd_mcp_remove()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/mcp_config.py
+- [[cmd_mcp_test()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/mcp_config.py
+- [[cmd_setup()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/memory_setup.py
+- [[cmd_setup_provider()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/memory_setup.py
+- [[cmd_status()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/memory_setup.py
+- [[cprint()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/banner.py
+- [[discover_all_skill_config_vars()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/skill_utils.py
+- [[display_hermes_home()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_constants.py
+- [[dump.py]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/dump.py
+- [[ensure_installed()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/tirith_security.py
+- [[extract_skill_conditions()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/skill_utils.py
+- [[extract_skill_config_vars()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/skill_utils.py
+- [[extract_skill_description()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/skill_utils.py
+- [[find_shell_configs()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/uninstall.py
+- [[format_banner_version_label()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/banner.py
+- [[format_runtime_provider_error()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/runtime_provider.py
+- [[from_env()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/client.py
+- [[from_global_config()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/client.py
+- [[get_all_skills_dirs()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/skill_utils.py
+- [[get_available_skills()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/banner.py
+- [[get_camofox_identity()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/browser_camofox_state.py
+- [[get_camofox_state_dir()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/browser_camofox_state.py
+- [[get_default_hermes_root()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_constants.py
+- [[get_disabled_skill_names()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/skill_utils.py
+- [[get_external_skills_dirs()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/skill_utils.py
+- [[get_git_banner_state()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/banner.py
+- [[get_hermes_dir()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_constants.py
+- [[get_hermes_home()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_constants.py
+- [[get_honcho_client()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/client.py
+- [[get_optional_skills_dir()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_constants.py
+- [[get_project_root()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/uninstall.py
+- [[get_subprocess_home()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_constants.py
+- [[get_tool_gateway_scheme()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/managed_tool_gateway.py
+- [[get_update_result()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/banner.py
+- [[handle()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/builtin_hooks/boot_md.py
+- [[has_clipboard_image()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/clipboard.py
+- [[hermes claw — OpenClaw migration commands.  Usage     hermes claw migrate]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/claw.py
+- [[hermes memory setupstatus — configure memory provider plugins.  Auto-detects in]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/memory_setup.py
+- [[hermes_constants.py]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_constants.py
+- [[is_managed_tool_gateway_ready()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/managed_tool_gateway.py
+- [[is_termux()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_constants.py
+- [[is_wsl()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_constants.py
+- [[iter_skill_index_files()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/skill_utils.py
+- [[list_environments_sync()]] - code - /home/tsukii0607/.hermes/hermes-agent/rl_cli.py
+- [[list_logs()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/logs.py
+- [[load_hermes_config()]] - code - /home/tsukii0607/.hermes/hermes-agent/rl_cli.py
+- [[log_info()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/uninstall.py
+- [[log_success()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/uninstall.py
+- [[log_warn()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/uninstall.py
+- [[logs.py]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/logs.py
+- [[main()_5]] - code - /home/tsukii0607/.hermes/hermes-agent/rl_cli.py
+- [[managed_tool_gateway.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/managed_tool_gateway.py
+- [[mcp_command()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/mcp_config.py
+- [[mcp_config.py]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/mcp_config.py
+- [[memory_command()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/memory_setup.py
+- [[memory_setup.py]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/memory_setup.py
+- [[parse_frontmatter()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/skill_utils.py
+- [[parse_reasoning_effort()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_constants.py
+- [[prefetch_update_check()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/banner.py
+- [[prompt_for_secret()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/callbacks.py
+- [[read_nous_access_token()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/managed_tool_gateway.py
+- [[remove_path_from_shell_configs()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/uninstall.py
+- [[remove_wrapper_script()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/uninstall.py
+- [[reset_honcho_client()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/client.py
+- [[resolve_active_host()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/client.py
+- [[resolve_config_path()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/client.py
+- [[resolve_managed_tool_gateway()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/managed_tool_gateway.py
+- [[resolve_requested_provider()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/runtime_provider.py
+- [[resolve_runtime_provider()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/runtime_provider.py
+- [[resolve_skill_config_values()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/skill_utils.py
+- [[rl_cli.py]] - code - /home/tsukii0607/.hermes/hermes-agent/rl_cli.py
+- [[run_dump()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/dump.py
+- [[run_uninstall()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/uninstall.py
+- [[runtime_provider.py]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/runtime_provider.py
+- [[save_clipboard_image()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/clipboard.py
+- [[skill_manage()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skill_manager_tool.py
+- [[skill_manager_tool.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skill_manager_tool.py
+- [[skill_matches_platform()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/skill_utils.py
+- [[skill_utils.py]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/skill_utils.py
+- [[skills_sync.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_sync.py
+- [[sync_skills()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_sync.py
+- [[tail_log()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/logs.py
+- [[test_hermes_constants.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/test_hermes_constants.py
+- [[tirith_security.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/tirith_security.py
+- [[uninstall.py]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/uninstall.py
+- [[uninstall_gateway_service()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/uninstall.py
+- [[webhook.py]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/webhook.py
+- [[webhook_command()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/webhook.py
+- [[yaml_load()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/skill_utils.py
+
+## Live Query (requires Dataview plugin)
+
+```dataview
+TABLE source_file, type FROM #community/Community_9
+SORT file.name ASC
+```
+
+## Connections to other communities
+- 44 edges to [[_COMMUNITY_Community 1]]
+- 7 edges to [[_COMMUNITY_Community 2]]
+- 4 edges to [[_COMMUNITY_Community 4]]
+- 3 edges to [[_COMMUNITY_Community 0]]
+- 2 edges to [[_COMMUNITY_Community 38]]
+- 2 edges to [[_COMMUNITY_Community 17]]
+- 2 edges to [[_COMMUNITY_Community 22]]
+- 2 edges to [[_COMMUNITY_Community 15]]
+- 1 edge to [[_COMMUNITY_Community 94]]
+- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 3]]
+- 1 edge to [[_COMMUNITY_Community 29]]
+- 1 edge to [[_COMMUNITY_Community 80]]
+- 1 edge to [[_COMMUNITY_Community 14]]
+- 1 edge to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 13]]
+- 1 edge to [[_COMMUNITY_Community 32]]
+- 1 edge to [[_COMMUNITY_Community 31]]
+- 1 edge to [[_COMMUNITY_Community 83]]
+- 1 edge to [[_COMMUNITY_Community 86]]
+- 1 edge to [[_COMMUNITY_Community 67]]
+- 1 edge to [[_COMMUNITY_Community 6]]
+- 1 edge to [[_COMMUNITY_Community 124]]
+- 1 edge to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 12]]
+- 1 edge to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Community 11]]
+- 1 edge to [[_COMMUNITY_Community 33]]
+- 1 edge to [[_COMMUNITY_Community 19]]
+- 1 edge to [[_COMMUNITY_Community 119]]
+- 1 edge to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 68]]
+
+## Top bridge nodes
+- [[hermes_constants.py]] - degree 79, connects to 33 communities
+- [[webhook.py]] - degree 18, connects to 2 communities
+- [[client.py]] - degree 14, connects to 1 community
+- [[rl_cli.py]] - degree 7, connects to 1 community
+- [[Built-in boot-md hook — run ~.hermesBOOT.md on gateway startup.  This hook is]] - degree 2, connects to 1 community

@@ -1,0 +1,19 @@
+---
+source_file: "/home/tsukii0607/.hermes/hermes-agent/tools/environments/modal.py"
+type: "rationale"
+community: "Community 4"
+location: "L267"
+tags:
+  - graphify/rationale
+  - graphify/INFERRED
+  - community/Community_4
+---
+
+# Upload a single file via base64-over-exec.
+
+## Connections
+- [[._modal_upload()]] - `rationale_for` [EXTRACTED]
+- [[BaseEnvironment_1]] - `uses` [INFERRED]
+- [[FileSyncManager]] - `uses` [INFERRED]
+
+#graphify/rationale #graphify/INFERRED #community/Community_4

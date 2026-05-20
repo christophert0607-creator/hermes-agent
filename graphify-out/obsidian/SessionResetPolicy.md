@@ -1,0 +1,85 @@
+---
+source_file: "/home/tsukii0607/.hermes/hermes-agent/gateway/config.py"
+type: "code"
+community: "Community 0"
+location: "L99"
+tags:
+  - graphify/code
+  - graphify/INFERRED
+  - community/Community_0
+---
+
+# SessionResetPolicy
+
+## Connections
+- [[.to_dict()_9]] - `method` [EXTRACTED]
+- [[An entry without memory_flushed stays False after reload.]] - `uses` [INFERRED]
+- [[Append a message to a session's transcript (SQLite + legacy JSONL).          Arg]] - `uses` [INFERRED]
+- [[Build a deterministic session key from a message source.      This is the single]] - `uses` [INFERRED]
+- [[Build a full session context from a source and config.          This is used to]] - `uses` [INFERRED]
+- [[Build the dynamic system prompt section that tells the agent about its context.]] - `uses` [INFERRED]
+- [[Check if a session has expired based on its reset policy.                  Works]] - `uses` [INFERRED]
+- [[Check if a session should be reset based on policy.                  Returns the]] - `uses` [INFERRED]
+- [[Check if any sessions have ever been created (across all platforms).          Us]] - `uses` [INFERRED]
+- [[Controls when sessions reset (lose context).          Modes     - daily Rese]] - `rationale_for` [EXTRACTED]
+- [[Daily mode should expire sessions from before today's reset hour.]] - `uses` [INFERRED]
+- [[Describes where a message originated from.          This information is used to]] - `uses` [INFERRED]
+- [[Deterministic 12-char hex hash of an identifier.]] - `uses` [INFERRED]
+- [[Entry in the session store.          Maps a session key to its current session I]] - `uses` [INFERRED]
+- [[Expired session with no tokens → reset_had_activity=False.]] - `uses` [INFERRED]
+- [[Expired session with tokens → reset_had_activity=True.]] - `uses` [INFERRED]
+- [[Force reset a session, creating a new session ID.]] - `uses` [INFERRED]
+- [[Full context for a session, used for dynamic system prompt injection.          T]] - `uses` [INFERRED]
+- [[Generate a session key from a source.]] - `uses` [INFERRED]
+- [[Get an existing session or create a new one.          Evaluates reset policy to]] - `uses` [INFERRED]
+- [[Get the path to a session's legacy transcript file.]] - `uses` [INFERRED]
+- [[Hash a sender ID to ``user_12hex``.]] - `uses` [INFERRED]
+- [[Hash the numeric portion of a chat ID, preserving platform prefix.      ``telegr]] - `uses` [INFERRED]
+- [[Home channel env vars should apply even when the platform was already     config]] - `uses` [INFERRED]
+- [[Human-readable description of the source.]] - `uses` [INFERRED]
+- [[List all sessions, optionally filtered by activity.]] - `uses` [INFERRED]
+- [[Load all messages from a session's transcript.]] - `uses` [INFERRED]
+- [[Load sessions index from disk if not already loaded.]] - `uses` [INFERRED]
+- [[Load sessions index from disk. Must be called with self._lock held.]] - `uses` [INFERRED]
+- [[Manages session storage and retrieval.          Uses SQLite (via SessionDB) for]] - `uses` [INFERRED]
+- [[No synchronous callback should block during auto-reset.]] - `uses` [INFERRED]
+- [[Old sessions.json entries missing memory_flushed should default to False.]] - `uses` [INFERRED]
+- [[Replace the entire transcript for a session with new messages.]] - `uses` [INFERRED]
+- [[Return the current local time.]] - `uses` [INFERRED]
+- [[Save sessions index to disk (kept for session key - ID mapping).]] - `uses` [INFERRED]
+- [[Session management for the gateway.  Handles - Session context tracking (where]] - `uses` [INFERRED]
+- [[SessionContext]] - `uses` [INFERRED]
+- [[SessionEntry]] - `uses` [INFERRED]
+- [[SessionSource]] - `uses` [INFERRED]
+- [[SessionStore]] - `uses` [INFERRED]
+- [[SessionStore with a 60-minute idle reset policy.]] - `uses` [INFERRED]
+- [[SessionStore with no reset policy (mode=none).]] - `uses` [INFERRED]
+- [[Sessions with active background processes should never expire.]] - `uses` [INFERRED]
+- [[Switch a session key to point at an existing session ID.          Used by ``res]] - `uses` [INFERRED]
+- [[TestGatewayConfigRoundtrip]] - `uses` [INFERRED]
+- [[TestGetConnectedPlatforms]] - `uses` [INFERRED]
+- [[TestGetOrCreateSessionNoCallback]] - `uses` [INFERRED]
+- [[TestHomeChannelEnvOverrides]] - `uses` [INFERRED]
+- [[TestHomeChannelRoundtrip]] - `uses` [INFERRED]
+- [[TestIsSessionExpired]] - `uses` [INFERRED]
+- [[TestLoadGatewayConfig]] - `uses` [INFERRED]
+- [[TestMemoryFlushedFlag]] - `uses` [INFERRED]
+- [[TestPlatformConfigRoundtrip]] - `uses` [INFERRED]
+- [[TestResetPolicyNotify]] - `uses` [INFERRED]
+- [[TestSessionEntryReason]] - `uses` [INFERRED]
+- [[TestSessionResetPolicy]] - `uses` [INFERRED]
+- [[TestShouldResetReason]] - `uses` [INFERRED]
+- [[Tests for gateway configuration management.]] - `uses` [INFERRED]
+- [[Tests for proactive memory flush on session expiry.  Verifies that 1. _is_sessi]] - `uses` [INFERRED]
+- [[Tests for session auto-reset notifications.  Verifies that - _should_reset() re]] - `uses` [INFERRED]
+- [[The memory_flushed flag on SessionEntry prevents double-flushing.]] - `uses` [INFERRED]
+- [[Update lightweight session metadata after an interaction.]] - `uses` [INFERRED]
+- [[When a flushed session auto-resets, a new session_id is created.]] - `uses` [INFERRED]
+- [[_is_session_expired should detect expiry from entry alone.]] - `uses` [INFERRED]
+- [[config.py]] - `contains` [EXTRACTED]
+- [[from_dict()]] - `calls` [INFERRED]
+- [[get_or_create_session should NOT call a sync flush callback.]] - `uses` [INFERRED]
+- [[memory_flushed=True must survive a saveload cycle (simulates restart).]] - `uses` [INFERRED]
+- [[to_dictfrom_dict must preserve memory_flushed.]] - `uses` [INFERRED]
+
+#graphify/code #graphify/INFERRED #community/Community_0

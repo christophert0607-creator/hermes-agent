@@ -1,0 +1,272 @@
+---
+type: community
+cohesion: 0.02
+members: 237
+---
+
+# Community 14
+
+**Cohesion:** 0.02 - loosely connected
+**Members:** 237 nodes
+
+## Members
+- [[NOTE TestPluginCommands removed – register_command() was never implemented]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_plugins.py
+- [[.__init__()_11]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/plugins.py
+- [[.__init__()_12]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/plugins.py
+- [[.__init__()_64]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_context_engine.py
+- [[._load_directory_module()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/plugins.py
+- [[._load_entrypoint_module()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/plugins.py
+- [[._load_plugin()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/plugins.py
+- [[._make_ctx()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_plugin_cli_registration.py
+- [[._make_pre_llm_plugin()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_plugins.py
+- [[._scan_directory()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/plugins.py
+- [[._scan_entry_points()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/plugins.py
+- [[.compress()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_context_engine.py
+- [[.discover_and_load()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/plugins.py
+- [[.get_status()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/context_engine.py
+- [[.get_tool_schemas()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/context_engine.py
+- [[.get_tool_schemas()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_context_engine.py
+- [[.handle_tool_call()_2]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/context_engine.py
+- [[.handle_tool_call()_3]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_context_engine.py
+- [[.inject_message()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/plugins.py
+- [[.invoke_hook()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/plugins.py
+- [[.list_plugins()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/plugins.py
+- [[.on_session_end()_2]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/context_engine.py
+- [[.on_session_reset()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/context_engine.py
+- [[.on_session_start()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/context_engine.py
+- [[.register_cli_command()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/plugins.py
+- [[.register_context_engine()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/plugins.py
+- [[.register_hook()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/plugins.py
+- [[.register_tool()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/plugins.py
+- [[.should_compress()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_context_engine.py
+- [[.should_compress_preflight()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/context_engine.py
+- [[.test_builds_subcommand_tree()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_plugin_cli_registration.py
+- [[.test_cannot_instantiate_abc_directly()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_context_engine.py
+- [[.test_compress_tracks_count()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_context_engine.py
+- [[.test_compressor_is_context_engine()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_context_engine.py
+- [[.test_context_dict_returned()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_plugins.py
+- [[.test_default_get_status()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_context_engine.py
+- [[.test_default_handle_tool_call_returns_error()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_context_engine.py
+- [[.test_default_tool_schemas_empty()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_context_engine.py
+- [[.test_discover_is_idempotent()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_plugins.py
+- [[.test_discover_project_plugins()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_plugins.py
+- [[.test_discover_project_plugins_skipped_by_default()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_plugins.py
+- [[.test_discover_skips_dir_without_manifest()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_plugins.py
+- [[.test_discover_user_plugins()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_plugins.py
+- [[.test_discovers_active_plugin_with_register_cli()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_plugin_cli_registration.py
+- [[.test_entry_points_scanned()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_plugins.py
+- [[.test_get_plugin_context_engine()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_context_engine.py
+- [[.test_handle_tool_call()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_context_engine.py
+- [[.test_handler_optional()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_plugin_cli_registration.py
+- [[.test_hook_exception_does_not_propagate()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_plugins.py
+- [[.test_hook_none_returns_excluded()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_plugins.py
+- [[.test_hook_return_values_collected()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_plugins.py
+- [[.test_invalid_hook_name_warns()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_plugins.py
+- [[.test_list_empty()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_plugins.py
+- [[.test_list_returns_sorted()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_plugins.py
+- [[.test_list_with_plugins()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_plugins.py
+- [[.test_load_missing_init()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_plugins.py
+- [[.test_load_missing_register_fn()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_plugins.py
+- [[.test_load_registers_namespace_module()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_plugins.py
+- [[.test_missing_methods_raises()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_context_engine.py
+- [[.test_mode_choices_are_recall_modes()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_plugin_cli_registration.py
+- [[.test_multiple_plugins_context_collected()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_plugins.py
+- [[.test_on_session_reset()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_context_engine.py
+- [[.test_overwrites_on_duplicate()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_plugin_cli_registration.py
+- [[.test_plain_string_return()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_plugins.py
+- [[.test_plugin_tools_in_definitions()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_plugins.py
+- [[.test_register_and_invoke_hook()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_plugins.py
+- [[.test_register_cli_command_is_noop()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_plugin_cli_registration.py
+- [[.test_register_engine()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_context_engine.py
+- [[.test_register_tool_adds_to_registry()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_plugins.py
+- [[.test_registers_command()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_plugin_cli_registration.py
+- [[.test_reject_non_engine()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_context_engine.py
+- [[.test_reject_second_engine()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_context_engine.py
+- [[.test_request_hooks_are_invokeable()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_plugins.py
+- [[.test_reset_clears_state()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_context_engine.py
+- [[.test_returns_dict()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_plugin_cli_registration.py
+- [[.test_returns_nothing_when_no_active_provider()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_plugin_cli_registration.py
+- [[.test_routing_logic_all_to_user_message()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_plugins.py
+- [[.test_setup_redirects_to_memory_setup()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_plugin_cli_registration.py
+- [[.test_should_compress()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_context_engine.py
+- [[.test_should_compress_preflight_default_false()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_context_engine.py
+- [[.test_skips_plugin_without_cli_py()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_plugin_cli_registration.py
+- [[.test_skips_plugin_without_register_cli()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_plugin_cli_registration.py
+- [[.test_stub_engine_satisfies_abc()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_context_engine.py
+- [[.test_tool_schemas()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_context_engine.py
+- [[.test_update_from_response()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_context_engine.py
+- [[.test_valid_hooks_include_request_scoped_api_hooks()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_plugins.py
+- [[.update_from_response()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_context_engine.py
+- [[.update_model()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/context_engine.py
+- [[A hook callback that raises does NOT crash the caller.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_plugins.py
+- [[A subclass missing required methods cannot be instantiated.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_context_engine.py
+- [[Abstract base class for pluggable context engines.  A context engine controls ho]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/context_engine.py
+- [[An active plugin with cli.py but no register_cli returns nothing.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_plugin_cli_registration.py
+- [[An active provider without cli.py returns nothing.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_plugin_cli_registration.py
+- [[Base class all context engines must implement.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/context_engine.py
+- [[Call all registered callbacks for hook_name.          Each callback is wrapped]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/plugins.py
+- [[Called at real session boundaries (CLI exit, reset, gateway expiry).          U]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/context_engine.py
+- [[Called on new or reset. Reset per-session state.          Default resets compr]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/context_engine.py
+- [[Called when a new conversation session begins.          Use this to load persist]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/context_engine.py
+- [[Called when the user switches models or on fallback activation.          Default]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/context_engine.py
+- [[Calling discover_and_load() twice does not duplicate plugins.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_plugins.py
+- [[Central manager that discovers, loads, and invokes plugins.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/plugins.py
+- [[Check ``importlib.metadata`` for pip-installed plugins.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/plugins.py
+- [[ContextEngine_1]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/context_engine.py
+- [[ContextEngine]] - code
+- [[Create a minimal plugin directory with plugin.yaml + __init__.py.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_plugins.py
+- [[Create a plugin that returns a specific value from pre_llm_call.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_plugins.py
+- [[Directories without plugin.yaml are silently skipped.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_plugins.py
+- [[Directory plugins are importable under hermes_plugins.name.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_plugins.py
+- [[Discover and load all plugins (idempotent).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/plugins.py
+- [[Empty manager returns empty list.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_plugins.py
+- [[Entry-point based plugins are discovered (mocked).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_plugins.py
+- [[Extract the call ID from a tool_call entry (dict or SimpleNamespace).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/context_compressor.py
+- [[Facade given to plugins so they can register tools and hooks.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/plugins.py
+- [[Handle a tool call from the agent.          Only called for tool names returned]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/context_engine.py
+- [[Hermes Plugin System ====================  Discovers, loads, and manages plugins]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/plugins.py
+- [[Import a directory-based plugin as ``hermes_plugins.name``.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/plugins.py
+- [[Import a plugin module and call its ``register(ctx)`` function.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/plugins.py
+- [[Inject a message into the active conversation.          If the agent is idle (wa]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/plugins.py
+- [[Invoke a lifecycle hook on all loaded plugins.      Returns a list of non-``None]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/plugins.py
+- [[Load a pip-installed plugin via its entry-point reference.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/plugins.py
+- [[LoadedPlugin]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/plugins.py
+- [[Minimal engine that satisfies the ABC without doing real work.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_context_engine.py
+- [[Mode subcommand uses recall mode choices (hybridcontexttools).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_plugin_cli_registration.py
+- [[Multiple plugins returning context are all collected.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_plugins.py
+- [[No commands when memory.provider is not set in config.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_plugin_cli_registration.py
+- [[Normalize summary text to the current compaction handoff format.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/context_compressor.py
+- [[Only the active memory provider's CLI commands are discovered.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_plugin_cli_registration.py
+- [[Parsed representation of a plugin.yaml manifest.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/plugins.py
+- [[Plain string returns are collected as-is (routing treats them as user_message).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_plugins.py
+- [[Plugin dir without __init__.py records an error.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_plugins.py
+- [[Plugin returning a context dict is collected by invoke_hook.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_plugins.py
+- [[Plugin tools are included when their toolset is in enabled_toolsets.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_plugins.py
+- [[Plugin without register() function records an error.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_plugins.py
+- [[Plugin-registered tools appear in get_tool_definitions().]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_plugins.py
+- [[PluginContext]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/plugins.py
+- [[PluginContext.register_tool() puts the tool in the global registry.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_plugins.py
+- [[PluginManager]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/plugins.py
+- [[PluginManifest]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/plugins.py
+- [[Plugins in ..hermesplugins are discovered.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_plugins.py
+- [[Plugins in ~.hermesplugins are discovered.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_plugins.py
+- [[Project plugins are not discovered unless explicitly enabled.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_plugins.py
+- [[Quick rough check before the API call (no real token count yet).          Defaul]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/context_engine.py
+- [[Read ``plugin.yaml`` manifests from subdirectories of path.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/plugins.py
+- [[Read the disabled plugins list from config.yaml.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/plugins.py
+- [[Register a CLI subcommand (e.g. ``hermes honcho ...``).          The setup_fn]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/plugins.py
+- [[Register a context engine to replace the built-in ContextCompressor.          On]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/plugins.py
+- [[Register a lifecycle hook callback.          Unknown hook names produce a warnin]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/plugins.py
+- [[Register a tool in the global registry and track it as plugin-provided.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/plugins.py
+- [[Registered hooks are called on invoke_hook().]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_plugins.py
+- [[Registering an unknown hook name logs a warning.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_plugins.py
+- [[Return (and lazily create) the global PluginManager singleton.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/plugins.py
+- [[Return CLI commands registered by general plugins.      Returns a dict of ``{nam]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/plugins.py
+- [[Return True when an env var is set to a truthy opt-in value.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/plugins.py
+- [[Return a list of info dicts for all discovered plugins.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/plugins.py
+- [[Return plugin toolsets as ``(key, label, description)`` tuples.      Used by the]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/plugins.py
+- [[Return status dict for displaylogging.          Default returns the standard fi]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/context_engine.py
+- [[Return the plugin-registered context engine, or None.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/plugins.py
+- [[Return the set of tool names registered by plugins.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/plugins.py
+- [[Return tool schemas this engine provides to the agent.          Default returns]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/context_engine.py
+- [[Runtime state for a single loaded plugin.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/plugins.py
+- [[Scan all plugin sources and load each plugin found.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/plugins.py
+- [[Simulate the routing logic from run_agent.py.          All plugin context — dict]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_plugins.py
+- [[StubEngine]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_context_engine.py
+- [[Test register_context_engine on PluginContext.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_context_engine.py
+- [[TestCompressorSessionReset]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_context_engine.py
+- [[TestContextEngineABC]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_context_engine.py
+- [[TestDefaults]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_context_engine.py
+- [[TestGetPluginCliCommands]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_plugin_cli_registration.py
+- [[TestHonchoRegisterCli]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_plugin_cli_registration.py
+- [[TestMemoryPluginCliDiscovery]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_plugin_cli_registration.py
+- [[TestPluginContext]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_plugins.py
+- [[TestPluginContextEngineSlot]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_context_engine.py
+- [[TestPluginDiscovery]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_plugins.py
+- [[TestPluginHooks]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_plugins.py
+- [[TestPluginLoading]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_plugins.py
+- [[TestPluginManagerList]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_plugins.py
+- [[TestPluginToolVisibility]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_plugins.py
+- [[TestPreLlmCallTargetRouting]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_plugins.py
+- [[TestProviderCollectorCliNoop]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_plugin_cli_registration.py
+- [[TestRegisterCliCommand]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_plugin_cli_registration.py
+- [[TestStubEngine]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_context_engine.py
+- [[Tests for PluginManager.list_plugins().]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_plugins.py
+- [[Tests for lifecycle hook registration and invocation.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_plugins.py
+- [[Tests for plugin CLI registration system.  Covers   - PluginContext.register_cl]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_plugin_cli_registration.py
+- [[Tests for plugin discovery from directories and entry points.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_plugins.py
+- [[Tests for plugin module loading.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_plugins.py
+- [[Tests for pre_llm_call hook return format with target-aware routing.      The ro]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_plugins.py
+- [[Tests for the ContextEngine ABC and plugin slot.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_context_engine.py
+- [[Tests for the Hermes plugin system (hermes_cli.plugins).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_plugins.py
+- [[Tests for the PluginContext facade.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_plugins.py
+- [[Verify ABC default implementations work correctly.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_context_engine.py
+- [[Verify ContextCompressor.on_session_reset() clears all state.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_context_engine.py
+- [[Verify hook exceptions are caught and don't crash the agent.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_session_boundary_hooks.py
+- [[Verify on_session_finalize and on_session_reset are registered as valid hooks.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_session_boundary_hooks.py
+- [[Verify on_session_finalize fires during CLI exit cleanup.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_session_boundary_hooks.py
+- [[Verify on_session_finalize fires when new or reset is used.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_session_boundary_hooks.py
+- [[Verify the ABC enforces the required interface.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_context_engine.py
+- [[_ProviderCollector.register_cli_command is a no-op (doesn't crash).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_plugin_cli_registration.py
+- [[_env_enabled()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/plugins.py
+- [[_get_disabled_plugins()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/plugins.py
+- [[_make_event()_7]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session_boundary_hooks.py
+- [[_make_plugin_dir()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_plugins.py
+- [[_make_runner()_8]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session_boundary_hooks.py
+- [[_make_source()_3]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session_boundary_hooks.py
+- [[compress()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/context_engine.py
+- [[context_engine.py]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/context_engine.py
+- [[discover_plugins()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/plugins.py
+- [[get_plugin_cli_commands()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/plugins.py
+- [[get_plugin_context_engine()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/plugins.py
+- [[get_plugin_manager()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/plugins.py
+- [[get_plugin_tool_names()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/plugins.py
+- [[get_plugin_toolsets()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/plugins.py
+- [[hermes honcho setup redirects to memory setup.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_plugin_cli_registration.py
+- [[invoke_hook()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/plugins.py
+- [[invoke_hook() collects non-None return values from callbacks.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_plugins.py
+- [[invoke_hook() excludes None returns from the result list.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_plugins.py
+- [[list_plugins() returns info dicts for each discovered plugin.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_plugins.py
+- [[list_plugins() returns results sorted by name.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_plugins.py
+- [[name()_2]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/context_engine.py
+- [[name()_3]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_context_engine.py
+- [[plugins.py]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/plugins.py
+- [[register_cli creates the expected subparser tree.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_plugin_cli_registration.py
+- [[should_compress()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/context_engine.py
+- [[test_context_engine.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_context_engine.py
+- [[test_finalize_before_reset()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session_boundary_hooks.py
+- [[test_hook_error_does_not_break_reset()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session_boundary_hooks.py
+- [[test_hook_errors_are_caught()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_session_boundary_hooks.py
+- [[test_plugin_cli_registration.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_plugin_cli_registration.py
+- [[test_plugins.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_plugins.py
+- [[test_reset_fires_finalize_hook()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session_boundary_hooks.py
+- [[test_reset_fires_reset_hook()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session_boundary_hooks.py
+- [[test_session_boundary_hooks.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_session_boundary_hooks.py
+- [[test_session_finalize_on_cleanup()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_session_boundary_hooks.py
+- [[test_session_finalize_on_reset()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_session_boundary_hooks.py
+- [[test_session_hooks_in_valid_hooks()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_session_boundary_hooks.py
+- [[test_shutdown_fires_finalize_for_active_agents()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session_boundary_hooks.py
+- [[update_from_response()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/context_engine.py
+
+## Live Query (requires Dataview plugin)
+
+```dataview
+TABLE source_file, type FROM #community/Community_14
+SORT file.name ASC
+```
+
+## Connections to other communities
+- 30 edges to [[_COMMUNITY_Community 2]]
+- 6 edges to [[_COMMUNITY_Community 5]]
+- 6 edges to [[_COMMUNITY_Community 0]]
+- 5 edges to [[_COMMUNITY_Community 3]]
+- 2 edges to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 9]]
+
+## Top bridge nodes
+- [[ContextEngine_1]] - degree 79, connects to 3 communities
+- [[plugins.py]] - degree 16, connects to 2 communities
+- [[test_session_boundary_hooks.py]] - degree 14, connects to 2 communities
+- [[StubEngine]] - degree 28, connects to 1 community
+- [[TestDefaults]] - degree 12, connects to 1 community

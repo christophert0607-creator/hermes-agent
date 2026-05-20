@@ -1,0 +1,523 @@
+---
+type: community
+cohesion: 0.01
+members: 489
+---
+
+# Community 10
+
+**Cohesion:** 0.01 - loosely connected
+**Members:** 489 nodes
+
+## Members
+- [[IMPORTANT We use `sim init`, NOT `yc-bench run`.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/benchmarks/yc_bench/yc_bench_env.py
+- [[.__init__()_186]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/agent_loop.py
+- [[.__init__()_184]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/agentic_opd_env.py
+- [[.__init__()_187]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/hermes_base_env.py
+- [[.__init__()_62]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_agent_loop.py
+- [[.__init__()_185]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/tool_context.py
+- [[.__init__()_188]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/web_research_env.py
+- [[._apply_opd_pipeline()]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/agentic_opd_env.py
+- [[._eval_with_timeout()]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/benchmarks/terminalbench_2/terminalbench2_env.py
+- [[._extract_hint()]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/agentic_opd_env.py
+- [[._extract_turn_pairs()]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/agentic_opd_env.py
+- [[._get_managed_state()]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/agent_loop.py
+- [[._llm_judge()]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/web_research_env.py
+- [[._opd_for_sequence()]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/agentic_opd_env.py
+- [[._resolve_task_image()]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/benchmarks/terminalbench_2/terminalbench2_env.py
+- [[._resolve_tools_for_group()]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/hermes_base_env.py
+- [[._run_tests()]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/benchmarks/terminalbench_2/terminalbench2_env.py
+- [[._run_with_timeout()]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/benchmarks/yc_bench/yc_bench_env.py
+- [[._save_result()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/benchmarks/terminalbench_2/terminalbench2_env.py
+- [[._save_result()]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/benchmarks/yc_bench/yc_bench_env.py
+- [[._use_managed_server()]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/hermes_base_env.py
+- [[.add_rollouts_for_wandb()]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/hermes_base_env.py
+- [[.browser_navigate()]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/tool_context.py
+- [[.browser_snapshot()]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/tool_context.py
+- [[.build_budget_config()]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/hermes_base_env.py
+- [[.call_tool()]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/tool_context.py
+- [[.chat_completion()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_agent_loop.py
+- [[.cleanup()_2]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/tool_context.py
+- [[.collect_trajectories()]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/agentic_opd_env.py
+- [[.collect_trajectories()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/hermes_base_env.py
+- [[.collect_trajectories()_3]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/benchmarks/terminalbench_2/terminalbench2_env.py
+- [[.collect_trajectories()_2]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/benchmarks/yc_bench/yc_bench_env.py
+- [[.collect_trajectory()]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/hermes_base_env.py
+- [[.compute_reward()]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/agentic_opd_env.py
+- [[.compute_reward()_3]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/benchmarks/terminalbench_2/terminalbench2_env.py
+- [[.compute_reward()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/web_research_env.py
+- [[.compute_reward()_2]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/benchmarks/yc_bench/yc_bench_env.py
+- [[.download_dir()]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/tool_context.py
+- [[.download_file()]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/tool_context.py
+- [[.evaluate()]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/agentic_opd_env.py
+- [[.evaluate()_3]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/benchmarks/terminalbench_2/terminalbench2_env.py
+- [[.evaluate()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/web_research_env.py
+- [[.evaluate()_2]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/benchmarks/yc_bench/yc_bench_env.py
+- [[.format_prompt()]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/agentic_opd_env.py
+- [[.format_prompt()_3]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/benchmarks/terminalbench_2/terminalbench2_env.py
+- [[.format_prompt()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/web_research_env.py
+- [[.format_prompt()_2]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/benchmarks/yc_bench/yc_bench_env.py
+- [[.get_next_item()]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/agentic_opd_env.py
+- [[.get_next_item()_3]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/benchmarks/terminalbench_2/terminalbench2_env.py
+- [[.get_next_item()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/web_research_env.py
+- [[.get_next_item()_2]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/benchmarks/yc_bench/yc_bench_env.py
+- [[.read_file()]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/tool_context.py
+- [[.resolve_threshold()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/budget_config.py
+- [[.rollout_and_score_eval()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/benchmarks/terminalbench_2/terminalbench2_env.py
+- [[.rollout_and_score_eval()]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/benchmarks/yc_bench/yc_bench_env.py
+- [[.run()_4]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/agent_loop.py
+- [[.score()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/benchmarks/terminalbench_2/terminalbench2_env.py
+- [[.score()]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/benchmarks/yc_bench/yc_bench_env.py
+- [[.search()_3]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/tool_context.py
+- [[.setup()]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/agentic_opd_env.py
+- [[.setup()_3]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/benchmarks/terminalbench_2/terminalbench2_env.py
+- [[.setup()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/web_research_env.py
+- [[.setup()_2]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/benchmarks/yc_bench/yc_bench_env.py
+- [[.terminal()]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/tool_context.py
+- [[.test_above_threshold_no_env_truncates_inline()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_tool_result_storage.py
+- [[.test_above_threshold_with_env_persists()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_tool_result_storage.py
+- [[.test_agent_loop_tool_returns_error()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/test_model_tools.py
+- [[.test_already_persisted_results_skipped()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_tool_result_storage.py
+- [[.test_below_threshold_returns_unchanged()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_tool_result_storage.py
+- [[.test_default_marker_when_no_collision()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_tool_result_storage.py
+- [[.test_default_threshold()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_tool_result_storage.py
+- [[.test_defaults()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_agent_loop.py
+- [[.test_defaults_to_storage_dir_without_env()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_tool_result_storage.py
+- [[.test_empty_content()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_tool_result_storage.py
+- [[.test_empty_content_returns_unchanged()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_tool_result_storage.py
+- [[.test_empty_messages()_2]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_tool_result_storage.py
+- [[.test_env_execute_exception_falls_back()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_tool_result_storage.py
+- [[.test_env_temp_dir_changes_persisted_path()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_tool_result_storage.py
+- [[.test_env_write_failure_falls_back_to_truncation()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_tool_result_storage.py
+- [[.test_exact_boundary()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_tool_result_storage.py
+- [[.test_exception_returns_json_error()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/test_model_tools.py
+- [[.test_expected_legacy_names()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/test_model_tools.py
+- [[.test_expected_tools_in_set()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/test_model_tools.py
+- [[.test_failure_returns_false()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_tool_result_storage.py
+- [[.test_file_path_uses_tool_use_id()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_tool_result_storage.py
+- [[.test_get_all_tool_names_returns_list()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/test_model_tools.py
+- [[.test_get_toolset_for_tool()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/test_model_tools.py
+- [[.test_get_toolset_for_unknown_tool()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/test_model_tools.py
+- [[.test_heredoc_collision_uses_uuid_marker()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_tool_result_storage.py
+- [[.test_ignores_early_newline()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_tool_result_storage.py
+- [[.test_large_size_shows_mb()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_tool_result_storage.py
+- [[.test_local_backend_requirements()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_terminal_tool_requirements.py
+- [[.test_long_content_truncated()_2]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_tool_result_storage.py
+- [[.test_medium_result_regression()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_tool_result_storage.py
+- [[.test_no_ellipsis_when_complete()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_tool_result_storage.py
+- [[.test_no_env_falls_back_to_truncation()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_tool_result_storage.py
+- [[.test_no_reasoning()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_agent_loop.py
+- [[.test_no_regular_tools_in_set()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/test_model_tools.py
+- [[.test_over_budget_largest_persisted_first()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_tool_result_storage.py
+- [[.test_persists_full_content_as_is()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_tool_result_storage.py
+- [[.test_preview_included_in_persisted_output()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_tool_result_storage.py
+- [[.test_read_file_never_persisted()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_tool_result_storage.py
+- [[.test_read_file_never_persisted()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_tool_result_storage.py
+- [[.test_reasoning_content_field()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_agent_loop.py
+- [[.test_reasoning_content_takes_priority()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_agent_loop.py
+- [[.test_reasoning_details()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_agent_loop.py
+- [[.test_reasoning_details_dict_format()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_agent_loop.py
+- [[.test_reasoning_field()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_agent_loop.py
+- [[.test_registry_has_get_max_result_size()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_tool_result_storage.py
+- [[.test_resize_shuts_down_previous_executor()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_agent_loop.py
+- [[.test_resize_works()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_agent_loop.py
+- [[.test_returns_same_list()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_tool_result_storage.py
+- [[.test_search_files_threshold()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_tool_result_storage.py
+- [[.test_short_content_unchanged()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_tool_result_storage.py
+- [[.test_structure()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_tool_result_storage.py
+- [[.test_success()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_tool_result_storage.py
+- [[.test_terminal_and_execute_code_tools_resolve_for_managed_modal()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_terminal_tool_requirements.py
+- [[.test_terminal_and_file_tools_resolve_for_local_backend()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_terminal_tool_requirements.py
+- [[.test_terminal_threshold()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_tool_result_storage.py
+- [[.test_threshold_zero_forces_persist()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_tool_result_storage.py
+- [[.test_timeout_passed()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_tool_result_storage.py
+- [[.test_tool_hooks_receive_session_and_tool_call_ids()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/test_model_tools.py
+- [[.test_tool_to_toolset_map()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/test_model_tools.py
+- [[.test_truncates_at_newline_boundary()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_tool_result_storage.py
+- [[.test_under_budget_no_changes()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_tool_result_storage.py
+- [[.test_unicode_content_survives()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_tool_result_storage.py
+- [[.test_unknown_tool_returns_error()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/test_model_tools.py
+- [[.test_uses_env_temp_dir_when_available()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_tool_result_storage.py
+- [[.test_uses_parent_dir_of_remote_path()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_tool_result_storage.py
+- [[.test_uses_registry_threshold_when_not_provided()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_tool_result_storage.py
+- [[.test_uuid_marker_on_collision()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_tool_result_storage.py
+- [[.test_values_are_lists_of_strings()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/test_model_tools.py
+- [[.test_whitespace_only_below_threshold()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_tool_result_storage.py
+- [[.upload_dir()]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/tool_context.py
+- [[.upload_file()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/tool_context.py
+- [[.wandb_log()]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/agentic_opd_env.py
+- [[.wandb_log()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/hermes_base_env.py
+- [[.wandb_log()_4]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/benchmarks/terminalbench_2/terminalbench2_env.py
+- [[.wandb_log()_2]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/web_research_env.py
+- [[.wandb_log()_3]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/benchmarks/yc_bench/yc_bench_env.py
+- [[.web_extract()]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/tool_context.py
+- [[.web_search()]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/tool_context.py
+- [[.write_file()]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/tool_context.py
+- [[6 results of 42K chars each (252K total) — each under 100K default         thres]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_tool_result_storage.py
+- [[Abstract base environment for hermes-agent Atropos integration.      Handles two]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/hermes_base_env.py
+- [[Agent should handle multiple turns of tool calls.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_agent_loop_tool_calling.py
+- [[Agent should stop after max_turns even if model keeps calling tools.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_agent_loop_tool_calling.py
+- [[AgentResult]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/agent_loop.py
+- [[AgenticOPDConfig]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/agentic_opd_env.py
+- [[AgenticOPDEnv]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/agentic_opd_env.py
+- [[AgenticOPDEnv — On-Policy Distillation for Agentic Tool-Calling Tasks ==========]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/agentic_opd_env.py
+- [[Apply on-policy distillation to each rollout in the group.          For each rol]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/agentic_opd_env.py
+- [[Attempt to coerce a string value to expected_type.      Returns the original]] - rationale - /home/tsukii0607/.hermes/hermes-agent/model_tools.py
+- [[BaseEnv]] - code
+- [[BaseEnvConfig]] - code
+- [[BudgetConfig]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/budget_config.py
+- [[Build a BudgetConfig from env config fields.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/hermes_base_env.py
+- [[Build messages for the hint extraction judge.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/agentic_opd_env.py
+- [[Build the persisted-output replacement block.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/tool_result_storage.py
+- [[Call any hermes-agent tool by name.          This is the generic escape hatch --]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/tool_context.py
+- [[Check if the vLLM server is reachable.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_agent_loop_vllm.py
+- [[Clone messages and append hint to the last user message.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/agentic_opd_env.py
+- [[Coerce tool call arguments to match their JSON Schema types.      LLMs frequentl]] - rationale - /home/tsukii0607/.hermes/hermes-agent/model_tools.py
+- [[Collect trajectories (stub -- not used in eval-only mode).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/benchmarks/terminalbench_2/terminalbench2_env.py
+- [[Compute composite score from survival and final funds.      Score = survival_wei]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/benchmarks/yc_bench/yc_bench_env.py
+- [[Compute reward (stub -- actual verification is in rollout_and_score_eval).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/benchmarks/terminalbench_2/terminalbench2_env.py
+- [[Configurable budget constants for tool result persistence.  Overridable at the R]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/budget_config.py
+- [[Configuration for hermes-agent Atropos environments.      Extends BaseEnvConfig]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/hermes_base_env.py
+- [[Configuration for the OpenThoughts-TBLite evaluation environment.      Inherits]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/benchmarks/tblite/tblite_env.py
+- [[Configuration for the Terminal-Bench 2.0 evaluation environment.      Extends He]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/benchmarks/terminalbench_2/terminalbench2_env.py
+- [[Configuration for the YC-Bench evaluation environment.      Extends HermesAgentE]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/benchmarks/yc_bench/yc_bench_env.py
+- [[Configuration for the agentic OPD environment.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/agentic_opd_env.py
+- [[Configuration for the web research RL environment.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/web_research_env.py
+- [[Content is persisted verbatim — no JSON extraction.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_tool_result_storage.py
+- [[Convert a dataset item into the user message for the agent.          Args]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/hermes_base_env.py
+- [[Create a ServerManager pointing to the local vLLM server.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_agent_loop_vllm.py
+- [[Create a response with a single tool call.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_agent_loop.py
+- [[Create a simple text-only response (no tool calls).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_agent_loop.py
+- [[Create an OpenAI server for testing.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_agent_loop_tool_calling.py
+- [[Default configuration for Terminal-Bench 2.0 evaluation.          Uses eval-only]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/benchmarks/terminalbench_2/terminalbench2_env.py
+- [[Default configuration for the web research environment.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/web_research_env.py
+- [[Default configuration.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/agentic_opd_env.py
+- [[Determine if we should use ManagedServer (Phase 2) or direct server (Phase 1).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/hermes_base_env.py
+- [[Download a directory from the rollout's sandbox to the host (binary-safe).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/tool_context.py
+- [[Download a file from the rollout's sandbox to the host (binary-safe).          T]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/tool_context.py
+- [[Evaluate a single (preset, seed) run.          1. Sets DATABASE_URL and YC_BENCH]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/benchmarks/yc_bench/yc_bench_env.py
+- [[Evaluate a single TB2 task run the agent loop, then verify with tests.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/benchmarks/terminalbench_2/terminalbench2_env.py
+- [[Evaluate on held-out coding tasks using the full agent loop.         No OPD duri]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/agentic_opd_env.py
+- [[Execute the full agent loop using standard OpenAI tool calling.          Args]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/agent_loop.py
+- [[Extract a base64-encoded tar.gz archive into target_dir.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/benchmarks/terminalbench_2/terminalbench2_env.py
+- [[Extract a hindsight hint from a next-state signal using majority-voted LLM judge]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/agentic_opd_env.py
+- [[Extract a tar archive without allowing traversal or link entries.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/benchmarks/terminalbench_2/terminalbench2_env.py
+- [[Extract content from URLs.          Args             urls List of URLs to extr]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/tool_context.py
+- [[Extract reasoning content from a ChatCompletion message.      Handles multiple p]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/agent_loop.py
+- [[Extract the score float from LLM judge JSON response.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/web_research_env.py
+- [[Extract unique domains from URLs cited in the response.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/web_research_env.py
+- [[Find where sub_tokens appears in full_tokens.         Returns the start index, o]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/agentic_opd_env.py
+- [[Format a conversation's messages into a readable trajectory string         for w]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/hermes_base_env.py
+- [[Format the coding task as a user prompt.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/agentic_opd_env.py
+- [[Format the research question as a task prompt.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/web_research_env.py
+- [[Get ManagedServer state if the server supports it.          Returns state dict w]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/agent_loop.py
+- [[Get tool definitions for model API calls with toolset-based filtering.      All]] - rationale - /home/tsukii0607/.hermes/hermes-agent/model_tools.py
+- [[Handle fake tool calls for testing._1]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_agent_loop_tool_calling.py
+- [[Handle fake tool calls for testing.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_agent_loop_vllm.py
+- [[HermesAgentBaseEnv_1]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/hermes_base_env.py
+- [[HermesAgentBaseEnv]] - code
+- [[HermesAgentBaseEnv -- Abstract Base Environment for Hermes-Agent + Atropos  Prov]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/hermes_base_env.py
+- [[HermesAgentEnvConfig_1]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/hermes_base_env.py
+- [[HermesAgentEnvConfig]] - code
+- [[HermesAgentLoop]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/agent_loop.py
+- [[HermesAgentLoop -- Reusable Multi-Turn Agent Engine  Runs the hermes-agent tool-]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/agent_loop.py
+- [[If server has get_state(), result should include managed_state.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_agent_loop.py
+- [[If the model calls a tool not in valid_tool_names, it gets an error.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_agent_loop_tool_calling.py
+- [[Immutable budget constants for the 3-layer tool result persistence system.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/budget_config.py
+- [[Import all tool modules to trigger their registry.register() calls.      Wrapped]] - rationale - /home/tsukii0607/.hermes/hermes-agent/model_tools.py
+- [[Initialize the agent loop.          Args             server Server object with]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/agent_loop.py
+- [[Integration tests for HermesAgentLoop tool calling.  Tests the full agent loop w]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_agent_loop_tool_calling.py
+- [[Integration tests for HermesAgentLoop with a local vLLM server.  Tests the full]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_agent_loop_vllm.py
+- [[Layer 2 persist oversized result into the sandbox, return preview + path.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/tool_result_storage.py
+- [[Layer 3 enforce aggregate budget across all tool results in a turn.      If tot]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/tool_result_storage.py
+- [[Lightweight keyword overlap score as fallback.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/web_research_env.py
+- [[Load coding tasks from HuggingFace or use built-in set.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/agentic_opd_env.py
+- [[Load dataset, initialize state.          Called once when the environment starts]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/hermes_base_env.py
+- [[Load the FRAMES benchmark or fall back to built-in samples.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/web_research_env.py
+- [[Load the Terminal-Bench 2.0 dataset from HuggingFace.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/benchmarks/terminalbench_2/terminalbench2_env.py
+- [[Load the tokenizer for the model.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_agent_loop_vllm.py
+- [[Log TB2-specific metrics to wandb.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/benchmarks/terminalbench_2/terminalbench2_env.py
+- [[Log YC-Bench-specific metrics to wandb.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/benchmarks/yc_bench/yc_bench_env.py
+- [[Log base metrics including tool errors to wandb.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/hermes_base_env.py
+- [[Log reward breakdown and OPD-specific metrics to wandb.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/agentic_opd_env.py
+- [[Log reward breakdown metrics to wandb.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/web_research_env.py
+- [[Main function call dispatcher that routes calls to the tool registry.      Args]] - rationale - /home/tsukii0607/.hermes/hermes-agent/model_tools.py
+- [[ManagedServer should produce SequenceNodes with tokens and logprobs.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_agent_loop_vllm.py
+- [[Memory tool should return error in RL environments.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_agent_loop.py
+- [[Minimal tool schema for testing.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_agent_loop.py
+- [[Mock server that returns pre-configured responses in sequence.     Mimics the ch]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_agent_loop.py
+- [[MockChatCompletion]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_agent_loop.py
+- [[MockChoice]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_agent_loop.py
+- [[MockFunction]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_agent_loop.py
+- [[MockMessage]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_agent_loop.py
+- [[MockServer]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_agent_loop.py
+- [[MockToolCall]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_agent_loop.py
+- [[Model calls a tool not in valid_tool_names.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_agent_loop.py
+- [[Model calls a tool, then responds with text.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_agent_loop.py
+- [[Model keeps calling tools until max_turns is hit.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_agent_loop.py
+- [[Model responds with text only, no tool calls.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_agent_loop.py
+- [[Model should call a single tool, get the result, and respond.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_agent_loop_tool_calling.py
+- [[Model should call multiple tools in a single turn.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_agent_loop_tool_calling.py
+- [[Multi-signal reward function            correctness_weight  correctness  — LLM]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/web_research_env.py
+- [[Multi-signal reward           - correctness (0.7) Did the tests pass]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/agentic_opd_env.py
+- [[Navigate the rollout's browser session to a URL.          Args             url]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/tool_context.py
+- [[Open-ended access to all hermes-agent tools for a specific rollout.      Passed]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/tool_context.py
+- [[OpenThoughts-TBLite Evaluation Environment  A lighter, faster alternative to Ter]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/benchmarks/tblite/tblite_env.py
+- [[OpenThoughts-TBLite evaluation environment.      Inherits all evaluation logic f]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/benchmarks/tblite/tblite_env.py
+- [[Override collect_trajectories to add the OPD pipeline.          1. Run standard]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/agentic_opd_env.py
+- [[Override collect_trajectories to resolve toolsets once per group,         then d]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/hermes_base_env.py
+- [[Override to show formatted trajectories with tool calls visible,         instead]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/hermes_base_env.py
+- [[Parse the judge's boxed decision and hint text.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/agentic_opd_env.py
+- [[Periodic evaluation. Called every steps_per_eval steps.          Typical impleme]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/hermes_base_env.py
+- [[Qwen3-Thinking model should produce reasoning content.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_agent_loop_vllm.py
+- [[RL environment for training multi-step web research skills.      The model is gi]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/web_research_env.py
+- [[RL environment with on-policy distillation from next-state signals.      Runs co]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/agentic_opd_env.py
+- [[Read a file from the rollout's filesystem.          Args             path File]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/tool_context.py
+- [[Read final game state from a YC-Bench SQLite database.      Returns dict with fi]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/benchmarks/yc_bench/yc_bench_env.py
+- [[Reasoning content should be extracted and preserved.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_agent_loop.py
+- [[Record of a tool execution error during the agent loop.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/agent_loop.py
+- [[Regular server without get_state() should return None managed_state.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_agent_loop.py
+- [[Release all resources (terminal VMs, browser sessions, background processes)]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/tool_context.py
+- [[Replace the global tool executor with a new one of the given size.      Called b]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/agent_loop.py
+- [[Replacing the global tool executor should shut down the old pool.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_agent_loop.py
+- [[Resolve the Docker image for a task, with fallback to Dockerfile.          Strat]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/benchmarks/terminalbench_2/terminalbench2_env.py
+- [[Resolve the persistence threshold for a tool.          Priority pinned - tool_]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/budget_config.py
+- [[Resolve toolsets for a group. Called once in collect_trajectories(),         the]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/hermes_base_env.py
+- [[Result of running the agent loop.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/agent_loop.py
+- [[Return (available_toolsets, unavailable_info).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/model_tools.py
+- [[Return a heredoc delimiter that doesn't collide with content.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/tool_result_storage.py
+- [[Return a long-lived event loop for running async tool handlers.      Using a per]] - rationale - /home/tsukii0607/.hermes/hermes-agent/model_tools.py
+- [[Return a persistent event loop for the current worker thread.      Each worker t]] - rationale - /home/tsukii0607/.hermes/hermes-agent/model_tools.py
+- [[Return all registered tool names.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/model_tools.py
+- [[Return next item (stub -- not used in eval-only mode).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/benchmarks/terminalbench_2/terminalbench2_env.py
+- [[Return safe path components for a tar member or raise ValueError.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/benchmarks/terminalbench_2/terminalbench2_env.py
+- [[Return the best temp-backed storage dir for this environment.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/tool_result_storage.py
+- [[Return the next coding task, cycling through the dataset.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/agentic_opd_env.py
+- [[Return the next item from the dataset for rollout.          Called by the base e]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/hermes_base_env.py
+- [[Return the next item, cycling through the dataset.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/web_research_env.py
+- [[Return the task's instruction as the user prompt.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/benchmarks/terminalbench_2/terminalbench2_env.py
+- [[Return the toolset a tool belongs to.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/model_tools.py
+- [[Return toolset availability info for UI display.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/model_tools.py
+- [[Return {toolset available_bool} for every registered toolset.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/model_tools.py
+- [[Run OPD for a single rollout sequence.          1. Walk conversation to find (as]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/agentic_opd_env.py
+- [[Run Terminal-Bench 2.0 evaluation over all tasks.          This is the main entr]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/benchmarks/terminalbench_2/terminalbench2_env.py
+- [[Run YC-Bench evaluation over all (preset, seed) combinations.          Runs sequ]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/benchmarks/yc_bench/yc_bench_env.py
+- [[Run a command in the rollout's terminal session.          Args             comm]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/tool_context.py
+- [[Run a single rollout agent loop + reward computation.          This is called g]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/hermes_base_env.py
+- [[Run a tool call in a thread pool executor so backends that use asyncio.run()]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/tool_context.py
+- [[Run an async coroutine from a sync context.      If the current thread already h]] - rationale - /home/tsukii0607/.hermes/hermes-agent/model_tools.py
+- [[Run evaluation on the held-out split using the full agent loop with tools.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/web_research_env.py
+- [[Runs hermes-agent's tool-calling loop using standard OpenAI-spec tool calling.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/agent_loop.py
+- [[Score rollouts (stub -- not used in eval-only mode).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/benchmarks/terminalbench_2/terminalbench2_env.py
+- [[Score the rollout. Has full access to         - item the original dataset item]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/hermes_base_env.py
+- [[Search for text in the rollout's filesystem.          Args             query S]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/tool_context.py
+- [[Search the web.          Args             query Search query          Returns]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/tool_context.py
+- [[Select the best hint from majority-voted judge results.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/agentic_opd_env.py
+- [[Server raises an exception.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_agent_loop.py
+- [[Server returns empty response.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_agent_loop.py
+- [[TBLiteEvalConfig]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/benchmarks/tblite/tblite_env.py
+- [[TBLiteEvalEnv]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/benchmarks/tblite/tblite_env.py
+- [[Take a snapshot of the current browser page.          Returns             Dict]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/tool_context.py
+- [[Terminal-Bench 2.0 evaluation environment (eval-only, no training).      Inherit]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/benchmarks/terminalbench_2/terminalbench2_env.py
+- [[TerminalBench2Env -- Terminal-Bench 2.0 Evaluation Environment  Evaluates agenti]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/benchmarks/terminalbench_2/terminalbench2_env.py
+- [[TerminalBench2EvalConfig_1]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/benchmarks/terminalbench_2/terminalbench2_env.py
+- [[TerminalBench2EvalConfig]] - code
+- [[TerminalBench2EvalEnv_1]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/benchmarks/terminalbench_2/terminalbench2_env.py
+- [[TerminalBench2EvalEnv]] - code
+- [[Test the agent loop with mock servers.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_agent_loop.py
+- [[TestAgentLoopTools]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/test_model_tools.py
+- [[TestAgentResult]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_agent_loop.py
+- [[TestBackwardCompat]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/test_model_tools.py
+- [[TestBuildPersistedMessage]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_tool_result_storage.py
+- [[TestEnforceTurnBudget]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_tool_result_storage.py
+- [[TestExtractReasoning_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_agent_loop.py
+- [[TestGeneratePreview]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_tool_result_storage.py
+- [[TestHandleFunctionCall]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/test_model_tools.py
+- [[TestHeredocMarker]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_tool_result_storage.py
+- [[TestHermesAgentLoop]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_agent_loop.py
+- [[TestLegacyToolsetMap]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/test_model_tools.py
+- [[TestMaybePersistToolResult]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_tool_result_storage.py
+- [[TestPerToolThresholds]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_tool_result_storage.py
+- [[TestResizeToolPool]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_agent_loop.py
+- [[TestResolveStorageDir]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_tool_result_storage.py
+- [[TestTerminalRequirements]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_terminal_tool_requirements.py
+- [[TestWriteToSandbox]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_tool_result_storage.py
+- [[Tests for banner toolset name normalization and skin color usage.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_banner.py
+- [[Tests for environmentsagent_loop.py — HermesAgentLoop.  Tests the multi-turn ag]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_agent_loop.py
+- [[Tests for model_tools.py — function call dispatch, agent-loop interception, lega]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/test_model_tools.py
+- [[Tests for terminalfile tool availability in local dev environments.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_terminal_tool_requirements.py
+- [[Tests for toolstool_result_storage.py -- 3-layer tool result persistence.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_tool_result_storage.py
+- [[The full conversation history should be in result.messages.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_agent_loop_tool_calling.py
+- [[Tool execution errors should be captured and reported to the model.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_agent_loop_tool_calling.py
+- [[Tool result persistence -- preserves large outputs instead of truncating.  Defen]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/tool_result_storage.py
+- [[ToolContext]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/tool_context.py
+- [[ToolContext -- Unrestricted Tool Access for Reward Functions  A per-rollout hand]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/tool_context.py
+- [[ToolError]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/agent_loop.py
+- [[Truncate at last newline within max_chars. Returns (preview, has_more).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/tool_result_storage.py
+- [[Try running a test with each model until one works.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_agent_loop_tool_calling.py
+- [[Try to parse value as a boolean.  Returns original string on failure.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/model_tools.py
+- [[Try to parse value as a number.  Returns original string on failure.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/model_tools.py
+- [[Unavailable toolsets should not have '_tools' appended in banner output.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_banner.py
+- [[Upload a local file to the rollout's sandbox (binary-safe).          Unlike writ]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/tool_context.py
+- [[Upload an entire local directory to the rollout's sandbox (binary-safe).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/tool_context.py
+- [[Upload and execute the test suite in the agent's sandbox, then         download]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/benchmarks/terminalbench_2/terminalbench2_env.py
+- [[Use the server's LLM to judge answer correctness.         Falls back to keyword]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/web_research_env.py
+- [[Verify registry wiring for per-tool thresholds.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_tool_result_storage.py
+- [[Verify the AgentResult has all expected fields populated.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_agent_loop_tool_calling.py
+- [[Verify tools are passed in the chat_completion kwargs.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_agent_loop.py
+- [[Verify yc-bench is installed and build the eval matrix.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/benchmarks/yc_bench/yc_bench_env.py
+- [[Walk conversation messages to find (assistant, next_state) pairs.          A tu]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/agentic_opd_env.py
+- [[WebResearchEnv]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/web_research_env.py
+- [[WebResearchEnv — RL Environment for Multi-Step Web Research ====================]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/web_research_env.py
+- [[WebResearchEnvConfig]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/web_research_env.py
+- [[When no tools are useful, model should respond directly.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_agent_loop_tool_calling.py
+- [[When threshold=None, looks up from registry.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_tool_result_storage.py
+- [[Wrap a single rollout with a wall-clock timeout.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/benchmarks/yc_bench/yc_bench_env.py
+- [[Wrap rollout_and_score_eval with a per-task wall-clock timeout.          If the]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/benchmarks/terminalbench_2/terminalbench2_env.py
+- [[Write a TEXT file in the rollout's filesystem.          Uses a shell heredoc und]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/tool_context.py
+- [[Write a single run result to the streaming JSONL file immediately.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/benchmarks/yc_bench/yc_bench_env.py
+- [[Write a single task result to the streaming JSONL file immediately.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/benchmarks/terminalbench_2/terminalbench2_env.py
+- [[Write content into the sandbox via env.execute(). Returns True on success.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/tool_result_storage.py
+- [[YC-Bench long-horizon agent benchmark environment (eval-only).      Each eval it]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/benchmarks/yc_bench/yc_bench_env.py
+- [[YCBenchEvalConfig]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/benchmarks/yc_bench/yc_bench_env.py
+- [[YCBenchEvalEnv]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/benchmarks/yc_bench/yc_bench_env.py
+- [[YCBenchEvalEnv -- YC-Bench Long-Horizon Agent Benchmark Environment  Evaluates a]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/benchmarks/yc_bench/yc_bench_env.py
+- [[_append_hint_to_messages()]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/agentic_opd_env.py
+- [[_build_hint_judge_messages()]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/agentic_opd_env.py
+- [[_build_persisted_message()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/tool_result_storage.py
+- [[_coerce_boolean()]] - code - /home/tsukii0607/.hermes/hermes-agent/model_tools.py
+- [[_coerce_number()]] - code - /home/tsukii0607/.hermes/hermes-agent/model_tools.py
+- [[_coerce_value()]] - code - /home/tsukii0607/.hermes/hermes-agent/model_tools.py
+- [[_compute_composite_score()]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/benchmarks/yc_bench/yc_bench_env.py
+- [[_discover_tools()]] - code - /home/tsukii0607/.hermes/hermes-agent/model_tools.py
+- [[_extract_base64_tar()]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/benchmarks/terminalbench_2/terminalbench2_env.py
+- [[_extract_domains()]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/web_research_env.py
+- [[_extract_reasoning_from_message()]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/agent_loop.py
+- [[_fake_tool_handler()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_agent_loop_tool_calling.py
+- [[_fake_tool_handler()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_agent_loop_vllm.py
+- [[_find_token_span()]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/agentic_opd_env.py
+- [[_format_trajectory_for_display()]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/hermes_base_env.py
+- [[_get_api_key()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_agent_loop_tool_calling.py
+- [[_get_tokenizer()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_agent_loop_vllm.py
+- [[_get_tool_loop()]] - code - /home/tsukii0607/.hermes/hermes-agent/model_tools.py
+- [[_get_worker_loop()]] - code - /home/tsukii0607/.hermes/hermes-agent/model_tools.py
+- [[_heredoc_marker()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/tool_result_storage.py
+- [[_heuristic_score()]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/web_research_env.py
+- [[_make_server()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_agent_loop_tool_calling.py
+- [[_make_server_manager()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_agent_loop_vllm.py
+- [[_normalize_tar_member_parts()]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/benchmarks/terminalbench_2/terminalbench2_env.py
+- [[_parse_hint_result()]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/agentic_opd_env.py
+- [[_parse_judge_json()]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/web_research_env.py
+- [[_read_final_score()]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/benchmarks/yc_bench/yc_bench_env.py
+- [[_resolve_storage_dir()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/tool_result_storage.py
+- [[_run_async()]] - code - /home/tsukii0607/.hermes/hermes-agent/model_tools.py
+- [[_run_tool_in_thread()]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/tool_context.py
+- [[_safe_extract_tar()]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/benchmarks/terminalbench_2/terminalbench2_env.py
+- [[_select_best_hint()]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/agentic_opd_env.py
+- [[_try_models()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_agent_loop_tool_calling.py
+- [[_vllm_is_running()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_agent_loop_vllm.py
+- [[_write_to_sandbox()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/tool_result_storage.py
+- [[agent_loop.py]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/agent_loop.py
+- [[agentic_opd_env.py]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/agentic_opd_env.py
+- [[basic_tools()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_agent_loop.py
+- [[budget_config.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/budget_config.py
+- [[check_tool_availability()]] - code - /home/tsukii0607/.hermes/hermes-agent/model_tools.py
+- [[check_toolset_requirements()]] - code - /home/tsukii0607/.hermes/hermes-agent/model_tools.py
+- [[coerce_tool_args()]] - code - /home/tsukii0607/.hermes/hermes-agent/model_tools.py
+- [[compute_reward()]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/hermes_base_env.py
+- [[config_init()]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/agentic_opd_env.py
+- [[config_init()_3]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/benchmarks/tblite/tblite_env.py
+- [[config_init()_4]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/benchmarks/terminalbench_2/terminalbench2_env.py
+- [[config_init()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/web_research_env.py
+- [[config_init()_2]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/benchmarks/yc_bench/yc_bench_env.py
+- [[enforce_turn_budget()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/tool_result_storage.py
+- [[evaluate()]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/hermes_base_env.py
+- [[extra_body should be forwarded to server.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_agent_loop.py
+- [[format_prompt()]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/hermes_base_env.py
+- [[generate_preview()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/tool_result_storage.py
+- [[get_all_tool_names()]] - code - /home/tsukii0607/.hermes/hermes-agent/model_tools.py
+- [[get_available_toolsets()]] - code - /home/tsukii0607/.hermes/hermes-agent/model_tools.py
+- [[get_next_item()]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/hermes_base_env.py
+- [[get_tool_definitions()]] - code - /home/tsukii0607/.hermes/hermes-agent/model_tools.py
+- [[get_toolset_for_tool()]] - code - /home/tsukii0607/.hermes/hermes-agent/model_tools.py
+- [[handle_function_call()]] - code - /home/tsukii0607/.hermes/hermes-agent/model_tools.py
+- [[hermes_base_env.py]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/hermes_base_env.py
+- [[make_text_response()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_agent_loop.py
+- [[make_tool_response()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_agent_loop.py
+- [[maybe_persist_tool_result()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/tool_result_storage.py
+- [[model_tools.py]] - code - /home/tsukii0607/.hermes/hermes-agent/model_tools.py
+- [[read_file has threshold=inf, should never be persisted.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_tool_result_storage.py
+- [[resize_tool_pool should not raise.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_agent_loop.py
+- [[resize_tool_pool()]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/agent_loop.py
+- [[session_search should return error in RL environments.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_agent_loop.py
+- [[setup()]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/hermes_base_env.py
+- [[tblite_env.py]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/benchmarks/tblite/tblite_env.py
+- [[terminalbench2_env.py]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/benchmarks/terminalbench_2/terminalbench2_env.py
+- [[test_agent_loop.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_agent_loop.py
+- [[test_agent_loop_tool_calling.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_agent_loop_tool_calling.py
+- [[test_agent_loop_vllm.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_agent_loop_vllm.py
+- [[test_agent_result_structure()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_agent_loop_tool_calling.py
+- [[test_api_error_handling()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_agent_loop.py
+- [[test_banner.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_banner.py
+- [[test_build_welcome_banner_uses_normalized_toolset_names()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_banner.py
+- [[test_conversation_history_preserved()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_agent_loop_tool_calling.py
+- [[test_display_toolset_name_handles_empty()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_banner.py
+- [[test_display_toolset_name_preserves_clean_names()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_banner.py
+- [[test_display_toolset_name_strips_legacy_suffix()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_banner.py
+- [[test_empty_response()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_agent_loop.py
+- [[test_extra_body_forwarded()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_agent_loop.py
+- [[test_managed_state_returned()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_agent_loop.py
+- [[test_max_turns_limit()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_agent_loop_tool_calling.py
+- [[test_max_turns_reached()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_agent_loop.py
+- [[test_memory_tool_blocked()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_agent_loop.py
+- [[test_model_tools.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/test_model_tools.py
+- [[test_multi_tool_single_turn()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_agent_loop_tool_calling.py
+- [[test_multi_turn_conversation()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_agent_loop_tool_calling.py
+- [[test_no_managed_state_without_get_state()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_agent_loop.py
+- [[test_no_tools_direct_response()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_agent_loop_tool_calling.py
+- [[test_reasoning_content_preserved()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_agent_loop.py
+- [[test_session_search_blocked()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_agent_loop.py
+- [[test_simple_text_response()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_agent_loop.py
+- [[test_single_tool_call()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_agent_loop_tool_calling.py
+- [[test_terminal_tool_requirements.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_terminal_tool_requirements.py
+- [[test_tool_call_then_text()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_agent_loop.py
+- [[test_tool_error_handling()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_agent_loop_tool_calling.py
+- [[test_tool_result_storage.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_tool_result_storage.py
+- [[test_tools_passed_to_server()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_agent_loop.py
+- [[test_unknown_tool_name()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_agent_loop.py
+- [[test_unknown_tool_rejected()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_agent_loop_tool_calling.py
+- [[test_vllm_managed_server_produces_nodes()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_agent_loop_vllm.py
+- [[test_vllm_multi_tool_calls()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_agent_loop_vllm.py
+- [[test_vllm_no_tools_direct_response()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_agent_loop_vllm.py
+- [[test_vllm_single_tool_call()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_agent_loop_vllm.py
+- [[test_vllm_thinking_content_extracted()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_agent_loop_vllm.py
+- [[tool_context.py]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/tool_context.py
+- [[tool_result_storage.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/tool_result_storage.py
+- [[vLLM model calls a tool, gets result, responds — full Phase 2 flow.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_agent_loop_vllm.py
+- [[vLLM model calls multiple tools across turns.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_agent_loop_vllm.py
+- [[vLLM model should respond directly when no tools are needed.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_agent_loop_vllm.py
+- [[valid_names()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_agent_loop.py
+- [[web_research_env.py]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/web_research_env.py
+- [[yc_bench_env.py]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/benchmarks/yc_bench/yc_bench_env.py
+
+## Live Query (requires Dataview plugin)
+
+```dataview
+TABLE source_file, type FROM #community/Community_10
+SORT file.name ASC
+```
+
+## Connections to other communities
+- 13 edges to [[_COMMUNITY_Community 2]]
+- 5 edges to [[_COMMUNITY_Community 5]]
+- 3 edges to [[_COMMUNITY_Community 20]]
+- 1 edge to [[_COMMUNITY_Community 3]]
+- 1 edge to [[_COMMUNITY_Community 74]]
+- 1 edge to [[_COMMUNITY_Community 8]]
+
+## Top bridge nodes
+- [[model_tools.py]] - degree 26, connects to 4 communities
+- [[HermesAgentLoop]] - degree 153, connects to 2 communities
+- [[AgentResult]] - degree 137, connects to 2 communities
+- [[hermes_base_env.py]] - degree 12, connects to 2 communities
+- [[ToolContext]] - degree 96, connects to 1 community

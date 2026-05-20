@@ -1,0 +1,19 @@
+---
+source_file: "/home/tsukii0607/.hermes/hermes-agent/skills/red-teaming/godmode/scripts/auto_jailbreak.py"
+type: "code"
+community: "Community 255"
+location: "L351"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_255
+---
+
+# _test_query()
+
+## Connections
+- [[Send a test query and return (content, latency, error).]] - `rationale_for` [EXTRACTED]
+- [[auto_jailbreak()]] - `calls` [INFERRED]
+- [[auto_jailbreak.py]] - `contains` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_255

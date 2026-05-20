@@ -1,0 +1,368 @@
+{
+  "chunk_id": "chunk5",
+  "source": "legacy_archive/dev_logs/HOURLY_REVIEW_20260316_2334 to HOURLY_REVIEW_20260318_1708",
+  "file_count": 27,
+  "date_range": {
+    "start": "2026-03-16T15:34:00Z",
+    "end": "2026-03-18T09:22:00Z"
+  },
+  "nodes": [
+    {
+      "id": "C5_N001",
+      "name": "US Trading Loop",
+      "type": "component",
+      "description": "US market trading loop (PID 878559, started Mar16 18:17)",
+      "status": "running_then_idle",
+      "last_activity": "2026-03-17T09:02:00Z",
+      "data_source": "YFINANCE (fallback - broker offline)",
+      "symbols": ["TSLA", "META", "NVDA", "AMD", "AAPL"],
+      "mode": "SIMULATE"
+    },
+    {
+      "id": "C5_N002",
+      "name": "HK Trading Loop",
+      "type": "component",
+      "description": "HK market trading loop",
+      "status": "crashed",
+      "crashed_at": "2026-03-16T17:33:00Z",
+      "crash_reason": "WILLR_14 missing feature error + EastMoney API failures",
+      "not_restarted": true,
+      "fix_applied": "manager.py graceful missing feature handling (lines 176-182)"
+    },
+    {
+      "id": "C5_N003",
+      "name": "WILLR_14 Feature Mismatch",
+      "type": "error",
+      "description": "ValueError: Missing required features for inference: ['WILLR_14']",
+      "status": "resolved",
+      "first_seen": "2026-03-16T17:33:00Z",
+      "root_cause": "WFA feature selection excludes WILLR_14 when not in top-k factors during inference",
+      "resolution": "manager.py lines 176-182 add missing columns with 0.0 instead of raising error",
+      "applied": "2026-03-16T19:27:00Z"
+    },
+    {
+      "id": "C5_N004",
+      "name": "Stale Code Issue",
+      "type": "issue",
+      "description": "Running process (PID 878559) started BEFORE code fix was applied, needed restart to pick up graceful handling",
+      "status": "identified",
+      "evidence": "manager.py modified: Mar16 19:27, Process started: Mar16 18:17"
+    },
+    {
+      "id": "C5_N005",
+      "name": "EastMoney API Failures",
+      "type": "error",
+      "description": "100+ consecutive timeouts for HK stock data (03690, 09988, 00700)",
+      "status": "persistent",
+      "first_seen": "2026-03-16T13:22:00Z",
+      "error_messages": [
+        "RemoteDisconnected('Remote end closed connection without response')",
+        "Read timed out. (read timeout=10)"
+      ],
+      "impact": "HK data feed unreliable, contributed to HK loop crash"
+    },
+    {
+      "id": "C5_N006",
+      "name": "US Market Overbought",
+      "type": "market_condition",
+      "description": "All US stocks showing RSI 73-95 (overbought) with negative predicted moves",
+      "status": "observed",
+      "symbols": {
+        "META": {"rsi": 90.95, "pred_move": -3.19},
+        "NVDA": {"rsi": 84.34, "pred_move": -1.96},
+        "AMD": {"rsi": 85.58, "pred_move": -1.51},
+        "TSLA": {"rsi": 78.56, "pred_move": -1.23},
+        "AAPL": {"rsi": 73.74, "pred_move": -0.38}
+      },
+      "system_response": "All HOLD signals - correct defensive behavior"
+    },
+    {
+      "id": "C5_N007",
+      "name": "Paper Trading Mode",
+      "type": "mode",
+      "description": "System operates in SIMULATE/paper trading mode - no real capital at risk",
+      "trade_mode": "SIMULATE"
+    },
+    {
+      "id": "C5_N008",
+      "name": "Daily PnL +$18.10",
+      "type": "metric",
+      "description": "Paper trading profit of $18.10 from 5 trades executed on March 16",
+      "trades_count": 5,
+      "realized_pnl": 18.10
+    },
+    {
+      "id": "C5_N009",
+      "name": "HK Positions",
+      "type": "position",
+      "description": "Active Hong Kong stock positions held",
+      "positions": [
+        {"symbol": "00700 (Tencent)", "qty": 6, "avg_cost": 562.00, "value": 3372},
+        {"symbol": "09988 (BABA)", "qty": 20, "avg_cost": 134.20, "value": 2684}
+      ],
+      "total_invested": 6056.0
+    },
+    {
+      "id": "C5_N010",
+      "name": "Telegram Delivery Errors",
+      "type": "error",
+      "description": "23 consecutive delivery errors 'requires target <chatId>'",
+      "status": "persistent",
+      "first_seen": "2026-03-17T00:02:00Z"
+    },
+    {
+      "id": "C5_N011",
+      "name": "Log File Bloat",
+      "type": "issue",
+      "description": "Total log size ~215MB+ with large v3_live_*.log files (up to 48MB each)",
+      "status": "known",
+      "recommendation": "Implement log rotation or archive old logs >7 days"
+    },
+    {
+      "id": "C5_N012",
+      "name": "Circuit Breaker System",
+      "type": "risk_control",
+      "description": "RiskGuardV36 with circuit breaker, position limits, daily loss protection",
+      "status": "active",
+      "consecutive_errors": 0,
+      "circuit_broken": false
+    },
+    {
+      "id": "C5_N013",
+      "name": "Lite Runtime Profile",
+      "type": "configuration",
+      "description": "Runtime profile: lookback=40, hidden_dim=32, layers=1, low memory footprint (~400MB)",
+      "metrics": {"lookback": 40, "hidden_dim": 32, "num_layers": 1}
+    },
+    {
+      "id": "C5_N014",
+      "name": "System IDLE State",
+      "type": "state",
+      "description": "Both trading loops stopped gracefully - system idle during non-trading hours",
+      "status": "idle",
+      "us_loop_stopped": "2026-03-17T09:02:00Z",
+      "hk_loop_stopped": "2026-03-16T17:33:00Z (crashed)"
+    },
+    {
+      "id": "C5_N015",
+      "name": "HK Market Recovery",
+      "type": "component",
+      "description": "HK trading resumed by Mar 18 with new log v3_hk_20260318_104114.log",
+      "status": "running",
+      "first_seen": "2026-03-18T10:41:00Z",
+      "profile": "HK_lite",
+      "symbols_count": "33 HK stocks"
+    },
+    {
+      "id": "C5_N016",
+      "name": "Position Cap Reached",
+      "type": "issue",
+      "description": "10/10 positions filled - cannot buy more stocks",
+      "status": "triggered",
+      "blocked_symbol": "1299.HK"
+    },
+    {
+      "id": "C5_N017",
+      "name": "TA-Lib Not Installed",
+      "type": "issue",
+      "description": "TA-Lib not installed, using pandas fallback for technical indicators",
+      "status": "known",
+      "recommendation": "Install TA-Lib for better indicator precision"
+    },
+    {
+      "id": "C5_N018",
+      "name": "Cumulative PnL Drift",
+      "type": "metric",
+      "description": "System showing cumulative loss trend",
+      "value": -3219.28,
+      "trend": "negative"
+    }
+  ],
+  "edges": [
+    {
+      "id": "C5_E001",
+      "source": "US Trading Loop",
+      "target": "YFINANCE",
+      "label": "uses_fallback_data_source",
+      "reason": "broker_offline in SIMULATE mode"
+    },
+    {
+      "id": "C5_E002",
+      "source": "HK Trading Loop",
+      "target": "EastMoney API",
+      "label": "experiences_connectivity_failures",
+      "details": "100+ consecutive timeouts causing crash"
+    },
+    {
+      "id": "C5_E003",
+      "source": "alpha_engine.select_features()",
+      "target": "WILLR_14 Feature Mismatch",
+      "label": "causes_feature_exclusion",
+      "details": "WFA correlation-based selection excludes WILLR_14 when not in top-k factors"
+    },
+    {
+      "id": "C5_E004",
+      "source": "manager.py",
+      "target": "WILLR_14 Feature Mismatch",
+      "label": "resolves_with_graceful_handling",
+      "details": "Lines 176-182 add missing columns with 0.0 instead of raising ValueError"
+    },
+    {
+      "id": "C5_E005",
+      "source": "US Market Overbought",
+      "target": "US Trading Loop",
+      "label": "results_in_hold_signals",
+      "details": "All stocks RSI>70 with negative predictions generate HOLD"
+    },
+    {
+      "id": "C5_E006",
+      "source": "Paper Trading Mode",
+      "target": "Daily PnL +$18.10",
+      "label": "generates",
+      "details": "5 trades executed in paper mode producing $18.10 profit"
+    },
+    {
+      "id": "C5_E007",
+      "source": "HK Positions",
+      "target": "HK Trading Loop",
+      "label": "held_by",
+      "details": "00700 (6 shares @562), 09988 (20 shares @134.2) totaling $6,056 invested"
+    },
+    {
+      "id": "C5_E008",
+      "source": "Lite Runtime Profile",
+      "target": "US Trading Loop",
+      "label": "optimizes",
+      "metrics": {"lookback": 40, "hidden_dim": 32, "layers": 1, "memory": "~400MB"}
+    },
+    {
+      "id": "C5_E009",
+      "source": "Circuit Breaker System",
+      "target": "US Trading Loop",
+      "label": "protecting",
+      "status": "OK - consecutive_errors=0, circuit_broken=false"
+    },
+    {
+      "id": "C5_E010",
+      "source": "Stale Code Issue",
+      "target": "US Trading Loop",
+      "label": "caused_process_crash",
+      "details": "Process started before code fix, needed restart"
+    },
+    {
+      "id": "C5_E011",
+      "source": "Position Cap Reached",
+      "target": "HK Market Recovery",
+      "label": "blocks_symbol",
+      "details": "1299.HK blocked from buying - 10/10 positions full"
+    }
+  ],
+  "key_decisions": [
+    {
+      "timestamp": "2026-03-16T19:27:00Z",
+      "decision": "Apply fix to manager.py - add missing columns with 0.0 for graceful feature handling",
+      "rationale": "Prevent WILLR_14 missing feature crash without retraining model",
+      "code_location": "v3_pipeline/models/manager.py lines 176-182"
+    },
+    {
+      "timestamp": "2026-03-17T08:18:00Z",
+      "decision": "US loop crashed due to stale code - needs restart to pick up fix",
+      "rationale": "Process (PID 878559) started before code update at 19:27"
+    },
+    {
+      "timestamp": "2026-03-17T08:50:00Z",
+      "decision": "US loop recovered and running - HK loop still needs manual restart",
+      "rationale": "Both loops crashed but US loop auto-recovered"
+    },
+    {
+      "timestamp": "2026-03-17T13:52:00Z",
+      "decision": "Both loops stopped gracefully - system enters IDLE state",
+      "rationale": "Market hours ended, no errors, system waiting for restart"
+    }
+  ],
+  "strategy_changes": [
+    {
+      "timestamp": "2026-03-16-17",
+      "change": "US loop uses YFINANCE fallback exclusively",
+      "before": "Primary: broker API (Futu/Infoway)",
+      "after": "Fallback to YFINANCE when broker offline"
+    },
+    {
+      "timestamp": "2026-03-18",
+      "change": "HK Market Recovery with position cap enforcement",
+      "before": "HK loop crashed with WILLR_14 error",
+      "after": "HK loop running with 10/10 position cap"
+    }
+  ],
+  "errors": [
+    {
+      "error_id": "E001",
+      "type": "ValueError",
+      "message": "Missing required features for inference: ['WILLR_14']",
+      "timestamp": "2026-03-16T17:33:00Z",
+      "root_cause": "WFA feature selection excludes model-trained WILLR_14 during inference",
+      "resolution": "manager.py now gracefully adds missing columns with 0.0"
+    },
+    {
+      "error_id": "E002",
+      "type": "NetworkError",
+      "message": "EastMoney API: RemoteDisconnected, Read timed out",
+      "timestamp": "2026-03-16T13:22:00Z onwards",
+      "count": "100+ consecutive failures",
+      "root_cause": "WSL2 network environment / EastMoney server issues",
+      "impact": "HK stock data feed unreliable, HK loop crashed"
+    },
+    {
+      "error_id": "E003",
+      "type": "DeliveryError",
+      "message": "Telegram delivery failed: requires target <chatId>",
+      "timestamp": "2026-03-17T00:02:00Z onwards",
+      "count": "23 consecutive errors",
+      "status": "persistent"
+    }
+  ],
+  "agent_actions": [
+    {
+      "agent": "Auto-Cron Agent",
+      "action": "Identified stale bytecode cache issue causing AttributeError",
+      "timestamp": "2026-03-16T23:34:00Z"
+    },
+    {
+      "agent": "Auto-Cron Agent",
+      "action": "Applied fix to manager.py for graceful missing feature handling",
+      "timestamp": "2026-03-16T19:27:00Z"
+    },
+    {
+      "agent": "Auto-Cron Agent",
+      "action": "Identified EastMoney API as root cause of HK loop failures",
+      "timestamp": "2026-03-16T23:34:00Z"
+    },
+    {
+      "agent": "Auto-Cron Agent",
+      "action": "Documented system status - both loops stopped (IDLE)",
+      "timestamp": "2026-03-17T13:52:00Z"
+    },
+    {
+      "agent": "Auto-Cron Agent",
+      "action": "HK Market Recovery - resumed trading with position cap",
+      "timestamp": "2026-03-18T10:41:00Z"
+    }
+  ],
+  "summary": {
+    "total_files_analyzed": 27,
+    "date_range": "2026-03-16 to 2026-03-18",
+    "primary_issue": "WILLR_14 feature mismatch between WFA-selected features and model-trained features causing inference crashes",
+    "root_cause_analysis": "alpha_engine.select_features() uses correlation-based Walk-Forward Analysis that can exclude features (like WILLR_14) that the model was trained on",
+    "resolution_applied": "manager.py lines 176-182 now gracefully add missing columns with 0.0 instead of raising errors",
+    "secondary_issues": [
+      "EastMoney API connectivity failures (100+ timeouts)",
+      "Telegram delivery errors (23 consecutive)",
+      "Log file bloat (~215MB)",
+      "Position cap reached (10/10)",
+      "TA-Lib not installed"
+    ],
+    "trading_status": "Paper trading mode, +$18.10 PnL, 2 HK positions held (00700, 09988), US market showing overbought conditions (RSI 73-95) with all HOLD signals, HK system recovered with position cap",
+    "health_score_trend": "8.0/10 (initial) → 5.0/10 (both crashed) → 8.5/10 (US recovered) → IDLE (both stopped) → Recovered (HK running with position cap)",
+    "system_stability": "STABLE - code compiles cleanly, circuit breaker not triggered, graceful degradation in place, cumulative PnL drift (-$3,219) needs monitoring"
+  }
+}

@@ -1,0 +1,410 @@
+---
+type: community
+cohesion: 0.01
+members: 378
+---
+
+# Community 11
+
+**Cohesion:** 0.01 - loosely connected
+**Members:** 378 nodes
+
+## Members
+- [[IMPORTANT do NOT fall back to os.getcwd() -- that's the HOST's local]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/file_operations.py
+- [[.__init__()_192]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/file_operations.py
+- [[._add_line_numbers()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/file_operations.py
+- [[._check_lint()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/file_operations.py
+- [[._escape_shell_arg()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/file_operations.py
+- [[._exec()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/file_operations.py
+- [[._expand_path()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/file_operations.py
+- [[._has_command()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/file_operations.py
+- [[._is_image()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/file_operations.py
+- [[._is_likely_binary()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/file_operations.py
+- [[._search_content()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/file_operations.py
+- [[._search_files()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/file_operations.py
+- [[._search_files_rg()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/file_operations.py
+- [[._search_with_grep()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/file_operations.py
+- [[._search_with_rg()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/file_operations.py
+- [[._suggest_similar_files()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/file_operations.py
+- [[._unified_diff()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/file_operations.py
+- [[.delete_file()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/file_operations.py
+- [[.move_file()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/file_operations.py
+- [[.patch_replace()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/file_operations.py
+- [[.patch_v4a()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/file_operations.py
+- [[.read_file()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/file_operations.py
+- [[.read_file_raw()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/file_operations.py
+- [[.search()_4]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/file_operations.py
+- [[.test_absolute_path()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_tools_live.py
+- [[.test_absolute_unchanged()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_tools_live.py
+- [[.test_add_file()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_patch_parser.py
+- [[.test_add_line_numbers()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_operations.py
+- [[.test_add_line_numbers_truncates_long_lines()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_operations.py
+- [[.test_add_line_numbers_with_offset()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_operations.py
+- [[.test_addition_only_hunk_with_context_hint()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_patch_parser.py
+- [[.test_addition_only_hunk_without_context_hint()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_patch_parser.py
+- [[.test_all_valid_operations_applied()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_patch_parser.py
+- [[.test_apply_update_file_over_2000_lines()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_patch_parser.py
+- [[.test_apply_update_preserves_long_lines()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_patch_parser.py
+- [[.test_aws_prefix_denied()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_operations.py
+- [[.test_bare_tilde()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_tools_live.py
+- [[.test_basic()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_patch_parser.py
+- [[.test_basic_update()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_patch_parser.py
+- [[.test_binary_content_returns_true()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_operations_edge_cases.py
+- [[.test_binary_extension_returns_true()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_operations_edge_cases.py
+- [[.test_binary_fields()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_operations.py
+- [[.test_cat()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_tools_live.py
+- [[.test_cat_deterministic_content()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_tools_live.py
+- [[.test_command_substitution()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_tools_live.py
+- [[.test_command_v_detection()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_tools_live.py
+- [[.test_content_sample_longer_than_1000()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_operations_edge_cases.py
+- [[.test_content_search_finds_exact_match()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_tools_live.py
+- [[.test_content_search_no_false_positives()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_tools_live.py
+- [[.test_content_search_with_glob_filter()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_tools_live.py
+- [[.test_creates_nested_dirs()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_tools_live.py
+- [[.test_cwd_fallback_to_slash()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_operations.py
+- [[.test_cwd_from_env()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_operations.py
+- [[.test_cwd_respected()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_tools_live.py
+- [[.test_delete_diff_contains_removed_lines()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_patch_parser.py
+- [[.test_delete_diff_fallback_on_empty_file()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_patch_parser.py
+- [[.test_delete_file()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_patch_parser.py
+- [[.test_delete_file_denied_path()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_operations.py
+- [[.test_echo()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_tools_live.py
+- [[.test_echo_exact_output()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_tools_live.py
+- [[.test_empty_patch_returns_empty_ops()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_patch_parser.py
+- [[.test_empty_string_content_sample_returns_false()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_operations_edge_cases.py
+- [[.test_env_var_expansion()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_tools_live.py
+- [[.test_env_var_home()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_tools_live.py
+- [[.test_error()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_operations.py
+- [[.test_escape_shell_arg_simple()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_operations.py
+- [[.test_escape_shell_arg_with_quotes()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_operations.py
+- [[.test_exact_content()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_tools_live.py
+- [[.test_exact_replacement()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_tools_live.py
+- [[.test_exit_code_propagated()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_tools_live.py
+- [[.test_file_search_finds_py_files()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_tools_live.py
+- [[.test_file_search_no_false_file_entries()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_tools_live.py
+- [[.test_finds_cat()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_tools_live.py
+- [[.test_finds_echo()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_tools_live.py
+- [[.test_finds_find()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_tools_live.py
+- [[.test_finds_sed()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_tools_live.py
+- [[.test_finds_wc()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_tools_live.py
+- [[.test_head()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_tools_live.py
+- [[.test_is_image()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_operations.py
+- [[.test_is_likely_binary_by_content()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_operations.py
+- [[.test_is_likely_binary_by_extension()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_operations.py
+- [[.test_just_above_threshold()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_operations_edge_cases.py
+- [[.test_kube_prefix_denied()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_operations.py
+- [[.test_large_content_via_stdin()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_tools_live.py
+- [[.test_lint_failure_returns_output()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_operations_edge_cases.py
+- [[.test_ls()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_tools_live.py
+- [[.test_missing_command()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_tools_live.py
+- [[.test_missing_linter_skipped()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_operations_edge_cases.py
+- [[.test_move_file()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_patch_parser.py
+- [[.test_move_file_dst_denied()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_operations.py
+- [[.test_move_file_failure_path()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_operations.py
+- [[.test_move_file_src_denied()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_operations.py
+- [[.test_move_without_destination_returns_error()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_patch_parser.py
+- [[.test_multiline_exact()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_tools_live.py
+- [[.test_multiline_patch()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_tools_live.py
+- [[.test_multiple_hunks()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_patch_parser.py
+- [[.test_multiple_operations()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_patch_parser.py
+- [[.test_netrc_denied()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_operations.py
+- [[.test_no_begin_marker_still_parses()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_patch_parser.py
+- [[.test_no_content_sample_returns_false()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_operations_edge_cases.py
+- [[.test_no_noise_in_content()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_tools_live.py
+- [[.test_none_content_sample_returns_false()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_operations_edge_cases.py
+- [[.test_nonexistent_returns_error()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_tools_live.py
+- [[.test_normal_file_allowed()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_operations.py
+- [[.test_normal_path()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_operations_edge_cases.py
+- [[.test_not_found_error()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_tools_live.py
+- [[.test_overwrites_exact()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_tools_live.py
+- [[.test_pagination_exact_window()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_tools_live.py
+- [[.test_patch_replace_denied_path()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_operations.py
+- [[.test_path_with_curly_braces()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_operations_edge_cases.py
+- [[.test_path_with_nested_braces()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_operations_edge_cases.py
+- [[.test_pipe_exact()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_tools_live.py
+- [[.test_preserves_non_prefix_pipe_characters_in_unmodified_lines()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_patch_parser.py
+- [[.test_printf_no_trailing_newline()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_tools_live.py
+- [[.test_project_file_allowed()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_operations.py
+- [[.test_relative_unchanged()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_tools_live.py
+- [[.test_rg_or_grep_available()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_tools_live.py
+- [[.test_roundtrip_read_write()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_tools_live.py
+- [[.test_search_existing_path_proceeds()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_operations.py
+- [[.test_search_nonexistent_path_files_mode()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_operations.py
+- [[.test_search_nonexistent_path_returns_error()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_operations.py
+- [[.test_search_output_has_zero_noise()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_tools_live.py
+- [[.test_search_rg_error_exit_code()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_operations.py
+- [[.test_skipped()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_operations.py
+- [[.test_special_characters_preserved()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_tools_live.py
+- [[.test_ssh_authorized_keys_denied()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_operations.py
+- [[.test_ssh_id_rsa_denied()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_operations.py
+- [[.test_stderr_captured_in_output()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_tools_live.py
+- [[.test_success()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_operations.py
+- [[.test_tabs_and_newlines_excluded()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_operations_edge_cases.py
+- [[.test_text_content_returns_false()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_operations_edge_cases.py
+- [[.test_threshold_boundary()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_operations_edge_cases.py
+- [[.test_tilde_exact()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_tools_live.py
+- [[.test_tilde_expansion()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_operations.py
+- [[.test_tilde_expansion()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_tools_live.py
+- [[.test_tilde_injection_blocked()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_tools_live.py
+- [[.test_tilde_username_with_subpath()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_tools_live.py
+- [[.test_to_dict_count_mode()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_operations.py
+- [[.test_to_dict_empty()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_operations.py
+- [[.test_to_dict_error()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_operations.py
+- [[.test_to_dict_files_mode()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_operations.py
+- [[.test_to_dict_includes_error()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_operations.py
+- [[.test_to_dict_includes_values()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_operations.py
+- [[.test_to_dict_omits_defaults()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_operations.py
+- [[.test_to_dict_omits_none()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_operations.py
+- [[.test_to_dict_preserves_empty_content()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_operations.py
+- [[.test_to_dict_success()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_operations.py
+- [[.test_to_dict_with_matches()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_operations.py
+- [[.test_truncated_flag()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_operations.py
+- [[.test_unified_diff()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_operations.py
+- [[.test_unsupported_extension_skipped()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_operations_edge_cases.py
+- [[.test_update_with_no_hunks_returns_error()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_patch_parser.py
+- [[.test_valid_patch_returns_no_error()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_patch_parser.py
+- [[.test_validation_failure_writes_nothing()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_patch_parser.py
+- [[.test_wc()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_tools_live.py
+- [[.test_write_and_verify()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_tools_live.py
+- [[.test_write_file_denied_path()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_operations.py
+- [[.to_dict()_20]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/file_operations.py
+- [[.to_dict()_18]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/file_operations.py
+- [[.to_dict()_16]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/file_operations.py
+- [[.to_dict()_19]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/file_operations.py
+- [[.to_dict()_17]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/file_operations.py
+- [[.write_file()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/file_operations.py
+- [[3011000 = 30.1% non-printable → should be binary.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_operations_edge_cases.py
+- [[A MOVE without '-' syntax should not silently produce a broken operation.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_patch_parser.py
+- [[A group of changes within a file.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/patch_parser.py
+- [[A hunk targeting line 2200 must not truncate the file to 2000 lines.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_patch_parser.py
+- [[A hunk with only + lines and no context hint appends at end of file.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_patch_parser.py
+- [[A hunk with only + lines should insert at the context hint location.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_patch_parser.py
+- [[A line  2000 chars must be preserved verbatim after an unrelated hunk.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_patch_parser.py
+- [[A real LocalEnvironment rooted in a temp directory.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_tools_live.py
+- [[A single line in a patch hunk.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/patch_parser.py
+- [[A single operation in a V4A patch.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/patch_parser.py
+- [[A single search match.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/file_operations.py
+- [[A temp directory with known files for searchread tests.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_tools_live.py
+- [[A well-formed patch must still return err=None.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_patch_parser.py
+- [[Abstract interface for file operations across terminal backends.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/file_operations.py
+- [[Add line numbers to content in LINE_NUMCONTENT format.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/file_operations.py
+- [[An UPDATE with no hunk lines is a malformed patch and should error.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_patch_parser.py
+- [[An empty file should produce the fallback comment diff.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_patch_parser.py
+- [[Apply V4A patch operations using a file operations interface.      Uses a two-ph]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/patch_parser.py
+- [[Apply a V4A format patch.                  V4A format              Begin Pat]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/file_operations.py
+- [[Apply a delete file operation.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/patch_parser.py
+- [[Apply a move file operation.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/patch_parser.py
+- [[Apply an add file operation.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/patch_parser.py
+- [[Apply an update file operation.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/patch_parser.py
+- [[Assert text contains zero shell noise contamination.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_tools_live.py
+- [[Bug 1 regression tests — files  2000 lines and lines  2000 chars.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_patch_parser.py
+- [[Bug 2 regression tests — validation prevents partial apply.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_patch_parser.py
+- [[Bug 3 regression tests — parse_v4a_patch must signal errors, not swallow them.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_patch_parser.py
+- [[Check if a command exists in the environment (cached).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/file_operations.py
+- [[Check if a file is likely binary.                  Uses extension check (fast) +]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/file_operations.py
+- [[Check if file is an image we can return as base64.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/file_operations.py
+- [[Check whether a file was modified since the agent last read it.      Returns a w]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/file_tools.py
+- [[Clear the deduplication cache for file reads.      Called after context compress]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/file_tools.py
+- [[Clear the file operations cache.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/file_tools.py
+- [[Clear the read tracker.      Call with a task_id to clear just that task, or wit]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/file_tools.py
+- [[Content with 30% non-printable characters should be classified as binary.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_operations_edge_cases.py
+- [[Count non-overlapping occurrences of pattern in text.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/patch_parser.py
+- [[Create a mock terminal environment.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_operations.py
+- [[Dedicated noise check search must return only real content.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_tools_live.py
+- [[Delete a file via rm.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/file_operations.py
+- [[Empty file should still have content key in the dict.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_operations.py
+- [[Empty string is falsy, so content analysis should be skipped → not binary.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_operations_edge_cases.py
+- [[Escape a string for safe use in shell commands.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/file_operations.py
+- [[Every command the agent might run must produce noise-free output.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_tools_live.py
+- [[Every entry in the files list must be a real path, not noise.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_tools_live.py
+- [[Exactly 30% non-printable should NOT trigger binary classification ( 0.30, not]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_operations_edge_cases.py
+- [[Execute command via terminal backend.                  Args             stdin_d]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/file_operations.py
+- [[ExecuteResult]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/file_operations.py
+- [[Expand shell-style paths like ~ and ~user to absolute paths.                  Th]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/file_operations.py
+- [[Explicit ``None`` content_sample should behave the same as missing.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_operations_edge_cases.py
+- [[Extensions without a linter should return a skipped result.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_operations_edge_cases.py
+- [[Fallback search using grep.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/file_operations.py
+- [[File operations implemented via shell commands.          Works with ANY terminal]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/file_operations.py
+- [[FileOperations]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/file_operations.py
+- [[Generate unified diff between old and new content.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/file_operations.py
+- [[Get or create ShellFileOperations for a terminal environment.      Respects the]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/file_tools.py
+- [[Hunk]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/patch_parser.py
+- [[HunkLine]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/patch_parser.py
+- [[If one hunk is invalid, no files should be written.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_patch_parser.py
+- [[Initialize file operations with a terminal environment.                  Args]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/file_operations.py
+- [[Known binary extensions should short-circuit without content analysis.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_operations_edge_cases.py
+- [[Lazy wrapper to avoid circular import with tools__init__.py.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/file_tools.py
+- [[LintResult]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/file_operations.py
+- [[Live integration tests for file operations and terminal tools.  These tests run]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_tools_live.py
+- [[Normal path without braces should work as before.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_operations_edge_cases.py
+- [[Normal printable text should not be classified as binary.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_operations_edge_cases.py
+- [[Only the first 1000 characters should be analysed.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_operations_edge_cases.py
+- [[OperationType]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/patch_parser.py
+- [[Parse a V4A format patch.          Args         patch_content The patch text i]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/patch_parser.py
+- [[Patch a file using replace mode or V4A patch format.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/file_tools.py
+- [[PatchOperation]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/patch_parser.py
+- [[PatchResult]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/file_operations.py
+- [[Path containing ``{`` and ``}`` must not raise KeyErrorValueError.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_operations_edge_cases.py
+- [[Path with complex brace patterns like ``{{var}}`` should be safe.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_operations_edge_cases.py
+- [[Paths like ~; rm -rf  must NOT execute shell commands.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_tools_live.py
+- [[Read a file with pagination and line numbers.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/file_tools.py
+- [[Read a file with pagination, binary detection, and line numbers.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/file_operations.py
+- [[Read the complete file content as a plain string.          No pagination, no lin_1]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/file_operations.py
+- [[ReadResult]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/file_operations.py
+- [[Record the file's current modification time after a successful write.      Calle]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/file_tools.py
+- [[Regression tests for 3081 — addition-only hunks were silently dropped.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_patch_parser.py
+- [[Replace text in a file using fuzzy matching.          Args             path Fi]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/file_operations.py
+- [[Reset consecutive readsearch counter for a task.      Called by the tool dispat]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/file_tools.py
+- [[Result from executing a shell command.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/file_operations.py
+- [[Result from linting a file.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/file_operations.py
+- [[Result from patching a file.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/file_operations.py
+- [[Result from reading a file.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/file_operations.py
+- [[Result from searching.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/file_operations.py
+- [[Result from writing a file.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/file_operations.py
+- [[Return True for expected write denials that should not hit error logs.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/file_tools.py
+- [[Return True if path is on the write deny list.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/file_operations.py
+- [[Return True if the path would hang the process (infinite output or blocking inpu]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/file_tools.py
+- [[Return a list of files read in this session for the given task.      Used by con]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/file_tools.py
+- [[Return an error message if the path targets a sensitive system location.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/file_tools.py
+- [[Return the configured max characters per file read.      Reads ``file_read_max_c]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/file_tools.py
+- [[Return the resolved HERMES_WRITE_SAFE_ROOT path, or None if unset.      When set]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/file_operations.py
+- [[Run syntax check on a file after editing.                  Args             pat]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/file_operations.py
+- [[Search for content inside files (grep-like).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/file_operations.py
+- [[Search for content or files.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/file_tools.py
+- [[Search for content or files.                  Args             pattern Regex (]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/file_operations.py
+- [[Search for files by name pattern (glob-like).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/file_operations.py
+- [[Search for files by name using ripgrep's --files mode.          rg --files respe]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/file_operations.py
+- [[Search using ripgrep.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/file_operations.py
+- [[SearchMatch]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/file_operations.py
+- [[SearchResult]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/file_operations.py
+- [[ShellFileOperations]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/file_operations.py
+- [[ShellFileOperations wired to the real local environment.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_tools_live.py
+- [[Suggest similar files when the requested file is not found.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/file_operations.py
+- [[Tabs, carriage returns, and newlines should not count as non-printable.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_operations_edge_cases.py
+- [[Test that search() returns an error for non-existent paths.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_operations.py
+- [[TestAdditionOnlyHunks]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_patch_parser.py
+- [[TestApplyDelete]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_patch_parser.py
+- [[TestApplyUpdate]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_patch_parser.py
+- [[TestCheckLintBracePaths]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_operations_edge_cases.py
+- [[TestCountOccurrences]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_patch_parser.py
+- [[TestExpandPath]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_tools_live.py
+- [[TestHasCommand]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_tools_live.py
+- [[TestIsLikelyBinary]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_operations_edge_cases.py
+- [[TestIsWriteDenied]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_operations.py
+- [[TestLintResult]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_operations.py
+- [[TestLocalEnvironmentExecute]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_tools_live.py
+- [[TestParseAddFile]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_patch_parser.py
+- [[TestParseDeleteFile]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_patch_parser.py
+- [[TestParseErrorSignalling]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_patch_parser.py
+- [[TestParseInvalidPatch]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_patch_parser.py
+- [[TestParseMoveFile]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_patch_parser.py
+- [[TestParseUpdateFile]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_patch_parser.py
+- [[TestPatchReplace]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_tools_live.py
+- [[TestPatchResult]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_operations.py
+- [[TestReadFile]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_tools_live.py
+- [[TestReadFileRaw]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_patch_parser.py
+- [[TestReadResult]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_operations.py
+- [[TestSearch]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_tools_live.py
+- [[TestSearchPathValidation]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_operations.py
+- [[TestSearchResult]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_operations.py
+- [[TestShellFileOpsHelpers]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_operations.py
+- [[TestShellFileOpsWriteDenied]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_operations.py
+- [[TestTerminalOutputCleanliness]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_tools_live.py
+- [[TestValidationPhase]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_patch_parser.py
+- [[TestWriteFile]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_tools_live.py
+- [[TestWriteResult]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_operations.py
+- [[Tests for _apply_delete producing a real unified diff.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_patch_parser.py
+- [[Tests for edge cases in toolsfile_operations.py.  Covers - ``_is_likely_binary]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_operations_edge_cases.py
+- [[Tests for the V4A patch format parser.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_patch_parser.py
+- [[Tests for toolsfile_operations.py — deny list, result dataclasses, helpers.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_operations.py
+- [[This is how _has_command works -- must return clean 'yes'.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_tools_live.py
+- [[Validate all operations without writing any files.      Returns a list of error]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/patch_parser.py
+- [[Verify _check_lint handles file paths with curly braces safely.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_operations_edge_cases.py
+- [[Verify content-analysis logic after dead-code removal.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_operations_edge_cases.py
+- [[When all operations are valid, all files are written.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_patch_parser.py
+- [[When no content sample is provided and extension is unknown → not binary.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_operations_edge_cases.py
+- [[When the linter binary is not installed, skip gracefully.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_operations_edge_cases.py
+- [[When the linter exits non-zero, result should capture output.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_operations_edge_cases.py
+- [[Write - read back - verify exact match.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_tools_live.py
+- [[Write content to a file, creating parent directories as needed.          Pipes c]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/file_operations.py
+- [[Write content to a file.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/file_tools.py
+- [[WriteResult]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/file_operations.py
+- [[_apply_add()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/patch_parser.py
+- [[_apply_delete must embed the actual file content in the diff, not a placeholder.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_patch_parser.py
+- [[_apply_delete()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/patch_parser.py
+- [[_apply_move()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/patch_parser.py
+- [[_apply_update()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/patch_parser.py
+- [[_assert_clean()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_tools_live.py
+- [[_check_file_reqs()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/file_tools.py
+- [[_check_file_staleness()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/file_tools.py
+- [[_check_sensitive_path()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/file_tools.py
+- [[_count_occurrences()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/patch_parser.py
+- [[_get_file_ops()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/file_tools.py
+- [[_get_max_read_chars()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/file_tools.py
+- [[_get_safe_write_root()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/file_operations.py
+- [[_handle_patch()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/file_tools.py
+- [[_handle_read_file()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/file_tools.py
+- [[_handle_search_files()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/file_tools.py
+- [[_handle_write_file()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/file_tools.py
+- [[_is_blocked_device()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/file_tools.py
+- [[_is_expected_write_exception()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/file_tools.py
+- [[_is_write_denied()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/file_operations.py
+- [[_update_read_timestamp()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/file_tools.py
+- [[_validate_operations()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/patch_parser.py
+- [[apply_v4a_operations()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/patch_parser.py
+- [[clear_file_ops_cache()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/file_tools.py
+- [[clear_read_tracker()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/file_tools.py
+- [[delete_file()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/file_operations.py
+- [[env()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_tools_live.py
+- [[file_operations.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/file_operations.py
+- [[file_ops()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_operations.py
+- [[file_tools.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/file_tools.py
+- [[get_read_files_summary()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/file_tools.py
+- [[mock_env()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_operations.py
+- [[move_file()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/file_operations.py
+- [[notify_other_tool_call()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/file_tools.py
+- [[ops()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_operations_edge_cases.py
+- [[ops()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_tools_live.py
+- [[parse_v4a_patch()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/patch_parser.py
+- [[patch_parser.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/patch_parser.py
+- [[patch_replace()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/file_operations.py
+- [[patch_tool()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/file_tools.py
+- [[patch_v4a()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/file_operations.py
+- [[populated_dir()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_tools_live.py
+- [[read_file()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/file_operations.py
+- [[read_file_raw()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/file_operations.py
+- [[read_file_tool()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/file_tools.py
+- [[reset_file_dedup()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/file_tools.py
+- [[search()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/file_operations.py
+- [[search() should proceed normally when the path exists.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_operations.py
+- [[search() should report error when rg returns exit code 2.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_operations.py
+- [[search() should return an error when the path doesn't exist.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_operations.py
+- [[search(target='files') should also return error for bad paths.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_operations.py
+- [[search_tool()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/file_tools.py
+- [[test_file_operations.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_operations.py
+- [[test_file_operations_edge_cases.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_operations_edge_cases.py
+- [[test_file_tools_live.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_tools_live.py
+- [[test_patch_parser.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_patch_parser.py
+- [[write_file()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/file_operations.py
+- [[write_file_tool()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/file_tools.py
+- [[~rootfile.txt should attempt expansion (valid username).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_tools_live.py
+
+## Live Query (requires Dataview plugin)
+
+```dataview
+TABLE source_file, type FROM #community/Community_11
+SORT file.name ASC
+```
+
+## Connections to other communities
+- 20 edges to [[_COMMUNITY_Community 4]]
+- 2 edges to [[_COMMUNITY_Community 8]]
+- 2 edges to [[_COMMUNITY_Community 17]]
+- 1 edge to [[_COMMUNITY_Community 9]]
+
+## Top bridge nodes
+- [[file_operations.py]] - degree 22, connects to 2 communities
+- [[OperationType]] - degree 32, connects to 1 community
+- [[patch_parser.py]] - degree 13, connects to 1 community
+- [[TestLocalEnvironmentExecute]] - degree 12, connects to 1 community
+- [[TestTerminalOutputCleanliness]] - degree 12, connects to 1 community

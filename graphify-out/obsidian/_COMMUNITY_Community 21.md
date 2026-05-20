@@ -1,0 +1,190 @@
+---
+type: community
+cohesion: 0.01
+members: 171
+---
+
+# Community 21
+
+**Cohesion:** 0.01 - loosely connected
+**Members:** 171 nodes
+
+## Members
+- [[._make_response()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[.test_already_hyphenated_unchanged()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[.test_api_key()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[.test_api_key_uses_api_key()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[.test_assistant_cache_control_blocks_are_preserved()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[.test_auto_refresh_on_expired_creds()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[.test_auto_tool_choice()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[.test_basic_kwargs()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[.test_cache_control_stripped_from_thinking_blocks()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[.test_circular_reference_does_not_recurse_forever()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[.test_claude_3_5_sonnet()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[.test_claude_3_opus()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[.test_context_length_clamp()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[.test_context_length_no_clamp_when_larger()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[.test_converts_data_url_image_blocks_to_base64_anthropic_image_blocks()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[.test_converts_data_url_image_to_anthropic_image_block()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[.test_converts_dots_to_hyphens()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[.test_converts_openai_to_anthropic_format()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[.test_converts_remote_image_url_to_anthropic_image_block()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[.test_converts_tool_calls()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[.test_converts_tool_results()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[.test_converts_user_image_url_blocks_to_anthropic_image_blocks()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[.test_custom_base_url()_2]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[.test_deep_nesting_is_capped()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[.test_default_max_tokens_date_stamped_model()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[.test_default_max_tokens_older_model()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[.test_default_max_tokens_opus_4_6()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[.test_default_max_tokens_sonnet_4_6()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[.test_default_max_tokens_unknown_model_uses_highest()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[.test_default_max_tokens_uses_model_output_limit()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[.test_does_not_resolve_primary_api_key_as_native_anthropic_token()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[.test_empty()_2]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[.test_empty_cached_assistant_tool_turn_converts_without_empty_text_block()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[.test_empty_content_after_strip_gets_placeholder()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[.test_empty_tools()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[.test_empty_user_message_list_gets_placeholder()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[.test_empty_user_message_string_gets_placeholder()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[.test_expired_token()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[.test_explicit_max_tokens_overrides_default()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[.test_extracts_system_prompt()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[.test_failed_refresh_returns_none()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[.test_falls_back_to_api_key_when_no_oauth_sources_exist()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[.test_falls_back_to_claude_code_credentials()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[.test_falls_back_to_claude_code_oauth_token()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[.test_falls_back_to_token()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[.test_ignores_primary_api_key_for_native_anthropic_resolution()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[.test_jwt_token()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[.test_keeps_static_anthropic_token_when_only_non_refreshable_claude_key_exists()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[.test_leaves_bare_name()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[.test_longest_prefix_wins()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[.test_managed_key()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[.test_merges_consecutive_tool_results()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[.test_merges_consecutive_user_messages()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[.test_minimax_anthropic_endpoint_uses_bearer_auth_for_regular_api_keys()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[.test_minimax_cn_anthropic_endpoint_omits_tool_streaming_beta()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[.test_multi_turn_conversation_preserves_only_last()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[.test_no_expiry_but_has_token()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[.test_no_text_content()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[.test_object_with_dunder_dict()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[.test_opus_4_6()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[.test_opus_4_6_variant()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[.test_plain_values_pass_through()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[.test_prefers_oauth_token_over_api_key()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[.test_prefers_refreshable_claude_code_credentials_over_static_anthropic_token()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[.test_preserve_dots_for_alibaba_dashscope()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[.test_preserved_thinking_blocks_are_rehydrated_before_tool_use()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[.test_preserves_existing_fields()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[.test_preserves_proper_alternation()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[.test_pydantic_like_model_dump()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[.test_raises_when_claude_not_installed()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[.test_reads_valid_credentials()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[.test_reasoning_config_maps_to_adaptive_thinking_for_4_6_models()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[.test_reasoning_config_maps_to_manual_thinking_for_pre_4_6_models()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[.test_reasoning_config_maps_xhigh_to_max_effort_for_4_6_models()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[.test_reasoning_disabled()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[.test_redacted_thinking_with_data_preserved()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[.test_redacted_thinking_without_data_dropped()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[.test_required_tool_choice()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[.test_returns_none_for_empty_access_token()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[.test_returns_none_for_missing_file()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[.test_returns_none_for_missing_oauth_key()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[.test_returns_none_on_keyboard_interrupt()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[.test_returns_none_when_no_creds_found()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[.test_returns_none_with_no_creds()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[.test_returns_none_without_refresh_token()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[.test_returns_token_from_credential_files()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[.test_returns_token_from_env_var()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[.test_setup_token()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[.test_setup_token_uses_auth_token()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[.test_shared_sibling_objects_are_not_falsely_detected_as_cycles()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[.test_signed_thinking_preserved_on_last_turn()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[.test_simple_dict()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[.test_sonnet_4_6()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[.test_sonnet_4_date_stamped()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[.test_specific_tool_choice()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[.test_static_env_oauth_token_does_not_block_refreshable_claude_creds()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[.test_stop_reason_mapping()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[.test_strips_anthropic_prefix()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[.test_strips_anthropic_prefix()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[.test_strips_orphaned_tool_result()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[.test_strips_orphaned_tool_result_preserves_valid()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[.test_strips_orphaned_tool_use()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[.test_successful_refresh()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[.test_system_with_cache_control()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[.test_text_response()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[.test_thinking_response()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[.test_thinking_response_preserves_signature()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[.test_thinking_stripped_from_merged_consecutive_assistants()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[.test_thinking_stripped_from_non_last_assistant()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[.test_tool_cache_control_is_preserved_on_tool_result_block()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[.test_tool_use_response()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[.test_unknown_future_model()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[.test_unsigned_thinking_downgraded_to_text_on_last_turn()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[.test_user_message_with_empty_text_blocks_gets_placeholder()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[.test_valid_token()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[.test_whitespace_only_user_message_gets_placeholder()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[.test_writes_new_file()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[A signed thinking block on the last assistant message is kept.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[After subprocess completes, reads credentials from Claude Code files.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[AlibabaDashScope use dots in model names (e.g. qwen3.5-plus). Fixes 1739.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[Circular dict reference should be stringified, not infinite-loop.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[Date-stamped model IDs should resolve via substring match.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[Empty content list for user messages should get placeholder block.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[Empty user message strings should get '(empty message)' placeholder.          An]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[Falls back to CLAUDE_CODE_OAUTH_TOKEN env var when no cred files.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[Full multi-turn conversation only last assistant keeps thinking.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[If stripping thinking leaves an empty message, a placeholder is added.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[Names already in Anthropic format should pass through.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[No clamping when context_length exceeds output limit.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[OpenRouter uses dots (4.6), Anthropic uses hyphens (4-6).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[Orphaned tool_results are stripped while valid ones survive.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[Redacted thinking with 'data' field is kept on last turn.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[Redacted thinking without 'data' is dropped — can't be validated.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[Returns None gracefully when user interrupts the flow.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[Returns None when subprocess completes but no credentials are found.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[TestBuildAnthropicClient]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[TestBuildAnthropicKwargs]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[TestConvertMessages]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[TestConvertTools]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[TestGetAnthropicMaxOutput]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[TestIsClaudeCodeTokenValid]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[TestIsOAuthToken]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[TestNormalizeModelName]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[TestNormalizeResponse]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[TestReadClaudeCodeCredentials]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[TestRefreshOauthToken]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[TestResolveAnthropicToken]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[TestResolveWithRefresh]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[TestRoleAlternation]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[TestRunOauthSetupToken]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[TestThinkingBlockSignatureManagement]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[TestToPlainData]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[TestToolChoice]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[TestWriteClaudeCodeCredentials]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[Tests for agentanthropic_adapter.py — Anthropic Messages API adapter.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[Tests for the thinking block handling strategy     strip from old turns, preser]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[Thinking blocks are removed from all assistant messages except the last.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[Two siblings referencing the same dict must both be converted.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[Unknown future models should get the highest known limit.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[Unsigned thinking blocks on the last turn become text blocks.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[User message with only empty text blocks should get placeholder.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[User-specified max_tokens should be respected.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[When consecutive assistants are merged, second one's thinking is dropped.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[When cred file has expired token + refresh token, auto-refresh is attempted.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[When max_tokens is None, use the model's native output limit.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[Whitespace-only user messages should also get placeholder.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[cache_control markers are removed from thinkingredacted_thinking blocks.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[claude-3-5-sonnet' should match before 'claude-3-5'.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[max_tokens should be clamped to context_length if it's smaller.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[test_anthropic_adapter.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+- [[tool_result with no matching tool_use should be stripped.          This happens]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_anthropic_adapter.py
+
+## Live Query (requires Dataview plugin)
+
+```dataview
+TABLE source_file, type FROM #community/Community_21
+SORT file.name ASC
+```

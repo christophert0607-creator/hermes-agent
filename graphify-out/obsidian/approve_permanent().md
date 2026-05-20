@@ -1,0 +1,20 @@
+---
+source_file: "/home/tsukii0607/.hermes/hermes-agent/tools/approval.py"
+type: "code"
+community: "Community 70"
+location: "L336"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_70
+---
+
+# approve_permanent()
+
+## Connections
+- [[Add a pattern to the permanent allowlist.]] - `rationale_for` [EXTRACTED]
+- [[approval.py]] - `contains` [EXTRACTED]
+- [[check_all_command_guards()]] - `calls` [INFERRED]
+- [[check_dangerous_command()]] - `calls` [INFERRED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_70

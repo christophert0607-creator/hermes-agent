@@ -1,0 +1,17 @@
+---
+source_file: "/home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_gateway_inactivity_timeout.py"
+type: "rationale"
+community: "Community 162"
+location: "L83"
+tags:
+  - graphify/rationale
+  - graphify/EXTRACTED
+  - community/Community_162
+---
+
+# Test the staged inactivity warning before full timeout.
+
+## Connections
+- [[TestStagedInactivityWarning]] - `rationale_for` [EXTRACTED]
+
+#graphify/rationale #graphify/EXTRACTED #community/Community_162

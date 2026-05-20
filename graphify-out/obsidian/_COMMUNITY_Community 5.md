@@ -1,0 +1,705 @@
+---
+type: community
+cohesion: 0.01
+members: 665
+---
+
+# Community 5
+
+**Cohesion:** 0.01 - loosely connected
+**Members:** 665 nodes
+
+## Members
+- [[.__enter__()_2]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/holographic/store.py
+- [[.__exit__()_2]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/holographic/store.py
+- [[.__init__()_189]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/tool_call_parsers/glm47_parser.py
+- [[.__init__()_142]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/byterover/__init__.py
+- [[.__init__()_134]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/retaindb/__init__.py
+- [[.__init__()_147]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/context_engine/__init__.py
+- [[.__init__()_146]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/hindsight/__init__.py
+- [[.__init__()_145]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/holographic/__init__.py
+- [[.__init__()_139]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/__init__.py
+- [[.__init__()_137]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/mem0/__init__.py
+- [[.__init__()_141]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/openviking/__init__.py
+- [[.__init__()_131]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/__init__.py
+- [[.__init__()_136]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/retaindb/__init__.py
+- [[.__init__()_132]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/supermemory/__init__.py
+- [[.__init__()_133]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/supermemory/__init__.py
+- [[.__init__()_140]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/openviking/__init__.py
+- [[.__init__()_135]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/retaindb/__init__.py
+- [[.__init__()_143]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/holographic/retrieval.py
+- [[.__init__()_144]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/holographic/store.py
+- [[.__init__()_66]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_provider.py
+- [[.__init__()_65]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_user_id.py
+- [[._auto_extract_facts()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/holographic/__init__.py
+- [[._compute_hrr_vector()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/holographic/store.py
+- [[._dispatch()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/retaindb/__init__.py
+- [[._do_session_init()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/__init__.py
+- [[._ensure_session()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/__init__.py
+- [[._extract_entities()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/holographic/store.py
+- [[._filter_fields()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_provider.py
+- [[._flush_row()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/retaindb/__init__.py
+- [[._format_first_turn_context()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/__init__.py
+- [[._fts_candidates()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/holographic/retrieval.py
+- [[._get_client()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/hindsight/__init__.py
+- [[._get_client()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/mem0/__init__.py
+- [[._get_conn()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/retaindb/__init__.py
+- [[._handle_fact_feedback()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/holographic/__init__.py
+- [[._handle_fact_store()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/holographic/__init__.py
+- [[._headers()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/retaindb/__init__.py
+- [[._headers()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/openviking/__init__.py
+- [[._init_db()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/retaindb/__init__.py
+- [[._init_db()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/holographic/store.py
+- [[._is_breaker_open()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/mem0/__init__.py
+- [[._link_fact_entity()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/holographic/store.py
+- [[._loop()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/retaindb/__init__.py
+- [[._parse_function_call()]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/tool_call_parsers/qwen3_coder_parser.py
+- [[._pending_rows()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/retaindb/__init__.py
+- [[._prefetch_agent_model()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/retaindb/__init__.py
+- [[._prefetch_context()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/retaindb/__init__.py
+- [[._prefetch_dialectic()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/retaindb/__init__.py
+- [[._read_filters()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/mem0/__init__.py
+- [[._rebuild_bank()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/holographic/store.py
+- [[._record_failure()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/mem0/__init__.py
+- [[._record_success()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/mem0/__init__.py
+- [[._resolve_entity()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/holographic/store.py
+- [[._resolve_tool_container_tag()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/supermemory/__init__.py
+- [[._row_to_dict()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/holographic/store.py
+- [[._score_facts_by_vector()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/holographic/retrieval.py
+- [[._seed_soul()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/retaindb/__init__.py
+- [[._temporal_decay()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/holographic/retrieval.py
+- [[._tool_add_resource()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/openviking/__init__.py
+- [[._tool_browse()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/openviking/__init__.py
+- [[._tool_curate()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/byterover/__init__.py
+- [[._tool_forget()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/supermemory/__init__.py
+- [[._tool_profile()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/supermemory/__init__.py
+- [[._tool_query()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/byterover/__init__.py
+- [[._tool_read()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/openviking/__init__.py
+- [[._tool_remember()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/openviking/__init__.py
+- [[._tool_search()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/openviking/__init__.py
+- [[._tool_search()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/supermemory/__init__.py
+- [[._tool_status()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/byterover/__init__.py
+- [[._tool_store()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/supermemory/__init__.py
+- [[._truncate_to_budget()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/__init__.py
+- [[._url()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/openviking/__init__.py
+- [[._write_filters()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/mem0/__init__.py
+- [[.add_fact()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/holographic/store.py
+- [[.add_memory()_2]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/retaindb/__init__.py
+- [[.add_memory()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/supermemory/__init__.py
+- [[.ask_user()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/retaindb/__init__.py
+- [[.close()_13]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/holographic/store.py
+- [[.contradict()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/holographic/retrieval.py
+- [[.delete_file()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/retaindb/__init__.py
+- [[.delete_memory()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/retaindb/__init__.py
+- [[.enqueue()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/retaindb/__init__.py
+- [[.forget_by_query()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/supermemory/__init__.py
+- [[.forget_memory()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/supermemory/__init__.py
+- [[.get()_3]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/openviking/__init__.py
+- [[.get_agent_model()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/retaindb/__init__.py
+- [[.get_config_schema()_6]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/byterover/__init__.py
+- [[.get_config_schema()_8]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/hindsight/__init__.py
+- [[.get_config_schema()_7]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/holographic/__init__.py
+- [[.get_config_schema()_4]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/__init__.py
+- [[.get_config_schema()_3]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/mem0/__init__.py
+- [[.get_config_schema()_5]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/openviking/__init__.py
+- [[.get_config_schema()_2]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/retaindb/__init__.py
+- [[.get_config_schema()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/supermemory/__init__.py
+- [[.get_config_schema()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/memory_provider.py
+- [[.get_file()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/retaindb/__init__.py
+- [[.get_profile()_2]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/retaindb/__init__.py
+- [[.get_profile()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/supermemory/__init__.py
+- [[.get_tool_schemas()_9]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/byterover/__init__.py
+- [[.get_tool_schemas()_11]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/hindsight/__init__.py
+- [[.get_tool_schemas()_10]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/holographic/__init__.py
+- [[.get_tool_schemas()_7]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/__init__.py
+- [[.get_tool_schemas()_6]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/mem0/__init__.py
+- [[.get_tool_schemas()_8]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/openviking/__init__.py
+- [[.get_tool_schemas()_5]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/retaindb/__init__.py
+- [[.get_tool_schemas()_4]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/supermemory/__init__.py
+- [[.get_tool_schemas()_3]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_provider.py
+- [[.get_tool_schemas()_2]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_user_id.py
+- [[.handle_tool_call()_11]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/byterover/__init__.py
+- [[.handle_tool_call()_13]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/hindsight/__init__.py
+- [[.handle_tool_call()_12]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/holographic/__init__.py
+- [[.handle_tool_call()_9]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/__init__.py
+- [[.handle_tool_call()_8]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/mem0/__init__.py
+- [[.handle_tool_call()_10]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/openviking/__init__.py
+- [[.handle_tool_call()_7]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/retaindb/__init__.py
+- [[.handle_tool_call()_6]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/supermemory/__init__.py
+- [[.handle_tool_call()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/memory_provider.py
+- [[.handle_tool_call()_5]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_provider.py
+- [[.handle_tool_call()_4]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_user_id.py
+- [[.health()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/openviking/__init__.py
+- [[.ingest_conversation()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/supermemory/__init__.py
+- [[.ingest_file()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/retaindb/__init__.py
+- [[.ingest_session()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/retaindb/__init__.py
+- [[.initialize()_8]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/byterover/__init__.py
+- [[.initialize()_10]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/hindsight/__init__.py
+- [[.initialize()_9]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/holographic/__init__.py
+- [[.initialize()_6]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/__init__.py
+- [[.initialize()_5]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/mem0/__init__.py
+- [[.initialize()_7]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/openviking/__init__.py
+- [[.initialize()_4]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/retaindb/__init__.py
+- [[.initialize()_3]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/supermemory/__init__.py
+- [[.initialize()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_provider.py
+- [[.initialize()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_user_id.py
+- [[.is_available()_7]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/byterover/__init__.py
+- [[.is_available()_9]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/hindsight/__init__.py
+- [[.is_available()_8]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/holographic/__init__.py
+- [[.is_available()_5]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/__init__.py
+- [[.is_available()_4]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/mem0/__init__.py
+- [[.is_available()_6]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/openviking/__init__.py
+- [[.is_available()_3]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/retaindb/__init__.py
+- [[.is_available()_2]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/supermemory/__init__.py
+- [[.is_available()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_provider.py
+- [[.is_available()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_user_id.py
+- [[.list_facts()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/holographic/store.py
+- [[.list_files()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/retaindb/__init__.py
+- [[.on_delegation()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/memory_provider.py
+- [[.on_memory_write()_7]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/byterover/__init__.py
+- [[.on_memory_write()_8]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/holographic/__init__.py
+- [[.on_memory_write()_5]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/__init__.py
+- [[.on_memory_write()_6]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/openviking/__init__.py
+- [[.on_memory_write()_4]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/retaindb/__init__.py
+- [[.on_memory_write()_3]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/supermemory/__init__.py
+- [[.on_memory_write()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/memory_provider.py
+- [[.on_memory_write()_2]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_provider.py
+- [[.on_pre_compress()_3]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/byterover/__init__.py
+- [[.on_pre_compress()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/memory_provider.py
+- [[.on_pre_compress()_2]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_provider.py
+- [[.on_session_end()_7]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/holographic/__init__.py
+- [[.on_session_end()_5]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/__init__.py
+- [[.on_session_end()_6]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/openviking/__init__.py
+- [[.on_session_end()_4]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/supermemory/__init__.py
+- [[.on_session_end()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/memory_provider.py
+- [[.on_session_end()_3]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_provider.py
+- [[.on_turn_start()_4]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/__init__.py
+- [[.on_turn_start()_3]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/supermemory/__init__.py
+- [[.on_turn_start()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/memory_provider.py
+- [[.on_turn_start()_2]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_provider.py
+- [[.parse()_2]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/tool_call_parsers/deepseek_v3_1_parser.py
+- [[.parse()_8]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/tool_call_parsers/deepseek_v3_parser.py
+- [[.parse()_5]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/tool_call_parsers/glm45_parser.py
+- [[.parse()_6]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/tool_call_parsers/hermes_parser.py
+- [[.parse()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/tool_call_parsers/kimi_k2_parser.py
+- [[.parse()_4]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/tool_call_parsers/llama_parser.py
+- [[.parse()_7]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/tool_call_parsers/longcat_parser.py
+- [[.parse()]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/tool_call_parsers/mistral_parser.py
+- [[.parse()_3]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/tool_call_parsers/qwen3_coder_parser.py
+- [[.post()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/openviking/__init__.py
+- [[.post_setup()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/hindsight/__init__.py
+- [[.post_setup()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/__init__.py
+- [[.prefetch()_8]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/byterover/__init__.py
+- [[.prefetch()_10]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/hindsight/__init__.py
+- [[.prefetch()_9]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/holographic/__init__.py
+- [[.prefetch()_6]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/__init__.py
+- [[.prefetch()_5]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/mem0/__init__.py
+- [[.prefetch()_7]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/openviking/__init__.py
+- [[.prefetch()_4]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/retaindb/__init__.py
+- [[.prefetch()_3]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/supermemory/__init__.py
+- [[.prefetch()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/memory_provider.py
+- [[.prefetch()_2]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_provider.py
+- [[.prefetch()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_user_id.py
+- [[.probe()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/holographic/retrieval.py
+- [[.query_context()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/retaindb/__init__.py
+- [[.queue_prefetch()_6]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/byterover/__init__.py
+- [[.queue_prefetch()_7]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/hindsight/__init__.py
+- [[.queue_prefetch()_4]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/__init__.py
+- [[.queue_prefetch()_3]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/mem0/__init__.py
+- [[.queue_prefetch()_5]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/openviking/__init__.py
+- [[.queue_prefetch()_2]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/retaindb/__init__.py
+- [[.queue_prefetch()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/memory_provider.py
+- [[.queue_prefetch()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_provider.py
+- [[.read_file_content()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/retaindb/__init__.py
+- [[.reason()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/holographic/retrieval.py
+- [[.rebuild_all_vectors()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/holographic/store.py
+- [[.record_feedback()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/holographic/store.py
+- [[.register_cli_command()_2]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/context_engine/__init__.py
+- [[.register_cli_command()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/__init__.py
+- [[.register_context_engine()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/context_engine/__init__.py
+- [[.register_hook()_2]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/context_engine/__init__.py
+- [[.register_hook()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/__init__.py
+- [[.register_memory_provider()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/context_engine/__init__.py
+- [[.register_memory_provider()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/__init__.py
+- [[.register_tool()_2]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/context_engine/__init__.py
+- [[.register_tool()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/__init__.py
+- [[.related()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/holographic/retrieval.py
+- [[.remove_fact()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/holographic/store.py
+- [[.request()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/retaindb/__init__.py
+- [[.save_config()_5]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/hindsight/__init__.py
+- [[.save_config()_4]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/holographic/__init__.py
+- [[.save_config()_3]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/__init__.py
+- [[.save_config()_2]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/mem0/__init__.py
+- [[.save_config()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/supermemory/__init__.py
+- [[.save_config()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/memory_provider.py
+- [[.search()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/retaindb/__init__.py
+- [[.search()_2]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/holographic/retrieval.py
+- [[.search_facts()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/holographic/store.py
+- [[.search_memories()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/supermemory/__init__.py
+- [[.seed_agent_identity()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/retaindb/__init__.py
+- [[.shutdown()_10]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/byterover/__init__.py
+- [[.shutdown()_12]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/hindsight/__init__.py
+- [[.shutdown()_11]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/holographic/__init__.py
+- [[.shutdown()_8]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/__init__.py
+- [[.shutdown()_6]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/mem0/__init__.py
+- [[.shutdown()_9]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/openviking/__init__.py
+- [[.shutdown()_5]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/retaindb/__init__.py
+- [[.shutdown()_3]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/supermemory/__init__.py
+- [[.shutdown()_4]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/retaindb/__init__.py
+- [[.shutdown()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/memory_provider.py
+- [[.shutdown()_2]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_provider.py
+- [[.shutdown()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_user_id.py
+- [[.sync_turn()_8]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/byterover/__init__.py
+- [[.sync_turn()_10]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/hindsight/__init__.py
+- [[.sync_turn()_9]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/holographic/__init__.py
+- [[.sync_turn()_6]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/__init__.py
+- [[.sync_turn()_5]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/mem0/__init__.py
+- [[.sync_turn()_7]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/openviking/__init__.py
+- [[.sync_turn()_4]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/retaindb/__init__.py
+- [[.sync_turn()_3]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/supermemory/__init__.py
+- [[.sync_turn()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/memory_provider.py
+- [[.sync_turn()_2]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_provider.py
+- [[.sync_turn()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_user_id.py
+- [[.system_prompt_block()_8]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/byterover/__init__.py
+- [[.system_prompt_block()_10]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/hindsight/__init__.py
+- [[.system_prompt_block()_9]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/holographic/__init__.py
+- [[.system_prompt_block()_6]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/__init__.py
+- [[.system_prompt_block()_5]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/mem0/__init__.py
+- [[.system_prompt_block()_7]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/openviking/__init__.py
+- [[.system_prompt_block()_4]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/retaindb/__init__.py
+- [[.system_prompt_block()_3]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/supermemory/__init__.py
+- [[.system_prompt_block()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/memory_provider.py
+- [[.system_prompt_block()_2]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_provider.py
+- [[.system_prompt_block()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_user_id.py
+- [[.test_add_provider()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_provider.py
+- [[.test_build_memory_context_block_empty_input()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_provider.py
+- [[.test_build_memory_context_block_wraps_content()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_provider.py
+- [[.test_builtin_plus_external()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_provider.py
+- [[.test_cannot_instantiate_abstract()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_provider.py
+- [[.test_concrete_provider_works()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_provider.py
+- [[.test_default_from_falls_back_to_static_default()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_provider.py
+- [[.test_default_from_resolves_dynamic_default()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_provider.py
+- [[.test_default_from_with_no_ref_value()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_provider.py
+- [[.test_default_optional_hooks_are_noop()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_provider.py
+- [[.test_different_users_get_different_ids()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_user_id.py
+- [[.test_discover_finds_providers()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_provider.py
+- [[.test_empty_manager()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_provider.py
+- [[.test_fenced_block_separates_user_from_recall()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_provider.py
+- [[.test_gateway_user_id_overrides_default()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_user_id.py
+- [[.test_gateway_user_id_overrides_peer_name()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_user_id.py
+- [[.test_get_provider_by_name()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_provider.py
+- [[.test_handle_tool_call_routes_to_provider()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_provider.py
+- [[.test_handle_tool_call_unknown_returns_error()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_provider.py
+- [[.test_handle_unknown_tool()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_provider.py
+- [[.test_has_tool_returns_false_for_builtin_tools()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_provider.py
+- [[.test_has_tool_returns_true_for_provider_tools()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_provider.py
+- [[.test_initialize_all()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_provider.py
+- [[.test_load_nonexistent_returns_none()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_provider.py
+- [[.test_load_provider_by_name()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_provider.py
+- [[.test_multiple_providers_all_receive_user_id()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_user_id.py
+- [[.test_multiple_providers_route_to_correct_one()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_provider.py
+- [[.test_no_user_id_falls_back_to_config()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_user_id.py
+- [[.test_no_user_id_no_config_uses_hermes_user()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_user_id.py
+- [[.test_no_user_id_preserves_config_peer_name()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_user_id.py
+- [[.test_no_user_id_when_cli()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_user_id.py
+- [[.test_on_pre_compress()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_provider.py
+- [[.test_on_session_end()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_provider.py
+- [[.test_on_turn_start()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_provider.py
+- [[.test_prefetch_failure_doesnt_block()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_provider.py
+- [[.test_prefetch_merges_results()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_provider.py
+- [[.test_prefetch_skips_empty()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_provider.py
+- [[.test_queue_prefetch_all()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_provider.py
+- [[.test_sanitize_context_case_insensitive()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_provider.py
+- [[.test_sanitize_context_strips_fence_escapes()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_provider.py
+- [[.test_second_external_rejected()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_provider.py
+- [[.test_shutdown_all_reverse_order()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_provider.py
+- [[.test_sync_all()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_provider.py
+- [[.test_sync_failure_doesnt_block_others()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_provider.py
+- [[.test_system_prompt_failure_doesnt_block()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_provider.py
+- [[.test_system_prompt_merges_blocks()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_provider.py
+- [[.test_system_prompt_skips_empty()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_provider.py
+- [[.test_tool_name_conflict_first_wins()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_provider.py
+- [[.test_tool_names_include_all_providers()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_provider.py
+- [[.test_tool_routing()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_provider.py
+- [[.test_tool_schemas_collected()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_provider.py
+- [[.test_user_id_forwarded_to_provider()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_user_id.py
+- [[.test_user_id_none_by_default()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_user_id.py
+- [[.test_user_id_none_not_forwarded()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_user_id.py
+- [[.test_user_id_stored_on_agent()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_user_id.py
+- [[.test_when_and_default_from_combined()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_provider.py
+- [[.test_when_clause_filters_fields()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_provider.py
+- [[.test_when_clause_no_condition_always_shown()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_provider.py
+- [[.update_fact()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/holographic/store.py
+- [[.upload_file()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/retaindb/__init__.py
+- [[ABC cannot be instantiated directly.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_provider.py
+- [[AIAgent should have None user_id when not provided (CLI mode).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_user_id.py
+- [[AIAgent should store user_id as instance attribute.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_user_id.py
+- [[Abstract base class for memory providers.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/memory_provider.py
+- [[Abstract base class for pluggable memory providers.  Memory providers give the a]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/memory_provider.py
+- [[All registered providers in order.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/memory_manager.py
+- [[Bag-of-words bundle of atom vectors for each token.      Tokenizes by lowercasi]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/holographic/holographic.py
+- [[Base class for tool call parsers.      Each parser knows how to extract structur]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/tool_call_parsers/__init__.py
+- [[Browse facts ordered by trust_score descending.          Optionally filter by ca]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/holographic/store.py
+- [[ByteRover persistent memory via the brv CLI.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/byterover/__init__.py
+- [[ByteRoverMemoryProvider]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/byterover/__init__.py
+- [[CLI sessions should not have user_id in kwargs.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_user_id.py
+- [[Called at the start of each turn with the user message.          Use for turn-co]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/memory_provider.py
+- [[Called before context compression discards old messages.          Use to extract]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/memory_provider.py
+- [[Called on the PARENT agent when a subagent completes.          The parent's memo]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/memory_provider.py
+- [[Called when a session ends (explicit exit or timeout).          Use for end-of-s]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/memory_provider.py
+- [[Called when the built-in memory tool writes an entry.          action 'add', 'r]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/memory_provider.py
+- [[Check if Honcho is configured. No network calls.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/__init__.py
+- [[Check if OpenViking endpoint is configured. No network calls.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/openviking/__init__.py
+- [[Check if brv CLI is installed. No network calls.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/byterover/__init__.py
+- [[Circular convolution = element-wise phase addition.      Binding associates two]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/holographic/holographic.py
+- [[Circular correlation = element-wise phase subtraction.      Unbinding retrieves]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/holographic/holographic.py
+- [[Clean shutdown — flush queues, close connections.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/memory_provider.py
+- [[Close the database connection.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/holographic/store.py
+- [[Cloud browser provider abstraction.  Import the ABC so callers can do      fro]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/browser_providers/__init__.py
+- [[Commit the session to trigger memory extraction.          OpenViking automatical]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/openviking/__init__.py
+- [[Compositional entity query using HRR algebra.          Unbinds entity from memor]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/holographic/retrieval.py
+- [[Compute and store HRR vector for a fact. No-op if numpy unavailable.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/holographic/store.py
+- [[Concrete implementation can be instantiated.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_provider.py
+- [[Consume prefetched results and return them as a context block.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/retaindb/__init__.py
+- [[Convert a sqlite3.Row to a plain dict.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/holographic/store.py
+- [[Create tables, indexes, and triggers if they do not exist. Enable WAL mode.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/holographic/store.py
+- [[Curate the conversation turn in background (non-blocking).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/byterover/__init__.py
+- [[Custom setup wizard — installs only the deps needed for the selected mode.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/hindsight/__init__.py
+- [[Decorator to register a parser class under a given name.      Usage         @re]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/tool_call_parsers/__init__.py
+- [[DeepSeek V3 tool call parser.  Format uses special unicode tokens     ｜tool▁ca]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/tool_call_parsers/deepseek_v3_parser.py
+- [[DeepSeek V3.1 tool call parser.  Similar to V3 but with a slightly different for]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/tool_call_parsers/deepseek_v3_1_parser.py
+- [[DeepSeekV31ToolCallParser]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/tool_call_parsers/deepseek_v3_1_parser.py
+- [[DeepSeekV3ToolCallParser]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/tool_call_parsers/deepseek_v3_parser.py
+- [[Delete a fact and its entity links. Returns True if the row existed.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/holographic/store.py
+- [[Deserialize bytes back to phase vector. Inverse of phases_to_bytes.      The .co]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/holographic/holographic.py
+- [[Deterministic phase vector via SHA-256 counter blocks.      Uses hashlib (not nu]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/holographic/holographic.py
+- [[Discover facts that share structural connections with an entity.          Unlike]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/holographic/retrieval.py
+- [[Explicit None user_id should not appear in kwargs.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_user_id.py
+- [[Exponential decay 0.5(age_days  half_life_days).          Returns 1.0 if deca]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/holographic/retrieval.py
+- [[Extract entity candidates from text using simple regex rules.          Rules app]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/holographic/store.py
+- [[Extract insights before context compression discards turns.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/byterover/__init__.py
+- [[FactRetriever]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/holographic/retrieval.py
+- [[Fake plugin context that captures register_context_engine calls.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/context_engine/__init__.py
+- [[FakeMemoryProvider]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_provider.py
+- [[Fields with 'when' are skipped if the condition doesn't match.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_provider.py
+- [[Fields without 'when' are always included.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_provider.py
+- [[File tools only require terminal backend availability.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/__init__.py
+- [[Filters for add — scoped to user + agent for attribution.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/mem0/__init__.py
+- [[Filters for searchget_all — scoped to user only for cross-session recall.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/mem0/__init__.py
+- [[Find an existing entity by name or alias (case-insensitive) or create one.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/holographic/store.py
+- [[Find potentially contradictory facts via entity overlap + content divergence.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/holographic/retrieval.py
+- [[Find the brv binary on PATH or well-known install locations.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/byterover/__init__.py
+- [[Fire a background dialectic query for the upcoming turn.          B5 Checks cad]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/__init__.py
+- [[Fire a background search to pre-load relevant context.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/openviking/__init__.py
+- [[Fire context + dialectic + agent model prefetches in background.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/retaindb/__init__.py
+- [[Fire on_session_end for the last active provider on process exit.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/openviking/__init__.py
+- [[Flush all pending messages to Honcho on session end.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/__init__.py
+- [[Format the prefetch context dict into a readable system prompt block.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/__init__.py
+- [[Full bidirectional memory via OpenViking context database.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/openviking/__init__.py
+- [[Full rebuild of a category's memory bank from all its fact vectors.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/holographic/store.py
+- [[Full-text search over facts using FTS5.          Returns a list of fact dicts or]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/holographic/store.py
+- [[GLM 4.5 (GLM-4-MoE) tool call parser.  Format uses custom arg_keyarg_value tags]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/tool_call_parsers/glm45_parser.py
+- [[GLM 4.7 tool call parser.  Same as GLM 4.5 but with slightly different regex pat]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/tool_call_parsers/glm47_parser.py
+- [[Get a parser instance by name.      Args         name Parser name (e.g., herm]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/tool_call_parsers/__init__.py
+- [[Get raw FTS5 candidates from the store.          Uses the store's database conne]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/holographic/retrieval.py
+- [[Glm45ToolCallParser]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/tool_call_parsers/glm45_parser.py
+- [[Glm45ToolCallParser_1]] - code
+- [[Glm47ToolCallParser]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/tool_call_parsers/glm47_parser.py
+- [[Handle a Honcho tool call, with lazy session init for tools-only mode.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/__init__.py
+- [[Handle a tool call for one of this provider's tools.          Must return a JSON]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/memory_provider.py
+- [[Hermes tool call parser.  Format tool_call{name func, arguments {...}]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/tool_call_parsers/hermes_parser.py
+- [[HermesToolCallParser_1]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/tool_call_parsers/hermes_parser.py
+- [[HermesToolCallParser]] - code
+- [[Hindsight long-term memory with knowledge graph and multi-strategy retrieval.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/hindsight/__init__.py
+- [[HindsightMemoryProvider]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/hindsight/__init__.py
+- [[Holographic Reduced Representations (HRR) with phase encoding.  HRRs are a vecto]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/holographic/holographic.py
+- [[Holographic memory with structured facts, entity resolution, and HRR retrieval.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/holographic/__init__.py
+- [[HolographicMemoryProvider]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/holographic/__init__.py
+- [[Honcho AI-native memory with dialectic Q&A and persistent user modeling.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/__init__.py
+- [[HonchoMemoryProvider]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/__init__.py
+- [[Hybrid keywordBM25 retrieval for the memory store.  Ported from KIK memory_agen]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/holographic/retrieval.py
+- [[Hybrid search FTS5 candidates → Jaccard rerank → trust weighting.          Pipe]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/holographic/retrieval.py
+- [[If one provider's sync fails, others still run.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_provider.py
+- [[Import a provider module and extract the MemoryProvider instance.      The modul]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/__init__.py
+- [[Import an engine module and extract the ContextEngine instance.      The module]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/context_engine/__init__.py
+- [[Initialize Honcho session manager.          Handles cron guard, recall_mode, se]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/__init__.py
+- [[Insert a fact and return its fact_id.          Deduplicates by content (UNIQUE c]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/holographic/store.py
+- [[Insert into fact_entities, silently ignore if the link already exists.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/holographic/store.py
+- [[Jaccard similarity coefficient A ∩ B  A ∪ B.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/holographic/retrieval.py
+- [[Kimi K2 tool call parser.  Format     tool_calls_section_begin     tool_c]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/tool_call_parsers/kimi_k2_parser.py
+- [[KimiK2ToolCallParser]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/tool_call_parsers/kimi_k2_parser.py
+- [[Lazily initialize the Honcho session (for tools-only mode).          Returns Tru]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/__init__.py
+- [[Llama 3.x  4 tool call parser.  Format The model outputs JSON objects with na]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/tool_call_parsers/llama_parser.py
+- [[LlamaToolCallParser]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/tool_call_parsers/llama_parser.py
+- [[Load and return a ContextEngine instance by name.      Returns None if the engin]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/context_engine/__init__.py
+- [[Load and return a MemoryProvider instance by name.      Returns None if the prov]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/__init__.py
+- [[Load config from env vars, with $HERMES_HOMEmem0.json overrides.      Environme]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/mem0/__init__.py
+- [[Load config from profile-scoped path, legacy path, or env vars.      Resolution]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/hindsight/__init__.py
+- [[Longcat Flash Chat tool call parser.  Same as Hermes but uses longcat_tool_call]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/tool_call_parsers/longcat_parser.py
+- [[LongcatToolCallParser]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/tool_call_parsers/longcat_parser.py
+- [[Mem0MemoryProvider]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/mem0/__init__.py
+- [[Memory providers are discovered from pluginsmemory directory.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_provider.py
+- [[MemoryManager — orchestrates the built-in memory provider plus at most ONE exter]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/memory_manager.py
+- [[MemoryProvider]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/memory_provider.py
+- [[MemoryProvider_1]] - code
+- [[MemoryStore]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/holographic/store.py
+- [[Minimal concrete provider for testing.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_provider.py
+- [[Minimal provider that records what initialize() receives.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_user_id.py
+- [[Mirror built-in memory writes as facts.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/holographic/__init__.py
+- [[Mirror built-in memory writes to ByteRover.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/byterover/__init__.py
+- [[Mirror built-in memory writes to OpenViking as explicit memories.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/openviking/__init__.py
+- [[Mirror built-in memory writes to RetainDB.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/retaindb/__init__.py
+- [[Mirror built-in user profile writes as Honcho conclusions.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/__init__.py
+- [[Mistral tool call IDs are 9-char alphanumeric strings.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/tool_call_parsers/mistral_parser.py
+- [[Mistral tool call parser.  Supports two formats depending on tokenizer version]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/tool_call_parsers/mistral_parser.py
+- [[MistralToolCallParser]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/tool_call_parsers/mistral_parser.py
+- [[Multi-entity compositional query — vector-space JOIN.          Given multiple en]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/holographic/retrieval.py
+- [[Multi-strategy fact retrieval with trust-weighted scoring.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/holographic/retrieval.py
+- [[No-op prefetch() now runs synchronously at turn start.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/byterover/__init__.py
+- [[Normalize Mem0 API response — v2 wraps results in {results ...}.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/mem0/__init__.py
+- [[Only one non-builtin provider is allowed.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_provider.py
+- [[OpenVikingMemoryProvider]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/openviking/__init__.py
+- [[Optional hooks have default no-op implementations.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_provider.py
+- [[Parse a single function=name...function block into a ToolCall.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/tool_call_parsers/qwen3_coder_parser.py
+- [[Parse raw model output text for tool calls.          Args             text Raw]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/tool_call_parsers/__init__.py
+- [[Parser for DeepSeek V3 tool calls.      Uses special unicode tokens with fullwid]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/tool_call_parsers/deepseek_v3_parser.py
+- [[Parser for DeepSeek V3.1 tool calls.      Slightly different regex than V3 func]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/tool_call_parsers/deepseek_v3_1_parser.py
+- [[Parser for GLM 4.5 (GLM-4-MoE) tool calls.      Uses tool_call...tool_call]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/tool_call_parsers/glm45_parser.py
+- [[Parser for GLM 4.7 tool calls.     Extends GLM 4.5 with updated regex patterns.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/tool_call_parsers/glm47_parser.py
+- [[Parser for Hermes-format tool calls.      Matches tool_call...tool_call tag]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/tool_call_parsers/hermes_parser.py
+- [[Parser for Kimi K2 tool calls.      Uses section beginend tokens wrapping indiv]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/tool_call_parsers/kimi_k2_parser.py
+- [[Parser for Llama 3.x and 4 JSON-format tool calls.      Finds JSON objects conta]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/tool_call_parsers/llama_parser.py
+- [[Parser for Longcat Flash Chat tool calls.     Identical logic to Hermes, just di]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/tool_call_parsers/longcat_parser.py
+- [[Parser for Mistral-format tool calls.      Detects format by checking if the con]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/tool_call_parsers/mistral_parser.py
+- [[Parser for Qwen 2.5 tool calls.     Same tool_call{name ..., arguments .]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/tool_call_parsers/qwen_parser.py
+- [[Parser for Qwen3-Coder XML-format tool calls.      Uses nested XML tags tool_c]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/tool_call_parsers/qwen3_coder_parser.py
+- [[Parses the input text and extracts all available tool calls.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/tool_call_parsers/deepseek_v3_parser.py
+- [[Partially update a fact. Trust is clamped to 0, 1.          Returns True if th]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/holographic/store.py
+- [[Persist a completed turn to the backend.          Called after each turn. Should]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/memory_provider.py
+- [[Phase cosine similarity. Range -1, 1.      Returns 1.0 for identical vectors,]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/holographic/holographic.py
+- [[Prefetch context must be wrapped in memory-context fence so the model     does]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_provider.py
+- [[Profile-scoped working directory for the brv context tree.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/byterover/__init__.py
+- [[Queue a background recall for the NEXT turn.          Called after each turn com]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/memory_provider.py
+- [[Queue turn for async ingest. Returns immediately.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/retaindb/__init__.py
+- [[Qwen 2.5 tool call parser.  Uses the same tool_call format as Hermes. Register]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/tool_call_parsers/qwen_parser.py
+- [[Qwen3-Coder tool call parser.  Format uses XML-style nested tags     tool_call]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/tool_call_parsers/qwen3_coder_parser.py
+- [[Qwen3CoderToolCallParser]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/tool_call_parsers/qwen3_coder_parser.py
+- [[QwenToolCallParser]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/tool_call_parsers/qwen_parser.py
+- [[Read the active memory provider name from config.yaml.      Returns the provider]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/__init__.py
+- [[Recall relevant context for the upcoming turn.          Called before each API c]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/memory_provider.py
+- [[Recompute all HRR vectors + banks from text. For recoverymigration.          Re]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/holographic/store.py
+- [[Record the conversation turn in Honcho (non-blocking).          Messages exceedi]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/__init__.py
+- [[Record the conversation turn in OpenViking's session (non-blocking).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/openviking/__init__.py
+- [[Record user feedback and adjust trust asymmetrically.          helpful=True  -]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/holographic/store.py
+- [[RecordingProvider]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_user_id.py
+- [[Register ByteRover as a memory provider plugin.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/byterover/__init__.py
+- [[Register Hindsight as a memory provider plugin.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/hindsight/__init__.py
+- [[Register Honcho as a memory provider plugin.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/__init__.py
+- [[Register Mem0 as a memory provider plugin.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/mem0/__init__.py
+- [[Register OpenViking as a memory provider plugin.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/openviking/__init__.py
+- [[Register RetainDB as a memory provider plugin.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/retaindb/__init__.py
+- [[Register the holographic memory provider with the plugin system.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/holographic/__init__.py
+- [[Retain conversation turn in background (non-blocking).          Respects retain_]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/hindsight/__init__.py
+- [[RetainDB cloud memory — durable queue, semantic search, dialectic synthesis, sha]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/retaindb/__init__.py
+- [[RetainDBMemoryProvider]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/retaindb/__init__.py
+- [[Return CLI commands for the active memory plugin only.      Only one memory]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/__init__.py
+- [[Return True if the circuit breaker is tripped (too many failures).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/mem0/__init__.py
+- [[Return a long-lived event loop running on a background thread.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/hindsight/__init__.py
+- [[Return config fields this provider needs for setup.          Used by 'hermes mem]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/memory_provider.py
+- [[Return prefetched dialectic context from background thread.          B1 Returns]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/__init__.py
+- [[Return prefetched results from the background thread.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/openviking/__init__.py
+- [[Return sorted list of registered parser names.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/tool_call_parsers/__init__.py
+- [[Return system prompt text, adapted by recall_mode.          B4 On the FIRST cal]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/__init__.py
+- [[Return text to include in the system prompt.          Called during system promp]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/memory_provider.py
+- [[Return the cached Hindsight client (created once, reused).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/hindsight/__init__.py
+- [[Return tool schemas, respecting recall_mode.          B1 context-only mode hide]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/__init__.py
+- [[Run brv query synchronously before the agent's first LLM call.          Blocks u]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/byterover/__init__.py
+- [[Run the full Honcho setup wizard after provider selection.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/__init__.py
+- [[SQLite-backed async write queue. Survives crashes — pending rows replay on start]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/retaindb/__init__.py
+- [[SQLite-backed fact store with entity resolution and trust scoring.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/holographic/store.py
+- [[SQLite-backed fact store with entity resolution and trust scoring. Single-user H]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/holographic/store.py
+- [[Scan pluginscontext_engine for available engines.      Returns list of (name,]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/context_engine/__init__.py
+- [[Scan pluginsmemory for available providers.      Returns list of (name, descri]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/__init__.py
+- [[Schedule coro on the shared loop and block until done.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/hindsight/__init__.py
+- [[Score facts by similarity to a target vector.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/holographic/retrieval.py
+- [[Send the turn to Mem0 for server-side fact extraction (non-blocking).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/mem0/__init__.py
+- [[Serialize phase vector to bytes. float64 tobytes — 8 KB at dim=1024.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/holographic/holographic.py
+- [[Shared session initialization logic for both eager and lazy paths.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/__init__.py
+- [[Signal-to-noise ratio estimate for holographic storage.      SNR = sqrt(dim  n_]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/holographic/holographic.py
+- [[Simple whitespace tokenization with lowercasing.          Strips common punctuat]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/holographic/retrieval.py
+- [[Simulate the setup wizard's field filtering logic.          Returns list of (key]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_provider.py
+- [[Split content into chunks that fit within the Honcho message limit.          Spl]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/__init__.py
+- [[Strip fence-escape sequences from provider output.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/memory_manager.py
+- [[Structured encoding content bound to ROLE_CONTENT, each entity bound to ROLE_EN]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/holographic/holographic.py
+- [[SupermemoryMemoryProvider]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/supermemory/__init__.py
+- [[Superposition via circular mean of complex exponentials.      Bundling merges mu]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/holographic/holographic.py
+- [[Test the 'when' clause and 'default_from' logic used by the     memory setup wiz]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_provider.py
+- [[TestAIAgentUserIdPropagation]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_user_id.py
+- [[TestHonchoUserIdScoping]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_user_id.py
+- [[TestMem0UserIdScoping]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_user_id.py
+- [[TestMemoryContextFencing]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_provider.py
+- [[TestMemoryManager]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_provider.py
+- [[TestMemoryManagerUserIdThreading]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_user_id.py
+- [[TestMemoryProviderABC]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_provider.py
+- [[TestPluginMemoryDiscovery]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_provider.py
+- [[TestSequentialDispatchRouting]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_provider.py
+- [[TestSetupFieldFiltering]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_provider.py
+- [[Tests for per-user memory scoping via user_id threading.  Verifies that gateway]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_user_id.py
+- [[Tests for the memory provider interface, manager, and builtin provider.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_provider.py
+- [[Thread-safe client accessor with lazy initialization.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/mem0/__init__.py
+- [[ToolCallParser_1]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/tool_call_parsers/__init__.py
+- [[ToolCallParser]] - code
+- [[Tools from different providers route to the right handler.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_provider.py
+- [[Track turn count for cadence and injection_frequency logic.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/__init__.py
+- [[Truncate text to fit within context_tokens budget if set.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/__init__.py
+- [[Try to convert a parameter value string to a native Python type.     Handles nul]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/tool_call_parsers/qwen3_coder_parser.py
+- [[Try to deserialize a string value to its native Python type.     Attempts json.l]] - rationale - /home/tsukii0607/.hermes/hermes-agent/environments/tool_call_parsers/glm45_parser.py
+- [[Two providers initialized with different user_ids should be scoped differently.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_user_id.py
+- [[Validate and resolve container_tag from tool call args.          Returns None (u]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/supermemory/__init__.py
+- [[Verify AIAgent stores user_id and passes it to memory init kwargs.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_user_id.py
+- [[Verify Honcho plugin uses gateway user_id for peer_name when provided.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_user_id.py
+- [[Verify Mem0 plugin uses gateway user_id when provided.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_user_id.py
+- [[Verify that memory provider tools are correctly routed through     memory_manage]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_provider.py
+- [[Verify user_id reaches providers via initialize_all.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_user_id.py
+- [[When user_id is in kwargs, cfg.peer_name should be overridden.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_user_id.py
+- [[When user_id is passed via kwargs, it should override the config default.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_user_id.py
+- [[Without user_id in kwargs, should use config default.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_user_id.py
+- [[Without user_id or config override, should default to 'hermes-user'.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_user_id.py
+- [[Without user_id, the config peer_name should be preserved.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_user_id.py
+- [[Wrap prefetched memory in a fenced block with system note.      The fence preven]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/memory_manager.py
+- [[Write config to $HERMES_HOMEhindsightconfig.json.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/hindsight/__init__.py
+- [[Write config to $HERMES_HOMEhoncho.json (Honcho SDK native format).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/__init__.py
+- [[Write config to $HERMES_HOMEmem0.json.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/mem0/__init__.py
+- [[Write config to config.yaml under plugins.hermes-memory-store.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/holographic/__init__.py
+- [[Write non-secret config to the provider's native location.          Called by 'h]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/memory_provider.py
+- [[_Client]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/retaindb/__init__.py
+- [[_EngineCollector]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/context_engine/__init__.py
+- [[_ProviderCollector]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/__init__.py
+- [[_SupermemoryClient]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/supermemory/__init__.py
+- [[_VikingClient]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/openviking/__init__.py
+- [[_WriteQueue]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/retaindb/__init__.py
+- [[__init__.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/browser_providers/__init__.py
+- [[_as_bool()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/supermemory/__init__.py
+- [[_atexit_commit_sessions()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/openviking/__init__.py
+- [[_build_overlay()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/retaindb/__init__.py
+- [[_chunk_message()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/__init__.py
+- [[_clamp_entity_context()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/supermemory/__init__.py
+- [[_clamp_trust()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/holographic/store.py
+- [[_clean_text_for_capture()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/supermemory/__init__.py
+- [[_deduplicate_recall()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/supermemory/__init__.py
+- [[_default_config()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/supermemory/__init__.py
+- [[_deserialize_value()]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/tool_call_parsers/glm45_parser.py
+- [[_detect_category()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/supermemory/__init__.py
+- [[_format_prefetch_context()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/supermemory/__init__.py
+- [[_format_relative_time()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/supermemory/__init__.py
+- [[_generate_mistral_id()]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/tool_call_parsers/mistral_parser.py
+- [[_get_active_memory_provider()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/__init__.py
+- [[_get_brv_cwd()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/byterover/__init__.py
+- [[_get_httpx()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/openviking/__init__.py
+- [[_get_loop()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/hindsight/__init__.py
+- [[_is_trivial_message()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/supermemory/__init__.py
+- [[_jaccard_similarity()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/holographic/retrieval.py
+- [[_load_config()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/hindsight/__init__.py
+- [[_load_engine_from_dir()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/context_engine/__init__.py
+- [[_load_plugin_config()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/holographic/__init__.py
+- [[_load_provider_from_dir()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/__init__.py
+- [[_load_supermemory_config()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/supermemory/__init__.py
+- [[_reasoning_level()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/retaindb/__init__.py
+- [[_require_numpy()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/holographic/holographic.py
+- [[_resolve_brv_path()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/byterover/__init__.py
+- [[_run_brv()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/byterover/__init__.py
+- [[_run_sync()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/hindsight/__init__.py
+- [[_sanitize_tag()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/supermemory/__init__.py
+- [[_save_supermemory_config()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/supermemory/__init__.py
+- [[_tokenize()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/holographic/retrieval.py
+- [[_try_convert_value()]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/tool_call_parsers/qwen3_coder_parser.py
+- [[_unwrap_results()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/mem0/__init__.py
+- [[bind()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/holographic/holographic.py
+- [[build_memory_context_block()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/memory_manager.py
+- [[bundle()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/holographic/holographic.py
+- [[bytes_to_phases()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/holographic/holographic.py
+- [[check_file_requirements()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/__init__.py
+- [[deepseek_v3_1_parser.py]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/tool_call_parsers/deepseek_v3_1_parser.py
+- [[deepseek_v3_parser.py]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/tool_call_parsers/deepseek_v3_parser.py
+- [[default_from falls back to static default if provider not in map.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_provider.py
+- [[default_from keeps static default if referenced field is not set.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_provider.py
+- [[default_from looks up the default from another field's value.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_provider.py
+- [[discover_context_engines()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/context_engine/__init__.py
+- [[discover_memory_providers returns available providers.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_provider.py
+- [[discover_memory_providers()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/__init__.py
+- [[discover_plugin_cli_commands()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/__init__.py
+- [[encode_atom()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/holographic/holographic.py
+- [[encode_fact()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/holographic/holographic.py
+- [[encode_text()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/holographic/holographic.py
+- [[get_all_tool_names returns tools from all registered providers.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_provider.py
+- [[get_parser()]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/tool_call_parsers/__init__.py
+- [[get_tool_schemas()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/memory_provider.py
+- [[glm45_parser.py]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/tool_call_parsers/glm45_parser.py
+- [[glm47_parser.py]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/tool_call_parsers/glm47_parser.py
+- [[handle_tool_call dispatches to the correct provider's handler.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_provider.py
+- [[handle_tool_call returns error for tools not in any provider.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_provider.py
+- [[has_tool returns False for agent-level tools (terminal, memory, etc.).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_provider.py
+- [[has_tool returns True for tools registered by memory providers.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_provider.py
+- [[hermes_parser.py]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/tool_call_parsers/hermes_parser.py
+- [[holographic.py]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/holographic/holographic.py
+- [[initialize()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/memory_provider.py
+- [[is_available()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/memory_provider.py
+- [[kimi_k2_parser.py]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/tool_call_parsers/kimi_k2_parser.py
+- [[list_parsers()]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/tool_call_parsers/__init__.py
+- [[llama_parser.py]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/tool_call_parsers/llama_parser.py
+- [[load_context_engine()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/context_engine/__init__.py
+- [[load_memory_provider returns None for unknown names.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_provider.py
+- [[load_memory_provider returns a working provider instance.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_provider.py
+- [[load_memory_provider()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/__init__.py
+- [[longcat_parser.py]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/tool_call_parsers/longcat_parser.py
+- [[memory_manager.py]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/memory_manager.py
+- [[memory_provider.py]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/memory_provider.py
+- [[mistral_parser.py]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/tool_call_parsers/mistral_parser.py
+- [[name()_6]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/hindsight/__init__.py
+- [[name()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/memory_provider.py
+- [[name()_5]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_provider.py
+- [[name()_4]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_user_id.py
+- [[parse()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/tool_call_parsers/__init__.py
+- [[phases_to_bytes()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/holographic/holographic.py
+- [[providers()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/memory_manager.py
+- [[qwen3_coder_parser.py]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/tool_call_parsers/qwen3_coder_parser.py
+- [[qwen_parser.py]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/tool_call_parsers/qwen_parser.py
+- [[register()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/hindsight/__init__.py
+- [[register_parser()]] - code - /home/tsukii0607/.hermes/hermes-agent/environments/tool_call_parsers/__init__.py
+- [[retrieval.py]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/holographic/retrieval.py
+- [[sanitize_context()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/memory_manager.py
+- [[similarity()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/holographic/holographic.py
+- [[snr_estimate()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/holographic/holographic.py
+- [[store.py]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/holographic/store.py
+- [[test_memory_provider.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_provider.py
+- [[test_memory_user_id.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_user_id.py
+- [[unbind()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/holographic/holographic.py
+- [[when clause and default_from work together correctly.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_memory_provider.py
+
+## Live Query (requires Dataview plugin)
+
+```dataview
+TABLE source_file, type FROM #community/Community_5
+SORT file.name ASC
+```
+
+## Connections to other communities
+- 97 edges to [[_COMMUNITY_Community 2]]
+- 24 edges to [[_COMMUNITY_Community 1]]
+- 22 edges to [[_COMMUNITY_Community 3]]
+- 7 edges to [[_COMMUNITY_Community 0]]
+- 6 edges to [[_COMMUNITY_Community 14]]
+- 5 edges to [[_COMMUNITY_Community 10]]
+- 4 edges to [[_COMMUNITY_Community 8]]
+- 2 edges to [[_COMMUNITY_Community 17]]
+- 2 edges to [[_COMMUNITY_Community 4]]
+- 1 edge to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 15]]
+- 1 edge to [[_COMMUNITY_Community 33]]
+
+## Top bridge nodes
+- [[Cloud browser provider abstraction.  Import the ABC so callers can do      fro]] - degree 35, connects to 8 communities
+- [[__init__.py]] - degree 64, connects to 5 communities
+- [[MemoryProvider]] - degree 184, connects to 2 communities
+- [[HonchoMemoryProvider]] - degree 27, connects to 2 communities
+- [[RecordingProvider]] - degree 19, connects to 2 communities

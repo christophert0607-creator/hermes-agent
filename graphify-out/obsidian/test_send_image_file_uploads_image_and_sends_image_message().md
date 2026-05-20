@@ -1,0 +1,17 @@
+---
+source_file: "/home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu.py"
+type: "code"
+community: "Community 12"
+location: "L2175"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_12
+---
+
+# test_send_image_file_uploads_image_and_sends_image_message()
+
+## Connections
+- [[test_feishu.py]] - `contains` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_12

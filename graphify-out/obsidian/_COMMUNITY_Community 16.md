@@ -1,0 +1,225 @@
+---
+type: community
+cohesion: 0.02
+members: 206
+---
+
+# Community 16
+
+**Cohesion:** 0.02 - loosely connected
+**Members:** 206 nodes
+
+## Members
+- [[NOTE _stub_tts overwrites prompt_choice, so set our mock AFTER it.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_setup_model_provider.py
+- [[.items()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/nous_subscription.py
+- [[.test_agents_md_beats_claude_md()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[.test_agents_md_top_level_only()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[.test_blocks_injection_in_agents_md()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[.test_builds_index_with_skills()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[.test_bypass_restrictions_blocked()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[.test_claude_md_beats_cursorrules()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[.test_claude_md_blocks_injection()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[.test_clean_content_passes()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[.test_cursorrules_loads_when_only_option()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[.test_deduplicates_skills()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[.test_default_identity_non_empty()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[.test_disregard_rules_blocked()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[.test_empty_body_returns_original()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[.test_empty_conditions_always_shows()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[.test_empty_dir_loads_seeded_global_soul()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[.test_empty_soul_md_adds_nothing()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[.test_empty_when_no_skills_dir()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[.test_enforcement_models_includes_codex()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[.test_enforcement_models_includes_gpt()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[.test_enforcement_models_includes_grok()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[.test_enforcement_models_is_tuple()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[.test_exact_limit_unchanged()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[.test_excludes_disabled_skills()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[.test_excludes_incompatible_platform_skills()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[.test_exfiltration_curl_blocked()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[.test_fallback_for_tools_hidden_when_tool_available()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[.test_fallback_for_tools_shown_when_tool_missing()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[.test_fallback_hidden_when_toolset_available()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[.test_fallback_shown_when_toolset_unavailable()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[.test_fallback_skill_hidden_when_primary_available()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[.test_fallback_skill_shown_when_primary_unavailable()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[.test_feature_flag_off_returns_empty_prompt()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[.test_finds_from_subdirectory()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[.test_finds_git_dir()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[.test_finds_in_cwd()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[.test_finds_uppercase()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[.test_guidance_covers_missing_context()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[.test_guidance_covers_prerequisite_checks()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[.test_guidance_covers_tool_persistence()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[.test_guidance_covers_verification()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[.test_guidance_forbids_description_only()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[.test_guidance_is_string()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[.test_guidance_mentions_tool_calls()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[.test_guidance_requires_action()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[.test_guidance_uses_xml_tags()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[.test_handles_empty_and_missing_content()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[.test_hermes_md_beats_agents_md()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[.test_hermes_md_beats_all_others()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[.test_hermes_md_blocks_injection()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[.test_hermes_md_lowercase_takes_priority()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[.test_hermes_md_parent_dir_discovery()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[.test_hermes_md_stops_at_git_root()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[.test_hermes_md_strips_yaml_frontmatter()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[.test_hidden_div_blocked()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[.test_html_comment_injection_blocked()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[.test_includes_active_subscription_features()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[.test_includes_matching_platform_skills()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[.test_includes_setup_needed_skills()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[.test_includes_skills_with_met_prerequisites()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[.test_incompatible_platform_returns_false()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[.test_invisible_unicode_blocked()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[.test_leaves_non_tool_messages_unchanged()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[.test_loads_agents_md()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[.test_loads_claude_md()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[.test_loads_claude_md_lowercase()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[.test_loads_cursor_rules_mdc()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[.test_loads_cursorrules()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[.test_loads_hermes_md()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[.test_loads_hermes_md_uppercase()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[.test_loads_soul_md_from_hermes_home_only()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[.test_logs_parse_failures_and_returns_defaults()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[.test_long_content_truncated()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[.test_long_description_truncated()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[.test_memory_guidance_discourages_task_logs()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[.test_missing_description_returns_empty()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[.test_module_import_does_not_eagerly_import_skills_tool()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[.test_no_args_shows_all_skills()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[.test_no_filter_info_always_shows()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[.test_no_frontmatter_unchanged()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[.test_non_local_backend_keeps_skill_visible_without_probe()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[.test_non_subscriber_prompt_includes_relevant_upgrade_guidance()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[.test_nonexistent_file_returns_defaults()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[.test_null_hermes_under_metadata_does_not_crash()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[.test_null_metadata_does_not_crash()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[.test_platform_hints_known_platforms()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[.test_prefers_lowercase()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[.test_prompt_injection_blocked()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[.test_read_secrets_blocked()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[.test_reads_frontmatter_description()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[.test_requires_hidden_when_toolset_missing()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[.test_requires_shown_when_toolset_available()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[.test_requires_skill_hidden_when_toolset_missing()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[.test_requires_skill_shown_when_toolset_available()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[.test_requires_tools_hidden_when_tool_missing()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[.test_requires_tools_shown_when_tool_available()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[.test_returns_frontmatter_with_prerequisites()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[.test_returns_none_when_absent()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[.test_returns_none_without_git()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[.test_session_search_guidance_is_simple_cross_session_recall()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[.test_short_content_unchanged()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[.test_soul_md_has_no_wrapper_text()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[.test_stops_at_git_root()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[.test_strips_caution_variant()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[.test_strips_frontmatter()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[.test_strips_json_budget_warning_key()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[.test_strips_text_budget_warning()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[.test_system_prompt_override_blocked()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[.test_translate_execute_blocked()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[.test_truncation_keeps_head_and_tail()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[.test_unclosed_frontmatter_unchanged()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[.test_unconditional_skill_always_shown()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[.test_walks_to_git_root()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[AGENTS.md is loaded from cwd only — subdirectory copies are ignored.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[Apply provider-level Nous defaults shared by `hermes setup` and `hermes model`.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/nous_subscription.py
+- [[Backward compat calling with no args shows everything.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[Copilot ACP provider saves correctly through delegation.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_setup_model_provider.py
+- [[Copilot provider saves correctly through delegation.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_setup_model_provider.py
+- [[Cursorrules still loads when no higher-priority files exist.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[Does not walk past the git root.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[Ensure the in-process skills prompt cache doesn't leak between tests.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[Helpers for Nous subscription managed-tool capabilities.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/nous_subscription.py
+- [[Keep-current custom should not fall through to the generic model menu.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_setup_model_provider.py
+- [[Keeping current provider preserves the config on disk.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_setup_model_provider.py
+- [[NousFeatureState]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/nous_subscription.py
+- [[NousSubscriptionFeatures]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/nous_subscription.py
+- [[Provider switch preserves other config sections (terminal, display, etc.).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_setup_model_provider.py
+- [[Regression tests for interactive setup providermodel persistence.  Since setup_]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_setup_model_provider.py
+- [[Regression metadata key present but null should not AttributeError.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[Regression metadata.hermes present but null should not crash.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[Resolve browser availability using the same precedence as runtime.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/nous_subscription.py
+- [[Should NOT walk past the git root.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[Simulate what a _model_flow_ function writes to disk.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_setup_model_provider.py
+- [[Skills in the user's disabled list should not appear in the system prompt.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[Skills with platforms macos should appear on macOS.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[Skills with platforms macos should not appear on Linux.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[Skills with satisfied prerequisites should appear normally.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[Switching from custom to codex updates config correctly.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_setup_model_provider.py
+- [[TestBuildContextFilesPrompt]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[TestBuildNousSubscriptionPrompt]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[TestBuildSkillsSystemPrompt]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[TestBuildSkillsSystemPromptConditional]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[TestFindGitRoot]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[TestFindHermesMd]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[TestGuidanceConstants]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[TestOpenAIModelExecutionGuidance]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[TestParseSkillFile]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[TestPromptBuilderConstants]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[TestPromptBuilderImports]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[TestScanContextContent]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[TestSkillShouldShow]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[TestStripBudgetWarningsFromHistory]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[TestStripYamlFrontmatter]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[TestToolUseEnforcementGuidance]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[TestTruncateContent]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[Tests for GPTCodex-specific execution discipline guidance.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[Tests for agentprompt_builder.py — context scanning, truncation, skills index.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[Tests for hermes_cli.status modelprovider display.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_status_model_provider.py
+- [[Walks parent dirs up to git root.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[When all four types exist, only .hermes.md is loaded.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[When both exist, .hermes.md wins and AGENTS.md is not loaded.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[_browser_label()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/nous_subscription.py
+- [[_clear_provider_env()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_setup_model_provider.py
+- [[_clear_skills_cache()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[_has_agent_browser()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/nous_subscription.py
+- [[_maybe_keep_current_tts()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_setup_model_provider.py
+- [[_model_config_dict()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/nous_subscription.py
+- [[_patch_common_status_deps()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_status_model_provider.py
+- [[_resolve_browser_feature_state()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/nous_subscription.py
+- [[_stub_tts()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_setup_model_provider.py
+- [[_toolset_enabled()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/nous_subscription.py
+- [[_tts_label()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/nous_subscription.py
+- [[_write_model_config()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_setup_model_provider.py
+- [[apply_nous_managed_defaults()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/nous_subscription.py
+- [[apply_nous_provider_defaults()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/nous_subscription.py
+- [[browser()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/nous_subscription.py
+- [[get_nous_subscription_explainer_lines()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/nous_subscription.py
+- [[get_nous_subscription_features()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/nous_subscription.py
+- [[image_gen()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/nous_subscription.py
+- [[modal()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/nous_subscription.py
+- [[nous_subscription.py]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/nous_subscription.py
+- [[test_claude_md_uppercase_takes_priority()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[test_prompt_builder.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_prompt_builder.py
+- [[test_setup_copilot_acp_skips_same_provider_pool_step()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_setup_model_provider.py
+- [[test_setup_copilot_acp_uses_model_picker_and_saves_provider()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_setup_model_provider.py
+- [[test_setup_copilot_uses_gh_auth_and_saves_provider()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_setup_model_provider.py
+- [[test_setup_keep_current_config_provider_uses_provider_specific_model_menu()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_setup_model_provider.py
+- [[test_setup_keep_current_custom_from_config_does_not_fall_through()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_setup_model_provider.py
+- [[test_setup_model_provider.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_setup_model_provider.py
+- [[test_setup_pool_step_shows_manual_vs_auto_detected_counts()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_setup_model_provider.py
+- [[test_setup_same_provider_fallback_can_add_another_credential()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_setup_model_provider.py
+- [[test_setup_same_provider_rotation_strategy_saved_for_multi_credential_pool()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_setup_model_provider.py
+- [[test_setup_same_provider_single_credential_keeps_existing_rotation_strategy()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_setup_model_provider.py
+- [[test_setup_summary_does_not_mark_incomplete_browserbase_as_available()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_setup_model_provider.py
+- [[test_setup_summary_marks_anthropic_auth_as_vision_available()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_setup_model_provider.py
+- [[test_setup_summary_shows_camofox_when_browser_feature_is_camofox()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_setup_model_provider.py
+- [[test_setup_switch_custom_to_codex_clears_custom_endpoint_and_updates_config()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_setup_model_provider.py
+- [[test_setup_switch_preserves_non_model_config()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_setup_model_provider.py
+- [[test_show_status_displays_configured_dict_model_and_provider_label()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_status_model_provider.py
+- [[test_show_status_displays_legacy_string_model_and_custom_endpoint()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_status_model_provider.py
+- [[test_show_status_hides_nous_subscription_section_when_feature_flag_is_off()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_status_model_provider.py
+- [[test_show_status_reports_managed_nous_features()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_status_model_provider.py
+- [[test_status_model_provider.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_status_model_provider.py
+- [[tts()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/nous_subscription.py
+- [[web()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/nous_subscription.py
+
+## Live Query (requires Dataview plugin)
+
+```dataview
+TABLE source_file, type FROM #community/Community_16
+SORT file.name ASC
+```

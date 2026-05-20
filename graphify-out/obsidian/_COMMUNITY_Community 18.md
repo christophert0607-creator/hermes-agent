@@ -1,0 +1,214 @@
+---
+type: community
+cohesion: 0.01
+members: 195
+---
+
+# Community 18
+
+**Cohesion:** 0.01 - loosely connected
+**Members:** 195 nodes
+
+## Members
+- [[.test_always_with_long_command()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[.test_ansi_8bit_c1_wrapped_rm()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[.test_ansi_csi_wrapped_rm()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[.test_ansi_osc_embedded_rm()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[.test_append_to_home_ssh_authorized_keys()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[.test_append_to_tilde_ssh_authorized_keys()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[.test_approving_find_exec_does_not_approve_find_delete()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[.test_bash_curl_process_sub()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[.test_bash_redirect_from_process_sub()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[.test_bash_script_not_flagged()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[.test_chmod_and_execute_detected()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[.test_chmod_recursive_with_newline()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[.test_chmod_semicolon_execute_detected()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[.test_classic_fork_bomb()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[.test_colon_in_safe_command_not_flagged()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[.test_context_session_key_overrides_process_env()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[.test_curl_pipe_sh()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[.test_curl_pipe_sh_with_newline()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[.test_dd_with_newline()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[.test_delete_with_where_safe()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[.test_delete_without_where()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[.test_deny_with_long_command()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[.test_drop_table()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[.test_echo_is_safe()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[.test_find_delete_with_newline()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[.test_find_exec_bare_rm_still_works()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[.test_find_exec_bin_rm()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[.test_find_exec_rm_and_find_delete_have_different_keys()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[.test_find_exec_rm_with_newline()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[.test_find_exec_usr_bin_rm()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[.test_find_print_safe()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[.test_fork_bomb_with_spaces()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[.test_fullwidth_safe_command_not_flagged()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[.test_fullwidth_unicode_chmod()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[.test_fullwidth_unicode_dd()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[.test_fullwidth_unicode_rm()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[.test_gateway_run_foreground_not_flagged()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[.test_gateway_run_with_ampersand_detected()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[.test_gateway_run_with_disown_detected()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[.test_gateway_run_with_nohup_detected()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[.test_gateway_run_with_setsid_detected()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[.test_gateway_runner_binds_session_key_to_context_before_agent_run()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[.test_git_branch_force_delete_detected()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[.test_git_branch_lowercase_d_also_flagged()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[.test_git_clean_force_detected()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[.test_git_is_safe()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[.test_git_push_dash_f_detected()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[.test_git_push_force_detected()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[.test_git_reset_hard_detected()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[.test_invalid_input_denies()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[.test_kill_backtick_pgrep_detected()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[.test_kill_dollar_pgrep_detected()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[.test_kill_dollar_pgrep_no_flags()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[.test_killall_hermes_detected()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[.test_ksh_curl_process_sub()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[.test_ksh_via_c_flag()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[.test_legacy_find_key_still_approves_find_delete()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[.test_legacy_find_key_still_approves_find_exec()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[.test_ls_is_safe()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[.test_mixed_fullwidth_and_ansi()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[.test_node_heredoc_detected()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[.test_null_byte_in_dd()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[.test_null_byte_in_rm()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[.test_once_with_long_command()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[.test_perl_heredoc_detected()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[.test_pkill_gateway_detected()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[.test_pkill_hermes_detected()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[.test_pkill_hermes_still_detected()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[.test_pkill_unrelated_not_flagged()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[.test_plain_curl_not_flagged()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[.test_python3_dash_c_still_detected()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[.test_python3_heredoc_detected()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[.test_python_heredoc_detected()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[.test_redirect_to_custom_hermes_home_env()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[.test_redirect_to_safe_tmp_file()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[.test_rm_force_readme_not_flagged()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[.test_rm_fr()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[.test_rm_irf()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[.test_rm_r()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[.test_rm_readme_not_flagged()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[.test_rm_recursive_long()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[.test_rm_recursive_long_flag()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[.test_rm_report_not_flagged()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[.test_rm_requirements_not_flagged()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[.test_rm_results_not_flagged()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[.test_rm_rf()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[.test_rm_rf_detected()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[.test_rm_rfv()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[.test_rm_robots_not_flagged()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[.test_rm_run_not_flagged()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[.test_rm_verbose_readme_not_flagged()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[.test_ruby_heredoc_detected()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[.test_safe_chmod_without_execute_not_flagged()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[.test_safe_command_after_normalization()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[.test_safe_git_push_not_flagged()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[.test_safe_git_status_not_flagged()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[.test_safe_kill_pid_not_flagged()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[.test_safe_python_not_flagged()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[.test_session_approval()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[.test_session_with_long_command()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[.test_sh_wget_process_sub()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[.test_shell_via_c_flag()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[.test_shell_via_lc_flag()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[.test_shell_via_lc_with_newline()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[.test_string_off_still_maps_to_off()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[.test_sudo_rm_rf()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[.test_systemctl_restart_not_flagged()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[.test_tee_block_device()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[.test_tee_custom_hermes_home_env()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[.test_tee_etc_passwd()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[.test_tee_etc_sudoers()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[.test_tee_hermes_env()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[.test_tee_local_file_safe()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[.test_tee_quoted_custom_hermes_home_env()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[.test_tee_ssh_authorized_keys()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[.test_tee_tmp_safe()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[.test_unquoted_yaml_off_boolean_false_maps_to_off()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[.test_wget_pipe_bash_with_newline()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[.test_zsh_curl_process_sub()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[8-bit C1 CSI (0x9b) wrapping 'rm' must be stripped and caught.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[A plain 'kill 12345' (literal PID, no expansion) must stay safe.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[ANSI CSI color codes wrapping 'rm' must be stripped and caught.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[ANSI OSC sequences embedded in command must be stripped.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[Bug pattern_key is derived by splitting on b and taking 1, so     patterns]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[Combined fullwidth + ANSI obfuscation must still be caught.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[Detect find -exec with full-path rm bypasses.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[Detect remote code execution via process substitution.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[Detect shell redirection writes to sensitive user-managed paths.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[Detect tee writes to sensitive system files.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[Ensure all recursive delete flag styles are still caught.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[Existing -c pattern must not regress.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[Existing pkill pattern must not regress.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[Fullwidth 'ｃｈｍｏｄ 777' must be caught.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[Fullwidth 'ｄｄ if=devzero' must be caught.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[Fullwidth 'ｌｓ -ｌａ' is safe and must not be flagged.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[Fullwidth Unicode 'ｒｍ -ｒｆ ' must be caught after NFKC normalization.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[Invalid input (like 'v' which no longer exists) falls through to deny.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[Multi-line bash -lc invocations must still be detected.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[Newlines in commands must not bypass dangerous pattern detection.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[Normal foreground gateway run (as in systemd ExecStart) is fine.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[Normal push without --force must not be flagged.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[Normal safe commands must not be flagged after normalization.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[Null bytes in 'dd' must be stripped.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[Null bytes injected into 'rm' must be stripped and caught.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[Obfuscation techniques must not bypass dangerous command detection.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[Old allowlist entry 'find' should keep approving the matching command.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[Old colliding allowlist entry 'find' should remain backwards compatible.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[Plain 'python3 script.py' without heredoc or -c must stay safe.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[Pressing 'a' approves always with long commands.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[Pressing 'd' denies with long commands.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[Pressing 'o' approves once even for very long commands.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[Pressing 's' approves for session with long commands.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[Prevent agents from starting the gateway outside systemd management.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[Regression tests filenames starting with 'r' must NOT trigger recursive delete.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[Replace for removed clear_session() — directly clear internal state.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[Script execution via heredoc bypasses the -e-c flag patterns.      `python3]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[Session approval for find -exec rm must not carry over to find -delete.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[TestApprovalModeParsing]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[TestApproveAndCheckSession]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[TestChmodExecuteCombo]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[TestDetectDangerousRm]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[TestDetectDangerousSudo]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[TestDetectSqlPatterns]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[TestFindExecFullPathRm]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[TestForkBombDetection]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[TestFullCommandAlwaysShown]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[TestGatewayProtection]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[TestGitDestructiveOps]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[TestHeredocScriptExecution]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[TestMultilineBypass]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[TestNormalizationBypass]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[TestPatternKeyUniqueness]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[TestPgrepKillExpansion]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[TestProcessSubstitutionPattern]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[TestRmFalsePositiveFix]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[TestRmRecursiveFlagVariants]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[TestSafeCommand]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[TestSensitiveRedirectPattern]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[TestSessionKeyContext]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[TestTeePattern]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[Tests for the dangerous command approval module.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[The fork bomb regex must match the classic (){ & }; pattern.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[The full command is always shown in the approval prompt (no truncation).      Pr]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[Using systemctl to manage the gateway is the correct approach.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[_clear_session()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[bash -lc should be treated as dangerous just like bash -c.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[chmod +x && . is the two-step social engineering pattern where a     script is]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[chmod +x alone without immediate execution must not be flagged.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[git branch -d triggers approval too — IGNORECASE is global.          This is int]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[git reset --hard, push --force, clean -f, branch -D can destroy     work and rew]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[kill -9 $(pgrep hermes) bypasses the pkillkillall name-matching     pattern bec]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[ksh -c should be caught by the expanded pattern.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[pkill targeting hermesgateway processes must be caught.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[pkill targeting unrelated processes should not be flagged.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+- [[test_approval.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_approval.py
+
+## Live Query (requires Dataview plugin)
+
+```dataview
+TABLE source_file, type FROM #community/Community_18
+SORT file.name ASC
+```

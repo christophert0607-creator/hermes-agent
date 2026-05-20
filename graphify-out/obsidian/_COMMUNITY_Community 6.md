@@ -1,0 +1,579 @@
+---
+type: community
+cohesion: 0.01
+members: 547
+---
+
+# Community 6
+
+**Cohesion:** 0.01 - loosely connected
+**Members:** 547 nodes
+
+## Members
+- [[.__init__()_30]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/auxiliary_client.py
+- [[.__init__()_29]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/auxiliary_client.py
+- [[.__init__()_28]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/auxiliary_client.py
+- [[.__init__()_33]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/auxiliary_client.py
+- [[.__init__()_32]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/auxiliary_client.py
+- [[.__init__()_31]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/auxiliary_client.py
+- [[.__init__()_27]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/auxiliary_client.py
+- [[.__init__()_26]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/auxiliary_client.py
+- [[.__init__()_25]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/auxiliary_client.py
+- [[.__init__()_24]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/auxiliary_client.py
+- [[.__init__()_23]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/auxiliary_client.py
+- [[.__init__()_22]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/auxiliary_client.py
+- [[.__init__()_61]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_provider_parity.py
+- [[._make_402_error()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[._make_codex_agent()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_provider_parity.py
+- [[.close()_3]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/auxiliary_client.py
+- [[.close()_2]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/auxiliary_client.py
+- [[.close()_11]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_provider_parity.py
+- [[.create()_2]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/auxiliary_client.py
+- [[.create()_3]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/auxiliary_client.py
+- [[.create()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/auxiliary_client.py
+- [[.create()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/auxiliary_client.py
+- [[.test_402_status_code()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[.test_402_triggers_fallback()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[.test_402_with_credits_message()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[.test_402_with_no_fallback_reraises()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[.test_429_with_credits_message()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[.test_429_without_credits_message_is_not_payment()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[.test_ai_gateway_env_vars()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[.test_alias_aigateway()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[.test_alias_case_insensitive()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[.test_alias_github_copilot()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[.test_alias_github_copilot_acp()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[.test_alias_github_models()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[.test_alias_glm()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[.test_alias_hf()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[.test_alias_hugging_face()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[.test_alias_huggingface_hub()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[.test_alias_kilo()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[.test_alias_kilo_code()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[.test_alias_kilo_gateway()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[.test_alias_kimi()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[.test_alias_minimax_underscore()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[.test_alias_moonshot()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[.test_alias_vercel()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[.test_alias_z_ai()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[.test_alias_zhipu()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[.test_api_key_no_oauth_flag()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[.test_assistant_tool_calls_become_function_call_items()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_provider_parity.py
+- [[.test_auto_detects_ai_gateway_key()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[.test_auto_detects_glm_key()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[.test_auto_detects_hf_token()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[.test_auto_detects_kilocode_key()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[.test_auto_detects_kimi_key()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[.test_auto_detects_minimax_cn_key()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[.test_auto_detects_minimax_key()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[.test_auto_detects_z_ai_key()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[.test_auto_detects_zai_key()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[.test_auto_does_not_select_copilot_from_github_token()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[.test_auto_value_treated_as_auto()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[.test_auxiliary_prefix_over_context_prefix()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[.test_auxiliary_prefix_takes_priority()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[.test_base_urls()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[.test_case_insensitive()_3]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[.test_claude_code_creds_counted_when_hermes_configured()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[.test_claude_code_creds_ignored_on_fresh_install()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[.test_claude_code_oauth_env_sets_flag()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[.test_codex_alias_maps_to_chain_label()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[.test_codex_default_medium()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_provider_parity.py
+- [[.test_codex_fallback_last_resort()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_provider_parity.py
+- [[.test_codex_fallback_uses_max_tokens()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[.test_codex_fallback_when_nothing_else()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[.test_codex_pool_entry_takes_priority_over_auth_store()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[.test_codex_preserves_encrypted_reasoning()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_provider_parity.py
+- [[.test_codex_reasoning_disabled()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_provider_parity.py
+- [[.test_codex_reasoning_low()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_provider_parity.py
+- [[.test_coding_plan_list_contains_plan_specific_models()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[.test_combined_routing()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_provider_parity.py
+- [[.test_compression_summary_base_url_from_config()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[.test_compression_task_reads_context_prefix()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[.test_config_api_key_counts()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[.test_config_base_url_counts()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[.test_config_dict_no_provider_no_creds_still_false()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[.test_config_provider_counts()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[.test_configured_provider()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[.test_context_prefix_fallback()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[.test_copilot_acp_status_detects_local_cli()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[.test_copilot_chat_completions_model_not_wrapped()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[.test_copilot_env_vars()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[.test_copilot_responses_api_model_wrapped_in_codex_client()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[.test_copilot_status_uses_gh_cli_token()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[.test_custom_base_url()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[.test_custom_endpoint_over_codex()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[.test_custom_endpoint_uses_codex_wrapper_when_runtime_requests_responses_api()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[.test_custom_endpoint_uses_config_saved_base_url()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[.test_custom_endpoint_when_no_nous()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_provider_parity.py
+- [[.test_data_collection_deny()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_provider_parity.py
+- [[.test_developer_role_via_nous_portal()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_provider_parity.py
+- [[.test_empty_key_uses_default()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[.test_empty_token_returns_none()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[.test_encrypted_content_captured()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_provider_parity.py
+- [[.test_encrypted_reasoning_replayed()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_provider_parity.py
+- [[.test_env_override_skips_probe()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[.test_env_override_wins()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[.test_env_override_wins()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[.test_env_override_wins_over_legacy()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[.test_env_override_wins_over_sk_kimi()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[.test_expired_codex_custom_endpoint_wins()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[.test_expired_codex_falls_through_to_next()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[.test_expired_codex_openrouter_wins()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[.test_expired_jwt_returns_none()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[.test_explicit_ai_gateway()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[.test_explicit_anthropic_api_key()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[.test_explicit_anthropic_oauth()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[.test_explicit_deepseek()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[.test_explicit_google_alias_uses_gemini_credentials()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[.test_explicit_huggingface()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[.test_explicit_kilocode()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[.test_explicit_kimi()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[.test_explicit_kimi_coding()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[.test_explicit_minimax()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[.test_explicit_minimax()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[.test_explicit_minimax_cn()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[.test_explicit_openrouter()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[.test_explicit_unknown_returns_none()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[.test_explicit_zai()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[.test_explicit_zai()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[.test_fallback_env_var()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[.test_fireworks_tool_call_payload_strips_codex_only_fields()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_provider_parity.py
+- [[.test_generic_500_is_not_payment()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[.test_get_auth_status_dispatches_to_api_key()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[.test_get_auth_status_dispatches_to_external_process()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[.test_gh_cli_token_counts()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[.test_glm_key_counts()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[.test_glm_key_priority()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[.test_hermes_oauth_file_sets_oauth_flag()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[.test_huggingface_env_vars()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[.test_ignore_providers()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_provider_parity.py
+- [[.test_includes_encrypted_content_in_include()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_provider_parity.py
+- [[.test_includes_nous_product_tags()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_provider_parity.py
+- [[.test_includes_reasoning_config()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_provider_parity.py
+- [[.test_includes_reasoning_in_extra_body()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_provider_parity.py
+- [[.test_includes_reasoning_in_extra_body()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_provider_parity.py
+- [[.test_includes_service_tier_via_request_overrides()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_provider_parity.py
+- [[.test_includes_service_tier_via_request_overrides()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_provider_parity.py
+- [[.test_includes_tools()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_provider_parity.py
+- [[.test_includes_tools()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_provider_parity.py
+- [[.test_jwt_invalid_json_payload_passes_through()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[.test_jwt_missing_exp_passes_through()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[.test_kilocode_env_vars()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[.test_kimi_env_vars()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[.test_legacy_key_gets_moonshot_url()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[.test_legacy_key_gets_moonshot_url()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[.test_legacy_key_uses_default()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[.test_main_provider()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[.test_main_provider_models_has_huggingface()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[.test_malformed_json_returns_none()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[.test_minimax_cn_env_vars()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[.test_minimax_env_vars()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[.test_minimax_key_counts()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[.test_missing_returns_none()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[.test_missing_tokens_key_returns_none()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[.test_model_lists_match()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[.test_model_metadata_has_context_lengths()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[.test_models_py_has_huggingface()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[.test_models_use_org_name_format()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[.test_moonshot_list_contains_shared_models()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[.test_moonshot_list_excludes_coding_plan_only_models()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[.test_no_encrypted_content_when_missing()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_provider_parity.py
+- [[.test_no_key_skips_probe()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[.test_no_openrouter_extra_body()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_provider_parity.py
+- [[.test_no_provider_uses_max_tokens()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[.test_no_reasoning_items_for_non_codex_messages()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_provider_parity.py
+- [[.test_no_responses_api_fields()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_provider_parity.py
+- [[.test_no_responses_api_fields()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_provider_parity.py
+- [[.test_no_routing_when_unset()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_provider_parity.py
+- [[.test_no_service_tier_when_overrides_empty()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_provider_parity.py
+- [[.test_no_status_code_no_message()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[.test_no_status_code_with_billing_message()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[.test_no_system_message_no_crash()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_provider_parity.py
+- [[.test_no_task_returns_auto()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[.test_non_api_key_provider()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[.test_non_jwt_token_passes_through()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[.test_non_kimi_providers_unaffected()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[.test_non_payment_error_not_caught()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[.test_nous_takes_priority_over_codex()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[.test_nous_when_no_openrouter()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_provider_parity.py
+- [[.test_oauth_providers_unchanged()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[.test_oauth_token_sets_flag()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[.test_omits_max_output_tokens_for_codex_backend()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_provider_parity.py
+- [[.test_only_providers()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_provider_parity.py
+- [[.test_openrouter_always_wins()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_provider_parity.py
+- [[.test_openrouter_default_medium()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_provider_parity.py
+- [[.test_openrouter_reasoning_config_override()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_provider_parity.py
+- [[.test_openrouter_reasoning_details_preserved_unmodified()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_provider_parity.py
+- [[.test_openrouter_reasoning_fields()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_provider_parity.py
+- [[.test_openrouter_takes_priority()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[.test_openrouter_takes_priority_over_glm()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[.test_openrouter_uses_max_tokens()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[.test_order_providers()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_provider_parity.py
+- [[.test_original_messages_not_mutated()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_provider_parity.py
+- [[.test_picks_up_patched_functions()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[.test_plain_message_no_codex_items()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_provider_parity.py
+- [[.test_pool_entry_takes_priority_over_legacy_resolution()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[.test_pool_without_selected_entry_falls_back_to_auth_store()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[.test_pool_without_selected_entry_falls_back_to_auth_store()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[.test_probe_failure_falls_back_to_default()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[.test_probe_success_returns_detected_url()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[.test_provider_aliases_in_models_py()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[.test_provider_label()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[.test_reasoning_item_empty_encrypted_skipped()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_provider_parity.py
+- [[.test_reasoning_item_passes_through()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_provider_parity.py
+- [[.test_reasoning_item_without_id()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_provider_parity.py
+- [[.test_reasoning_items_replayed_from_history()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_provider_parity.py
+- [[.test_reasoning_summary_extracted()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_provider_parity.py
+- [[.test_require_parameters()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_provider_parity.py
+- [[.test_resolve_ai_gateway_with_key()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[.test_resolve_copilot_acp_with_local_cli()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[.test_resolve_copilot_with_gh_cli_fallback()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[.test_resolve_copilot_with_github_token()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[.test_resolve_invalid_provider_raises()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[.test_resolve_kilocode_custom_base_url()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[.test_resolve_kilocode_with_key()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[.test_resolve_kimi_with_key()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[.test_resolve_minimax_cn_with_key()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[.test_resolve_minimax_with_key()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[.test_resolve_provider_client_copilot_uses_runtime_credentials()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[.test_resolve_provider_client_returns_native_anthropic_wrapper()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[.test_resolve_with_custom_base_url()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[.test_resolve_without_key_returns_empty()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[.test_resolve_zai_with_key()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[.test_returns_five_entries()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[.test_returns_none_when_no_fallback()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[.test_returns_none_when_nothing_available()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[.test_routing_not_injected_for_codex()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_provider_parity.py
+- [[.test_runtime_ai_gateway()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[.test_runtime_auto_detects_api_key_provider()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[.test_runtime_copilot_acp_uses_process_runtime()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[.test_runtime_copilot_uses_gh_cli_token()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[.test_runtime_copilot_uses_responses_for_gpt_5_4()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[.test_runtime_kilocode()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[.test_runtime_kimi()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[.test_runtime_minimax()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[.test_runtime_zai()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[.test_should_sanitize_tool_calls_codex_vs_chat()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_provider_parity.py
+- [[.test_sk_kimi_key_gets_kimi_code_url()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[.test_sk_kimi_key_gets_kimi_code_url()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[.test_sk_kimi_prefix_routes_to_kimi_code()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[.test_skips_failed_provider()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[.test_skips_to_codex_when_or_and_nous_fail()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[.test_sort_throughput()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_provider_parity.py
+- [[.test_strips_codex_only_tool_call_fields_from_chat_messages()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_provider_parity.py
+- [[.test_system_messages_filtered()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_provider_parity.py
+- [[.test_task_direct_endpoint_from_config()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[.test_task_direct_endpoint_override()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[.test_task_direct_endpoint_without_openai_key_uses_placeholder()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[.test_task_without_override_uses_auto()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[.test_text_response()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_provider_parity.py
+- [[.test_text_with_vision_provider_override()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[.test_tool_calls_extracted()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_provider_parity.py
+- [[.test_tool_results_become_function_call_output()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_provider_parity.py
+- [[.test_tools_converted_to_responses_format()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_provider_parity.py
+- [[.test_try_gh_cli_token_uses_homebrew_path_when_not_on_path()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[.test_try_nous_uses_pool_entry()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[.test_unconfigured_provider()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[.test_unknown_provider_raises()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[.test_user_message_passes_through()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_provider_parity.py
+- [[.test_uses_chat_completions_format()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_provider_parity.py
+- [[.test_uses_chat_completions_format()_3]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_provider_parity.py
+- [[.test_uses_chat_completions_format()_2]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_provider_parity.py
+- [[.test_uses_chat_completions_format()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_provider_parity.py
+- [[.test_uses_responses_api_format()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_provider_parity.py
+- [[.test_valid_auth_store()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[.test_valid_jwt_returns_token()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[.test_vision_auto_includes_active_provider_when_configured()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[.test_vision_auto_prefers_active_provider_over_openrouter()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[.test_vision_auto_uses_active_provider_as_fallback()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[.test_vision_auto_uses_named_custom_as_active_provider()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[.test_vision_config_google_provider_uses_gemini_credentials()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[.test_web_extract_task_override()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[.test_whitespace_stripped()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[.test_xai_env_vars()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[.test_zai_env_vars()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[.test_zai_key_fallback()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[A task with no provider env var falls through to auto chain.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[AUXILIARY_VISION_PROVIDER should not affect text tasks.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[Active provider appears in available backends when credentials exist.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[Active provider is tried before OpenRouter in vision auto.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[AnthropicAuxiliaryClient]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/auxiliary_client.py
+- [[Async version of the Codex Responses adapter.      Wraps the sync adapter via as]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/auxiliary_client.py
+- [[Async-compatible wrapper matching AsyncOpenAI.chat.completions.create().]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/auxiliary_client.py
+- [[AsyncAnthropicAuxiliaryClient]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/auxiliary_client.py
+- [[AsyncCodexAuxiliaryClient]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/auxiliary_client.py
+- [[Build kwargs for .chat.completions.create() with modelprovider adjustments.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/auxiliary_client.py
+- [[CLAUDE_CODE_OAUTH_TOKEN env var should get is_oauth=True.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[Central router given a provider name and optional model, return a     configure]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/auxiliary_client.py
+- [[Centralized asynchronous LLM call.      Same as call_llm() but async. See call_l]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/auxiliary_client.py
+- [[Centralized synchronous LLM call.      Resolves provider + model (from task conf]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/auxiliary_client.py
+- [[Claude Code credentials should NOT skip the wizard when Hermes is unconfigured.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[Claude Code credentials should count when Hermes has been explicitly configured.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[Close all cached clients (sync and async) to prevent event-loop errors.      Cal]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/auxiliary_client.py
+- [[Codex API should NOT sanitize, all other APIs should sanitize.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_provider_parity.py
+- [[Codex Responses API doesn't use extra_body.provider.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_provider_parity.py
+- [[Codex adapter translates max_tokens internally, so we return max_tokens.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[CodexAuxiliaryClient]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/auxiliary_client.py
+- [[Compression task should check CONTEXT_COMPRESSION_PROVIDER env var.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[Convert a sync client to its async counterpart, preserving Codex routing.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/auxiliary_client.py
+- [[Convert chat.completions content to Responses API format.      chat.completions]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/auxiliary_client.py
+- [[Copilot GPT-5+ models (needing Responses API) are wrapped in CodexAuxiliaryClien]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[Copilot models using Chat Completions are returned as plain OpenAI clients.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[Custom endpoint is used when no OpenRouterNous keys are available.          Sin]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_provider_parity.py
+- [[Describes a known inference provider.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/auth.py
+- [[Detect connectionnetwork errors that warrant provider fallback.      Returns Tr]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/auxiliary_client.py
+- [[Detect paymentcreditquota exhaustion errors.      Returns True for HTTP 402 (P]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/auxiliary_client.py
+- [[Determine provider + model for a call.      Priority       1. Explicit provider]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/auxiliary_client.py
+- [[Drop-in shim that accepts chat.completions.create() kwargs and     routes them t]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/auxiliary_client.py
+- [[Encrypted reasoning items from previous turns must be included in input.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_provider_parity.py
+- [[Ensure the auto-detect logic doesn't leak to other providers.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[Ensure we didn't break the existing OAuth providers.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[Every HF model should have a context length entry.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[Expired JWT tokens should be skipped so auto chain continues.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[Extract content from an LLM response, falling back to reasoning fields.      Mir]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/auxiliary_client.py
+- [[Extract the best API key from a Nous provider state dict.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/auxiliary_client.py
+- [[Force-close cached async clients whose event loop is closed.      Call this afte]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/auxiliary_client.py
+- [[Full auto-detection chain.      Priority       1. If the user's main provider i]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/auxiliary_client.py
+- [[GLM_API_KEY takes priority over ZAI_API_KEY.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[GLM_BASE_URL should always win without probing.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[GPT-5 and Codex models should get 'developer' instead of 'system' role.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_provider_parity.py
+- [[Get or create a cached client for the given provider.      Async clients (AsyncO]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/auxiliary_client.py
+- [[HF models should use orgname format (e.g. QwenQwen3-235B).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[Integration tests for per-task provider routing via get_text_auxiliary_client(ta]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[JWT with valid JSON but no exp claim should pass through.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[JWT with valid base64 but invalid JSON payload should pass through.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[KIMI_BASE_URL env var should always take priority.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[Local endpoints without an API key should use 'no-key-required' placeholder.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[Mark the httpx AsyncClient inside an AsyncOpenAI client as closed.      This pre]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/auxiliary_client.py
+- [[Messages without codex_reasoning_items should not inject anything.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_provider_parity.py
+- [[Model lists in main.py and models.py should be identical.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[Monkey-patch ``AsyncHttpxClientWrapper.__del__`` to be a no-op.      The OpenAI]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/auxiliary_client.py
+- [[Moonshot (legacy) users must not see Coding Plan-only models.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[Named custom provider works as active provider fallback in vision auto.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[Non-JWT tokens (no dots) should be returned as-is.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[Non-expired JWT tokens should be returned.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[Non-payment errors (500, connection, etc.) should NOT trigger fallback.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[Normal rate limits should NOT be treated as payment errors.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[Normalize a resolved model for the provider that will receive it.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/auxiliary_client.py
+- [[Normalize an Anthropic-style base URL to OpenAI-compatible format.      Some pro]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/auxiliary_client.py
+- [[OAuth tokens (sk-ant-oat01-) should create client with is_oauth=True.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[OAuth-style tokens should get is_oauth= (token is not sk-ant-api-).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[OpenAI-client-compatible adapter for Anthropic Messages API.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/auxiliary_client.py
+- [[OpenAI-client-compatible wrapper over a native Anthropic client.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/auxiliary_client.py
+- [[OpenAI-client-compatible wrapper that routes through Codex Responses API.      C]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/auxiliary_client.py
+- [[OpenRouter API key should win over GLM in auto-detection.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[Patches on _try_ functions must be visible in the chain.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[Provide a writable ~.codex directory with a valid auth.json.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[Provider parity tests verify that AIAgent builds correct API kwargs and handles]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_provider_parity.py
+- [[ProviderConfig]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/auth.py
+- [[Read a valid, non-expired Codex OAuth access token from Hermes auth store.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/auxiliary_client.py
+- [[Read an auxiliary env override from AUXILIARY_ or CONTEXT_ prefixes.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/auxiliary_client.py
+- [[Read and validate ~.hermesauth.json for an active Nous provider.      Returns]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/auxiliary_client.py
+- [[Read the provider override for a specific auxiliary task.      Checks AUXILIARY_]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/auxiliary_client.py
+- [[Read the user's configured main model from config.yaml.      config.yaml model.d]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/auxiliary_client.py
+- [[Read the user's configured main provider from config.yaml.      Returns the lowe]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/auxiliary_client.py
+- [[Read timeout from auxiliary.{task}.timeout in config, falling back to default.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/auxiliary_client.py
+- [[Reasoning items stored in codex_reasoning_items get replayed.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_provider_parity.py
+- [[Regular API keys (sk-ant-api-) should create client with is_oauth=False.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[Resolve the Nous inference base URL from env or default.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/auxiliary_client.py
+- [[Resolve the active custommain endpoint the same way the main CLI does.      Thi]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/auxiliary_client.py
+- [[Resolve the client actually used for vision tasks.      Direct endpoint override]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/auxiliary_client.py
+- [[Return (async_client, model_slug) for async consumers.      For standard provide]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/auxiliary_client.py
+- [[Return (client, default_model_slug) for text-only auxiliary tasks.      Args]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/auxiliary_client.py
+- [[Return (pool_exists_for_provider, selected_entry).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/auxiliary_client.py
+- [[Return extra_body kwargs for auxiliary API calls.          Includes Nous Portal]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/auxiliary_client.py
+- [[Return the correct max tokens kwarg for the auxiliary client's provider.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/auxiliary_client.py
+- [[Return the currently available vision backends in auto-selection order.      Ord]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/auxiliary_client.py
+- [[Return the ordered provider detection chain.      Built at call time (not module]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/auxiliary_client.py
+- [[Shared auxiliary client router for side tasks.  Provides a single resolution cha]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/auxiliary_client.py
+- [[Strip provider env vars so each test starts clean.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[Test _resolve_kimi_base_url() helper for key-prefix auto-detection.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[Test explicit provider selection bypasses auto chain correctly.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[Test resolve_provider() with new providers.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[Test that OAuth tokens get is_oauth=True in auxiliary Anthropic client.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[Test that expired Codex tokens don't block the auto chain.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[Test that get_api_key_provider_status auto-detects sk-kimi- keys.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[Test that new providers are correctly registered.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[Test that resolve_api_key_provider_credentials auto-detects Z.AI endpoints.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[Test that resolve_api_key_provider_credentials auto-detects sk-kimi- keys.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[Test the full resolution chain for get_text_auxiliary_client.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[TestAnthropicOAuthFlag]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[TestApiKeyProviderStatus]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[TestAuxiliaryClientProviderPriority]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_provider_parity.py
+- [[TestAuxiliaryMaxTokensParam]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[TestAuxiliaryPoolAwareness]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[TestBuildApiKwargsAIGateway]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_provider_parity.py
+- [[TestBuildApiKwargsChatCompletionsServiceTier]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_provider_parity.py
+- [[TestBuildApiKwargsCodex]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_provider_parity.py
+- [[TestBuildApiKwargsCustomEndpoint]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_provider_parity.py
+- [[TestBuildApiKwargsNousPortal]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_provider_parity.py
+- [[TestBuildApiKwargsOpenRouter]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_provider_parity.py
+- [[TestBuildAssistantMessage]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_provider_parity.py
+- [[TestCallLlmPaymentFallback]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[TestChatMessagesToResponsesInput]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_provider_parity.py
+- [[TestCodexReasoningPreflight]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_provider_parity.py
+- [[TestDeveloperRoleSwap]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_provider_parity.py
+- [[TestExpiredCodexFallback]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[TestExplicitProviderRouting]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[TestGetAuxiliaryProvider]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[TestGetProviderChain]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[TestGetTextAuxiliaryClient]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[TestHasAnyProviderConfigured]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[TestHuggingFaceModels]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[TestIsPaymentError]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[TestKimiCodeCredentialAutoDetect]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[TestKimiCodeStatusAutoDetect]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[TestKimiMoonshotModelListIsolation]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[TestNormalizeCodexResponse]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_provider_parity.py
+- [[TestProviderRegistry]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[TestProviderRouting]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_provider_parity.py
+- [[TestReadCodexAccessToken]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[TestReasoningEffortDefaults]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_provider_parity.py
+- [[TestResolveApiKeyProviderCredentials]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[TestResolveKimiBaseUrl]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[TestResolveProvider]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[TestRuntimeProviderResolution]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[TestTaskSpecificOverrides]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[TestTryCodex]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[TestTryPaymentFallback]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[TestVisionClientFallback]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[TestZaiEndpointAutoDetect]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[Tests for API-key provider support (z.aiGLM, Kimi, MiniMax, AI Gateway).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[Tests for _get_auxiliary_provider env var resolution.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[Tests for agent.auxiliary_client resolution chain, provider overrides, and model]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[Try alternative providers after a paymentcredit error.      Iterates the standa]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/auxiliary_client.py
+- [[Try each API-key provider in PROVIDER_REGISTRY order.      Returns (client, mode]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/auxiliary_client.py
+- [[Unknown provider should return None.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[Verify Hugging Face model lists are consistent across all locations.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[Verify _build_assistant_message works for all provider response formats.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_provider_parity.py
+- [[Verify _chat_messages_to_responses_input for Codex mode.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_provider_parity.py
+- [[Verify _normalize_codex_response extracts all fields correctly.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_provider_parity.py
+- [[Verify auxiliary client resolution doesn't break for any provider.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_provider_parity.py
+- [[Verify provider_routing config flows into extra_body.provider.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_provider_parity.py
+- [[Verify reasoning effort defaults to medium across all provider paths.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_provider_parity.py
+- [[Verify reasoning items pass through preflight normalization.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_provider_parity.py
+- [[Vision client auto mode resolves known-good multimodal backends.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[When 402 hits and no fallback is available, the original error propagates.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[When Codex token is expired, auto chain should skip it and try next provider.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[When no OpenRouterNous available, vision auto falls back to active provider.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[When the primary provider returns 402, call_llm tries the next one.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[With expired Codex + OpenRouter key, OpenRouter should win (1st in chain).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[With expired Codex + custom endpoint (Ollama), custom should win (3rd in chain).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[Without an API key, no probe should occur.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[Wraps the adapter to provide client.chat.completions.create().]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/auxiliary_client.py
+- [[ZAI_API_KEY should work when GLM_API_KEY is not set.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[ZAI_API_KEY used when GLM_API_KEY not set.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[_AnthropicChatShim]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/auxiliary_client.py
+- [[_AnthropicCompletionsAdapter]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/auxiliary_client.py
+- [[_AsyncAnthropicChatShim]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/auxiliary_client.py
+- [[_AsyncAnthropicCompletionsAdapter]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/auxiliary_client.py
+- [[_AsyncCodexChatShim]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/auxiliary_client.py
+- [[_AsyncCodexCompletionsAdapter]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/auxiliary_client.py
+- [[_CodexChatShim]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/auxiliary_client.py
+- [[_CodexCompletionsAdapter]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/auxiliary_client.py
+- [[_FakeOpenAI_3]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_provider_parity.py
+- [[_build_call_kwargs()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/auxiliary_client.py
+- [[_clean_env()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[_clear_provider_env()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[_convert_content_for_responses()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/auxiliary_client.py
+- [[_current_custom_base_url()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/auxiliary_client.py
+- [[_force_close_async_httpx()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/auxiliary_client.py
+- [[_get_auxiliary_env_override()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/auxiliary_client.py
+- [[_get_auxiliary_provider()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/auxiliary_client.py
+- [[_get_cached_client()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/auxiliary_client.py
+- [[_get_provider_chain()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/auxiliary_client.py
+- [[_get_provider_chain() resolves functions at call time (testable).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[_get_task_timeout()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/auxiliary_client.py
+- [[_is_connection_error()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/auxiliary_client.py
+- [[_is_payment_error detects 402 and credit-related errors.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[_is_payment_error()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/auxiliary_client.py
+- [[_make_agent()_4]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_provider_parity.py
+- [[_normalize_aux_provider()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/auxiliary_client.py
+- [[_normalize_resolved_model()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/auxiliary_client.py
+- [[_normalize_vision_provider()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/auxiliary_client.py
+- [[_nous_api_key()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/auxiliary_client.py
+- [[_nous_base_url()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/auxiliary_client.py
+- [[_pool_runtime_api_key()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/auxiliary_client.py
+- [[_pool_runtime_base_url()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/auxiliary_client.py
+- [[_read_codex_access_token()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/auxiliary_client.py
+- [[_read_main_model()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/auxiliary_client.py
+- [[_read_main_provider()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/auxiliary_client.py
+- [[_read_nous_auth()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/auxiliary_client.py
+- [[_resolve_api_key_provider must not try anthropic when user never configured it.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[_resolve_api_key_provider()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/auxiliary_client.py
+- [[_resolve_auto()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/auxiliary_client.py
+- [[_resolve_custom_runtime()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/auxiliary_client.py
+- [[_resolve_strict_vision_backend()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/auxiliary_client.py
+- [[_resolve_task_provider_model()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/auxiliary_client.py
+- [[_select_pool_entry()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/auxiliary_client.py
+- [[_strict_vision_backend_available()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/auxiliary_client.py
+- [[_to_async_client()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/auxiliary_client.py
+- [[_to_openai_base_url()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/auxiliary_client.py
+- [[_tool_defs()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_provider_parity.py
+- [[_try_anthropic()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/auxiliary_client.py
+- [[_try_codex()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/auxiliary_client.py
+- [[_try_custom_endpoint()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/auxiliary_client.py
+- [[_try_nous()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/auxiliary_client.py
+- [[_try_openrouter()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/auxiliary_client.py
+- [[_try_payment_fallback skips the failed provider and tries alternatives.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[_try_payment_fallback()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/auxiliary_client.py
+- [[async_call_llm()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/auxiliary_client.py
+- [[auxiliary_client.py]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/auxiliary_client.py
+- [[auxiliary_max_tokens_param()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/auxiliary_client.py
+- [[call_llm()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/auxiliary_client.py
+- [[call_llm() retries with a different provider on 402  payment errors.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[cleanup_stale_async_clients()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/auxiliary_client.py
+- [[codex' should map to 'openai-codex' in the skip set.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[codex_auth_dir()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[compression.summary_base_url should produce a custom-endpoint client.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[config.yaml model dict with empty default and no creds stays false.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[config.yaml with model.api_key set should count.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[config.yaml with model.base_url set (custom endpoint) should count.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[config.yaml with model.provider set should count as configured.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[extract_content_or_reasoning()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/auxiliary_client.py
+- [[get_async_text_auxiliary_client()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/auxiliary_client.py
+- [[get_auxiliary_extra_body()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/auxiliary_client.py
+- [[get_available_vision_backends()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/auxiliary_client.py
+- [[get_text_auxiliary_client()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/auxiliary_client.py
+- [[neuter_async_httpx_del()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/auxiliary_client.py
+- [[provider='anthropic' + OAuth token should work with is_oauth=True.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[provider='anthropic' + regular API key should work with is_oauth=False.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[provider='deepseek' should use DEEPSEEK_API_KEY.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[provider='google' should route through the gemini API-key provider.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[provider='kimi-coding' should use KIMI_API_KEY.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[provider='minimax' should use MINIMAX_API_KEY.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[provider='openrouter' should use OPENROUTER_API_KEY.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[provider='zai' should use GLM_API_KEY.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[reasoning_details must be passed back exactly as received for         multi-turn]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_provider_parity.py
+- [[resolve_provider_client()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/auxiliary_client.py
+- [[resolve_vision_provider_client()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/auxiliary_client.py
+- [[service_tier via request_overrides works on the chat_completions path.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_provider_parity.py
+- [[shutdown_cached_clients()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/auxiliary_client.py
+- [[test_api_key_providers.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[test_auxiliary_client.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+- [[test_gpt5_codex_get_developer_role()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_provider_parity.py
+- [[test_non_matching_models_keep_system_role()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_provider_parity.py
+- [[test_provider_parity.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_provider_parity.py
+- [[test_provider_registered()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_api_key_providers.py
+- [[test_resolve_api_key_provider_skips_unconfigured_anthropic()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_auxiliary_client.py
+
+## Live Query (requires Dataview plugin)
+
+```dataview
+TABLE source_file, type FROM #community/Community_6
+SORT file.name ASC
+```
+
+## Connections to other communities
+- 71 edges to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 31]]
+
+## Top bridge nodes
+- [[ProviderConfig]] - degree 110, connects to 1 community
+- [[auxiliary_client.py]] - degree 64, connects to 1 community
+- [[TestResolveProvider]] - degree 41, connects to 1 community
+- [[test_provider_parity.py]] - degree 21, connects to 1 community
+- [[TestResolveApiKeyProviderCredentials]] - degree 19, connects to 1 community

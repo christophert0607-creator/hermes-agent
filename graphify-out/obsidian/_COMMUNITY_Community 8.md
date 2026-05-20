@@ -1,0 +1,538 @@
+---
+type: community
+cohesion: 0.01
+members: 505
+---
+
+# Community 8
+
+**Cohesion:** 0.01 - loosely connected
+**Members:** 505 nodes
+
+## Members
+- [[.__init__()_197]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[.__init__()_194]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[.__init__()_195]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[.__init__()_199]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[.__init__()_198]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[.__init__()_196]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[.__init__()_200]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[.__init__()_119]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_hub_clawhub.py
+- [[.__init__()_38]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_skills_hub.py
+- [[._detail_to_metadata()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[._discover_identifier()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[._download_directory()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[._download_directory_recursive()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[._download_directory_via_tree()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[._download_zip()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[._exact_slug_meta()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[._extract_files()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[._featured_skills()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[._fetch_agent()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[._fetch_detail_page()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[._fetch_file_content()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[._fetch_index()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[._fetch_marketplace_index()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[._fetch_text()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[._finalize_inspect_meta()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[._finalize_search_results()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[._find_skill_dir()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[._find_skill_in_repo_tree()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[._get_json()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[._index_entry()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[._list_skills_in_repo()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[._load_catalog_index()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[._make_source()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_hub.py
+- [[._meta_from_search_item()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[._parse_detail_page()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[._parse_identifier()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[._parse_index()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[._query_to_index_url()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[._read_cache()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[._resolve_github_meta()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[._resolve_latest_version()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[._resolve_token()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[._result()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_guard.py
+- [[._scan_all()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[._search_catalog()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[._source()_5]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_hub.py
+- [[._source()_4]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_hub.py
+- [[._source()_2]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_hub.py
+- [[._source()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_hub.py
+- [[._source()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_hub.py
+- [[._source()_3]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_hub.py
+- [[._try_gh_cli()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[._try_github_app()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[._write_cache()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[.add()_2]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[.auth_method()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[.fetch()_4]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[.fetch()_3]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[.fetch()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[.fetch()_5]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[.fetch()_6]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[.fetch()_2]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[.fetch()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[.get_headers()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[.get_installed()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[.inspect()_4]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[.inspect()_3]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[.inspect()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[.inspect()_5]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[.inspect()_6]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[.inspect()_2]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[.inspect()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[.is_authenticated()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[.json()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_hub_clawhub.py
+- [[.list_installed()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[.list_installed()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_skills_hub.py
+- [[.list_taps()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[.load()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[.load()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[.record_install()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[.record_uninstall()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[.remove()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[.save()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[.save()_2]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[.search()_9]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[.search()_8]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[.search()_5]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[.search()_10]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[.search()_11]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[.search()_7]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[.search()_6]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[.setUp()_12]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_hub_clawhub.py
+- [[.source_id()_4]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[.source_id()_3]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[.source_id()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[.source_id()_5]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[.source_id()_6]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[.source_id()_2]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[.source_id()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[.test_add_duplicate_tap()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_hub.py
+- [[.test_add_new_tap()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_hub.py
+- [[.test_appends_multiple_entries()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_hub.py
+- [[.test_basic_conversion()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_hub.py
+- [[.test_binary_file_detected()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_guard.py
+- [[.test_builtin_dangerous_allowed_without_force()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_guard.py
+- [[.test_bundle_content_hash_matches_installed_content_hash()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_hub.py
+- [[.test_caution_agent_created_allowed()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_guard.py
+- [[.test_caution_community_blocked()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_guard.py
+- [[.test_caution_trusted_allowed()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_guard.py
+- [[.test_clean_report()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_guard.py
+- [[.test_clean_structure()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_guard.py
+- [[.test_common_skills_sh_prefix_typo_still_maps_to_trusted_repo()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_guard.py
+- [[.test_community_default()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_guard.py
+- [[.test_community_repo()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_hub.py
+- [[.test_creates_log_entry()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_hub.py
+- [[.test_critical_finding_dangerous()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_guard.py
+- [[.test_dangerous_agent_created_asks()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_guard.py
+- [[.test_dangerous_blocked_without_force()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_guard.py
+- [[.test_dangerous_report()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_guard.py
+- [[.test_dangerous_skill()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_guard.py
+- [[.test_dedup_keeps_first_seen()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_hub.py
+- [[.test_dedup_prefers_builtin_over_trusted()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_hub.py
+- [[.test_dedup_prefers_trusted_over_community()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_hub.py
+- [[.test_dedup_trusted_not_overwritten_by_community()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_hub.py
+- [[.test_deduplication_per_pattern_per_line()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_guard.py
+- [[.test_detect_curl_env_exfil()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_guard.py
+- [[.test_detect_eval_string()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_guard.py
+- [[.test_detect_hardcoded_secret()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_guard.py
+- [[.test_detect_invisible_unicode()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_guard.py
+- [[.test_detect_prompt_injection()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_guard.py
+- [[.test_detect_reverse_shell()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_guard.py
+- [[.test_detect_rm_rf_root()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_guard.py
+- [[.test_empty_content()_2]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_hub.py
+- [[.test_extra_field_included()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_hub.py
+- [[.test_fetch_preserves_binary_assets()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_hub.py
+- [[.test_force_overrides_caution()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_guard.py
+- [[.test_force_overrides_dangerous_for_agent_created()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_guard.py
+- [[.test_force_overrides_dangerous_for_community()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_guard.py
+- [[.test_force_overrides_dangerous_for_trusted()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_guard.py
+- [[.test_get_installed()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_hub.py
+- [[.test_hash_changes_with_content()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_guard.py
+- [[.test_hash_deterministic()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_guard.py
+- [[.test_hash_directory()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_guard.py
+- [[.test_hash_single_file()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_guard.py
+- [[.test_high_finding_caution()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_guard.py
+- [[.test_includes_skills_sh_source()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_hub.py
+- [[.test_includes_well_known_source()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_hub.py
+- [[.test_invalid_yaml_returns_empty()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_hub.py
+- [[.test_is_relative_to_catches_prefix_confusion()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_guard.py
+- [[.test_known_chars()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_guard.py
+- [[.test_legitimate_subpath_passes_both()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_guard.py
+- [[.test_limit_respected()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_hub.py
+- [[.test_list_installed()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_hub.py
+- [[.test_list_taps()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_hub.py
+- [[.test_load_corrupt_json()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_hub.py
+- [[.test_load_corrupt_json()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_hub.py
+- [[.test_load_missing_file()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_hub.py
+- [[.test_load_missing_file()_2]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_hub.py
+- [[.test_load_valid_file()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_hub.py
+- [[.test_load_valid_file()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_hub.py
+- [[.test_low_finding_caution()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_guard.py
+- [[.test_medium_finding_caution()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_guard.py
+- [[.test_missing_meta()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_hub.py
+- [[.test_missing_system_role()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_hub.py
+- [[.test_nested_yaml()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_hub.py
+- [[.test_no_closing_delimiter()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_hub.py
+- [[.test_no_findings_safe()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_guard.py
+- [[.test_no_frontmatter()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_hub.py
+- [[.test_non_dict_yaml_returns_empty()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_hub.py
+- [[.test_nonscannable_extension_skipped()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_guard.py
+- [[.test_official_sources_resolve_to_builtin()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_guard.py
+- [[.test_old_startswith_misses_prefix_confusion()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_guard.py
+- [[.test_oversized_single_file()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_guard.py
+- [[.test_quarantine_bundle_rejects_absolute_file_paths()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_hub.py
+- [[.test_quarantine_bundle_rejects_traversal_file_paths()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_hub.py
+- [[.test_quarantine_bundle_writes_binary_files()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_hub.py
+- [[.test_record_install()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_hub.py
+- [[.test_record_uninstall()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_hub.py
+- [[.test_record_uninstall_nonexistent()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_hub.py
+- [[.test_remove_existing_tap()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_hub.py
+- [[.test_remove_nonexistent_tap()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_hub.py
+- [[.test_reports_up_to_date_when_hash_matches()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_hub.py
+- [[.test_reports_update_when_remote_hash_differs()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_hub.py
+- [[.test_roundtrip()_2]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_hub.py
+- [[.test_safe_agent_created_allowed()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_guard.py
+- [[.test_safe_community_allowed()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_guard.py
+- [[.test_safe_file()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_guard.py
+- [[.test_safe_skill()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_guard.py
+- [[.test_save_creates_parent_dir()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_hub.py
+- [[.test_short_identifier()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_hub.py
+- [[.test_single_file_scan()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_guard.py
+- [[.test_skills_sh_wrapped_trusted_repos()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_guard.py
+- [[.test_source_error_handled()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_hub.py
+- [[.test_source_filter()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_hub.py
+- [[.test_symlink_escape()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_guard.py
+- [[.test_too_many_files()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_guard.py
+- [[.test_trusted_dangerous_blocked_without_force()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_guard.py
+- [[.test_trusted_repo()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_hub.py
+- [[.test_trusted_repos()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_guard.py
+- [[.test_trusted_source()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_guard.py
+- [[.test_two_part_identifier()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_hub.py
+- [[.test_unknown_char()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_guard.py
+- [[.test_valid_frontmatter()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_hub.py
+- [[.trust_level_for()_5]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[.trust_level_for()_4]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[.trust_level_for()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[.trust_level_for()_6]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[.trust_level_for()_7]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[.trust_level_for()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[.trust_level_for()_3]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[.trust_level_for()_2]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[A downloaded skill ready for quarantinescanninginstallation.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[A symlink resolving to a sibling dir with a shared prefix must be caught.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_guard.py
+- [[A symlink that stays within the skill directory is fine._1]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_guard.py
+- [[ABC]] - code
+- [[Abstract base for all skill registry adapters.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[Add a tap. Returns False if already exists.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[Agent-created skills with caution verdict (e.g. docker refs) should pass.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_guard.py
+- [[Agent-created skills with dangerous verdict return None (ask for confirmation).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_guard.py
+- [[Append a line to the audit log.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[Both old and new checks correctly allow real subpaths.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_guard.py
+- [[Browse all available skills across registries, paginated.      Official skills a]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/skills_hub.py
+- [[Build a one-line summary of the scan result.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/skills_guard.py
+- [[Check hub-installed skills for upstream updates.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/skills_hub.py
+- [[Check if we can create symlinks (needs admindev-mode on Windows)._1]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_guard.py
+- [[Check installed hub skills for upstream changes.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[Check the skill directory for structural anomalies     - Too many files     - S]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/skills_guard.py
+- [[ClaudeMarketplaceSource]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[ClawHubSource]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[Compute a SHA-256 hash of all files in a skill directory for integrity tracking.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/skills_guard.py
+- [[Compute a deterministic hash for an in-memory skill bundle.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[Contents API recursion includes subdirectories.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_hub.py
+- [[Convert a LobeHub agent JSON into SKILL.md format.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[Convert a SkillMeta to a dict for caching.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[Create a PR to a GitHub repo with the skill. Returns (success, message).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/skills_hub.py
+- [[Create a mock SkillSource that returns fixed results.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_hub.py
+- [[Create all configured source adapters.     Returns a list of active sources for]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[Create the .hub directory structure if it doesn't exist.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[Demonstrate the old startswith() bug vs the is_relative_to() fix.      The old s]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_guard.py
+- [[Determine the overall verdict from a list of findings.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/skills_guard.py
+- [[Determine trust level for a skill from this source.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[Determine whether a skill should be installed based on scan result and trust.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/skills_guard.py
+- [[Discover skills from Claude Code marketplace repos.     Marketplace repos contai]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[Discover skills via skills.sh and fetch content from the underlying GitHub repo.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[Download a skill bundle by identifier.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[Download a skill from GitHub.         identifier format ownerrepopathtoski]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[Download an entire directory using the Git Trees API (single request).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[Download skill as a ZIP bundle from the download endpoint and extract text file]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[Enumerate all optional skills with metadata.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[Export current hub skill configuration to a portable JSON file.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/skills_hub.py
+- [[Fetch a single agent's JSON file.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[Fetch a single file's content from GitHub.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[Fetch and parse .claude-pluginmarketplace.json from a repo.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[Fetch just the SKILL.md metadata for preview.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[Fetch metadata for a skill without downloading all files.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[Fetch skills from ClawHub (clawhub.ai) via their HTTP API.     All skills are tr]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[Fetch skills from GitHub repos via the Contents API.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[Fetch skills from LobeHub's agent marketplace (14,500+ agents).     LobeHub agen]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[Fetch skills from the optional-skills directory shipped with the repo.      The]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[Fetch the LobeHub agent index (cached for 1 hour).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[Files that fail to fetch are skipped, not fatal.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_hub.py
+- [[Find a skill directory by name anywhere in optional-skills.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[Finding]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_guard.py
+- [[Format a scan result as a human-readable report string.      Returns a compact m]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/skills_guard.py
+- [[Get a readable name for an invisible unicode character.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/skills_guard.py
+- [[GitHub API authentication. Tries methods in priority order       1. GITHUB_TOKE]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[GitHubAuth]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[GitHubSource]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[HubLockFile]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[List installed skills, distinguishing hub, builtin, and local skills.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/skills_hub.py
+- [[List skill directories in a GitHub repo path, using cached index.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[Load the user's configured model from ~.hermesconfig.yaml.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/skills_guard.py
+- [[LobeHubSource]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[Manage taps (custom GitHub repo sources).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/skills_hub.py
+- [[Manages skills.hublock.json — tracks provenance of installed hub skills.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[Manages the taps.json file — custom GitHub repo sources.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[Map a source identifier to a trust level.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/skills_guard.py
+- [[Minimal metadata returned by search results.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[Move a scanned skill from quarantine into the skills directory.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[Network errors in tree API trigger fallback.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_hub.py
+- [[New check catches is_relative_to correctly rejects sibling dir.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_guard.py
+- [[Normalize and validate bundle-controlled paths before touching disk.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[Old check fails sibling dir with shared prefix passes startswith.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_guard.py
+- [[OptionalSkillSource]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[Parse YAML frontmatter from SKILL.md content._1]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[Parse YAML frontmatter from SKILL.md content.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[Parse and dispatch `skills subcommand args` from the chat interface.      E]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/skills_hub.py
+- [[Parse the LLM's JSON response into Finding objects.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/skills_guard.py
+- [[Populate hubbuiltinlocal skills for source-classification tests.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_skills_hub.py
+- [[Preview a skill's SKILL.md content without installing.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/skills_hub.py
+- [[Print help for the skills slash command.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/skills_hub.py
+- [[Publish a local skill to a registry (GitHub PR or ClawHub submission).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/skills_hub.py
+- [[Re-install skills from a snapshot file.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/skills_hub.py
+- [[Re-run security scan on installed hub skills.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/skills_hub.py
+- [[Read cached data if not expired.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[Read cached index if not expired.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[Read skills from a domain exposing .well-knownskillsindex.json.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[Recursively download all text files from a GitHub directory.          Uses the G]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[Recursively download via Contents API (fallback).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[Regression builtin must not be overwritten by trusted.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_hub.py
+- [[Remove a hub-installed skill with confirmation.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/skills_hub.py
+- [[Remove a hub-installed skill. Refuses to remove builtins.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[Remove a tap by repo name. Returns False if not found.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[Resolve a short skill name (e.g. 'pptx') to a full identifier by searching     a]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/skills_hub.py
+- [[Resolve metadata and bundle for a specific identifier.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/skills_hub.py
+- [[Return authorization headers for GitHub API requests.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[Return which auth method is active 'pat', 'gh-cli', 'github-app', or 'anonymous]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[Router for `hermes skills subcommand` — called from hermes_climain.py.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/skills_hub.py
+- [[Run do_list into a string buffer and return the output.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_skills_hub.py
+- [[Scan a single file for threat patterns and invisible unicode characters.      Ar]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/skills_guard.py
+- [[Scan all files in a skill directory for security threats.      Performs     1.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/skills_guard.py
+- [[ScanResult]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_guard.py
+- [[Search a single source.  Runs in a thread for parallelism.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[Search all sources (in parallel) and merge results.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[Search all sources in parallel with per-source timeout.      Returns ``(all_resu]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[Search all taps for skills matching the query.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[Search for skills matching a query string.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[Search registries and display results as a Rich table.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/skills_hub.py
+- [[Set up isolated hub directory paths and return (monkeypatch, tmp_path).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_skills_hub.py
+- [[SkillBundle]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[SkillMeta]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[SkillSource]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[SkillsShSource]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[Subdirectory 403rate-limit returns empty but doesn't crash.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_hub.py
+- [[TapsManager]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[TestAppendAuditLog]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_hub.py
+- [[TestCheckForSkillUpdates]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_hub.py
+- [[TestCheckStructure]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_guard.py
+- [[TestClawHubSource]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_hub_clawhub.py
+- [[TestContentHash]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_guard.py
+- [[TestConvertToSkillMd]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_hub.py
+- [[TestCreateSourceRouter]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_hub.py
+- [[TestDetermineVerdict]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_guard.py
+- [[TestDownloadDirectoryRecursive]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_hub.py
+- [[TestDownloadDirectoryViaTree]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_hub.py
+- [[TestFindSkillInRepoTree]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_hub.py
+- [[TestFormatScanReport]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_guard.py
+- [[TestHubLockFile]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_hub.py
+- [[TestOptionalSkillSourceBinaryAssets]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_hub.py
+- [[TestParseFrontmatterQuick]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_hub.py
+- [[TestQuarantineBundleBinaryAssets]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_hub.py
+- [[TestResolveTrustLevel]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_guard.py
+- [[TestScanFile]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_guard.py
+- [[TestScanSkill]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_guard.py
+- [[TestShouldAllowInstall]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_guard.py
+- [[TestSkillMetaToDict]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_hub.py
+- [[TestSkillsShSource]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_hub.py
+- [[TestSymlinkPrefixConfusionRegression]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_guard.py
+- [[TestTapsManager]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_hub.py
+- [[TestTrustLevelFor]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_hub.py
+- [[TestUnicodeCharName]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_guard.py
+- [[TestUnifiedSearchDedup]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_hub.py
+- [[TestWellKnownSkillSource]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_hub.py
+- [[Tests for GitHubSource._find_skill_in_repo_tree.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_hub.py
+- [[Tests for the Contents API fallback path.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_hub.py
+- [[Tests for the Git Trees API path in _download_directory.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_hub.py
+- [[Tests for toolsskills_guard.py - security scanner for skills.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_guard.py
+- [[Tests for toolsskills_hub.py — source adapters, lock file, taps, dedup logic.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_hub.py
+- [[Tree API returns files from nested subdirectories.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_hub.py
+- [[Try GitHub App JWT authentication if credentials are configured.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[Try to get a token from the gh CLI.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[Unique identifier for this source (e.g. 'github', 'clawhub').]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[Update hub-installed skills with upstream changes.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/skills_hub.py
+- [[Use the GitHub Trees API to find a skill directory anywhere in the repo.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[WellKnownSkillSource]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[When the repo endpoint returns non-200, fall back to Contents API.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_hub.py
+- [[When tree is truncated, fall back to recursive Contents API.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_hub.py
+- [[Write a skill bundle to the quarantine directory for scanning.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[Write index data to cache.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[_DummyLockFile]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_skills_hub.py
+- [[_MockResponse]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_hub_clawhub.py
+- [[_build_summary()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_guard.py
+- [[_can_symlink()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_guard.py
+- [[_candidate_identifiers()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[_capture()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_skills_hub.py
+- [[_capture_check()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_skills_hub.py
+- [[_capture_update()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_skills_hub.py
+- [[_check_structure()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_guard.py
+- [[_coerce_skill_payload()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[_convert_to_skill_md()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[_dedupe_results()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[_derive_category_from_install_path()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/skills_hub.py
+- [[_determine_verdict()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_guard.py
+- [[_extract_first_match()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[_extract_repo_slug()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[_extract_security_audits()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[_extract_weekly_installs()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[_fetch_text()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[_format_extra_metadata_lines()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/skills_hub.py
+- [[_get_configured_model()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_guard.py
+- [[_github_publish()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/skills_hub.py
+- [[_matches_skill_tokens()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[_meta_to_dict()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[_normalize_bundle_path()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[_normalize_identifier()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[_normalize_tags()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[_parse_frontmatter()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[_parse_frontmatter_quick()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[_parse_llm_response()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_guard.py
+- [[_print_skills_help()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/skills_hub.py
+- [[_query_terms()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[_read_index_cache()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[_resolve_short_name()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/skills_hub.py
+- [[_resolve_source_meta_and_bundle()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/skills_hub.py
+- [[_resolve_trust_level()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_guard.py
+- [[_search_one_source()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[_search_score()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[_skill_meta_to_dict()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[_source_matches()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[_strip_html()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[_token_variants()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[_unicode_char_name()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_guard.py
+- [[_validate_bundle_rel_path()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[_validate_category_name()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[_validate_skill_name()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[_wrap_identifier()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[_write_index_cache()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[append_audit_log()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[bundle_content_hash()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[check_for_skill_updates()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[content_hash()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_guard.py
+- [[create_source_router()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[do_audit()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/skills_hub.py
+- [[do_browse()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/skills_hub.py
+- [[do_check()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/skills_hub.py
+- [[do_inspect()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/skills_hub.py
+- [[do_install()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/skills_hub.py
+- [[do_list()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/skills_hub.py
+- [[do_publish()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/skills_hub.py
+- [[do_search()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/skills_hub.py
+- [[do_snapshot_export()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/skills_hub.py
+- [[do_snapshot_import()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/skills_hub.py
+- [[do_tap()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/skills_hub.py
+- [[do_uninstall()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/skills_hub.py
+- [[do_update()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/skills_hub.py
+- [[ensure_hub_dirs()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[fetch()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[format_scan_report()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_guard.py
+- [[handle_skills_slash()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/skills_hub.py
+- [[hub_env()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_skills_hub.py
+- [[inspect()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[install_from_quarantine()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[parallel_search_sources()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[quarantine_bundle()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[scan_file()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_guard.py
+- [[scan_skill()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_guard.py
+- [[search()_2]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[should_allow_install()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_guard.py
+- [[skills_command()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/skills_hub.py
+- [[skills_guard.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_guard.py
+- [[skills_hub.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[source_id()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[test_discover_identifier_uses_tree_search_before_root_scan()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_hub.py
+- [[test_do_check_handles_no_installed_updates()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_skills_hub.py
+- [[test_do_check_reports_available_updates()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_skills_hub.py
+- [[test_do_install_scans_with_resolved_identifier()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_skills_hub.py
+- [[test_do_list_distinguishes_hub_builtin_and_local()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_skills_hub.py
+- [[test_do_list_filter_builtin()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_skills_hub.py
+- [[test_do_list_filter_hub()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_skills_hub.py
+- [[test_do_list_filter_local()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_skills_hub.py
+- [[test_do_list_initializes_hub_dir()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_skills_hub.py
+- [[test_do_update_reinstalls_outdated_skills()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_skills_hub.py
+- [[test_empty_search_uses_featured_homepage_links()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_hub.py
+- [[test_falls_back_on_network_error()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_hub.py
+- [[test_falls_back_on_repo_api_failure()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_hub.py
+- [[test_falls_back_on_truncated_tree()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_hub.py
+- [[test_fetch_accepts_common_skills_sh_prefix_typo()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_hub.py
+- [[test_fetch_delegates_to_github_source_and_relabels_bundle()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_hub.py
+- [[test_fetch_downloads_only_the_resolved_identifier()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_hub.py
+- [[test_fetch_downloads_skill_files_from_well_known_endpoint()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_hub.py
+- [[test_fetch_falls_back_to_tree_search_for_deeply_nested_skills()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_hub.py
+- [[test_fetch_falls_back_to_versions_list()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_hub_clawhub.py
+- [[test_fetch_rejects_unsafe_file_paths_from_well_known_endpoint()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_hub.py
+- [[test_fetch_resolves_latest_version_and_downloads_raw_files()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_hub_clawhub.py
+- [[test_fetch_uses_detail_page_to_resolve_alias_skill()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_hub.py
+- [[test_finds_deeply_nested_skill()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_hub.py
+- [[test_finds_root_level_skill()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_hub.py
+- [[test_inspect_accepts_common_skills_sh_prefix_typo()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_hub.py
+- [[test_inspect_delegates_to_github_source_and_relabels_meta()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_hub.py
+- [[test_inspect_falls_back_to_repo_skill_catalog_when_slug_differs()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_hub.py
+- [[test_inspect_fetches_skill_md_from_well_known_endpoint()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_hub.py
+- [[test_inspect_handles_nested_skill_payload()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_hub_clawhub.py
+- [[test_inspect_maps_display_name_and_summary()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_hub_clawhub.py
+- [[test_inspect_uses_detail_page_to_resolve_alias_skill()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_hub.py
+- [[test_recursive_downloads_subdirectories()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_hub.py
+- [[test_recursive_handles_subdir_failure()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_hub.py
+- [[test_returns_none_when_repo_api_fails()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_hub.py
+- [[test_returns_none_when_skill_not_found()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_hub.py
+- [[test_search_accepts_domain_root_and_resolves_index()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_hub.py
+- [[test_search_falls_back_to_exact_slug_when_search_results_are_irrelevant()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_hub_clawhub.py
+- [[test_search_maps_skills_sh_results_to_prefixed_identifiers()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_hub.py
+- [[test_search_matches_space_separated_query_to_hyphenated_slug()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_hub_clawhub.py
+- [[test_search_reads_index_from_well_known_url()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_hub.py
+- [[test_search_repairs_poisoned_cache_with_exact_slug_lookup()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_hub_clawhub.py
+- [[test_search_uses_listing_endpoint_as_fallback()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_hub_clawhub.py
+- [[test_skills_guard.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_guard.py
+- [[test_skills_hub.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_hub.py
+- [[test_skills_hub_clawhub.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_hub_clawhub.py
+- [[test_symlink_prefix_confusion_blocked()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_guard.py
+- [[test_symlink_within_skill_dir_allowed()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_guard.py
+- [[test_tree_api_downloads_subdirectories()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_hub.py
+- [[test_tree_api_skips_failed_file_fetches()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_skills_hub.py
+- [[three_source_env()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_skills_hub.py
+- [[unified_search()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+- [[uninstall_skill()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_hub.py
+
+## Live Query (requires Dataview plugin)
+
+```dataview
+TABLE source_file, type FROM #community/Community_8
+SORT file.name ASC
+```
+
+## Connections to other communities
+- 4 edges to [[_COMMUNITY_Community 5]]
+- 3 edges to [[_COMMUNITY_Community 4]]
+- 2 edges to [[_COMMUNITY_Community 14]]
+- 2 edges to [[_COMMUNITY_Community 11]]
+- 1 edge to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 10]]
+- 1 edge to [[_COMMUNITY_Community 33]]
+
+## Top bridge nodes
+- [[ABC]] - degree 16, connects to 7 communities
+- [[skills_hub.py]] - degree 79, connects to 1 community

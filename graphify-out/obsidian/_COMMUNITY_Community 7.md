@@ -1,0 +1,546 @@
+---
+type: community
+cohesion: 0.01
+members: 527
+---
+
+# Community 7
+
+**Cohesion:** 0.01 - loosely connected
+**Members:** 527 nodes
+
+## Members
+- [[.__call__()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/mcp_tool.py
+- [[.__init__()_208]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/mcp_tool.py
+- [[.__init__()_207]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/mcp_tool.py
+- [[.__init__()_201]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/registry.py
+- [[.__init__()_202]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/registry.py
+- [[._build_text_result()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/mcp_tool.py
+- [[._build_tool_use_result()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/mcp_tool.py
+- [[._check_rate_limit()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/mcp_tool.py
+- [[._convert_messages()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/mcp_tool.py
+- [[._discover_tools()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/mcp_tool.py
+- [[._is_http()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/mcp_tool.py
+- [[._make_message_handler()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/mcp_tool.py
+- [[._make_server()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[._mock_stdio_and_session()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[._patch_mcp_loop()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[._patch_mcp_loop()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[._refresh_tools()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/mcp_tool.py
+- [[._resolve_model()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/mcp_tool.py
+- [[._run_discover()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[._run_http()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/mcp_tool.py
+- [[._run_stdio()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/mcp_tool.py
+- [[.check_tool_availability()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/registry.py
+- [[.check_toolset_requirements()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/registry.py
+- [[.deregister()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/registry.py
+- [[.dispatch()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/registry.py
+- [[.get_all_tool_names()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/registry.py
+- [[.get_available_toolsets()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/registry.py
+- [[.get_definitions()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/registry.py
+- [[.get_emoji()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/registry.py
+- [[.get_max_result_size()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/registry.py
+- [[.get_schema()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/registry.py
+- [[.get_tool_to_toolset_map()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/registry.py
+- [[.get_toolset_for_tool()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/registry.py
+- [[.get_toolset_requirements()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/registry.py
+- [[.is_toolset_available()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/registry.py
+- [[.register()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/registry.py
+- [[.run()_5]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/mcp_tool.py
+- [[.session_kwargs()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/mcp_tool.py
+- [[.setup_method()_47]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.setup_method()_45]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.setup_method()_46]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.setup_method()_48]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.setup_method()_49]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.shutdown()_15]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/mcp_tool.py
+- [[.start()_9]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/mcp_tool.py
+- [[.test_all_servers_fail_still_prints_summary()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_allowed_model_passes()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_allows_under_limit()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_alphanumeric_and_underscores_preserved()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_below_minimum_clamps()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_builds_four_utility_schemas()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_check_fn_controls_availability()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_registry.py
+- [[.test_check_tool_availability_survives_raising_check()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_registry.py
+- [[.test_check_toolset_requirements()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_registry.py
+- [[.test_check_toolset_requirements_survives_raising_check()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_registry.py
+- [[.test_cleans_up_toolset_check()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_dynamic_discovery.py
+- [[.test_config_override_wins()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_conflicting_url_and_command_warns()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_connected_returns_true()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_connects_new_servers()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_converts_mcp_tool_to_hermes_schema()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_custom_config()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_custom_timeout()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_default_timeout()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_defaults()_4]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_dict_args_pass_through()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_disallowed_model_rejected()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_disconnected_returns_false()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_disconnected_server()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_dispatch_passes_args()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_registry.py
+- [[.test_dots_replaced()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_emoji_empty_string_treated_as_unset()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_registry.py
+- [[.test_emoji_stored_on_entry()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_registry.py
+- [[.test_empty_choices_returns_error()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_empty_env_gets_safe_defaults()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_empty_hints()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_empty_input_schema_gets_default()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_empty_servers_returns_empty()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_empty_string()_15]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_empty_whitelist_allows_all()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_enabled_false_skips_connection_attempt()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_error_metric_incremented()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_exception_during_call()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_exclude_filter_registers_all_except_listed_tools()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_existing_tool_names_reflect_registered_subset()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_failed_server_increments_failed_count()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_fallback_without_content_as_list()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_float_coercion()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_get_all_tool_names()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_registry.py
+- [[.test_get_definitions_skips_raising_check()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_registry.py
+- [[.test_get_emoji_returns_default_for_unknown_tool()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_registry.py
+- [[.test_get_emoji_returns_default_when_unset()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_registry.py
+- [[.test_get_emoji_returns_registered()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_registry.py
+- [[.test_get_prompt_default_arguments()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_get_prompt_disconnected()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_get_prompt_missing_name()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_get_prompt_schema_requires_name()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_get_prompt_success()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_handler_exception_returns_error()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_registry.py
+- [[.test_hint_used_when_no_override()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_hint_without_name()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_http_unavailable_raises()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_hyphens_replaced()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_hyphens_sanitized_in_utility_names()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_hyphens_sanitized_to_underscores()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_image_message()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_include_filter_skips_utility_tools_without_capabilities()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_include_takes_precedence_over_exclude()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_inf_returns_default()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_injects_hermes_toolsets()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_dynamic_discovery.py
+- [[.test_int_passthrough()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_invalid_json_wrapped_as_raw()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_is_http_with_url()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_is_stdio_with_command()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_is_toolset_available_catches_exception()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_registry.py
+- [[.test_length_stop_reason()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_list_prompts_disconnected()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_list_prompts_empty()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_list_prompts_schema_no_required_params()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_list_prompts_success()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_list_resources_disconnected()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_list_resources_empty()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_list_resources_schema_no_required_params()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_list_resources_success()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_logs_summary_on_success()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_max_tool_rounds_enforcement()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_max_tool_rounds_zero_disables()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_mcp_error_result()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_mcp_not_available_returns_empty()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_mcp_servers_not_dict_returns_empty()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_mcp_tool_allowed_when_collision_is_another_mcp()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_mcp_tool_registered_when_no_builtin_collision()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_mcp_tool_skipped_when_builtin_exists()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_mcp_tools_added_to_all_hermes_toolsets()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_mcp_unavailable_returns_empty()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_minimum_zero_allowed()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_missing_choices_attr_returns_error()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_mixed_special_characters()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_mixed_text_and_tool_use()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_multiple_credentials()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_multiple_tool_calls()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_nan_returns_default()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_no_check_fn_is_available()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_registry.py
+- [[.test_no_command_raises()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_no_config_returns_empty()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_no_credentials_unchanged()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_no_filter_registers_all_server_tools_when_no_utilities_supported()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_no_preference_no_override()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_no_provider_error()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_no_reconnect_on_initial_failure()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_no_reconnect_on_shutdown()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_no_servers_returns_empty()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_no_servers_safe()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_no_toolset_created_when_everything_is_filtered_out()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_non_numeric_string_returns_default()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_none_choices_returns_error()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_none_returns_default()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_none_returns_empty()_2]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_none_user_env()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_noop_for_unknown_tool()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_dynamic_discovery.py
+- [[.test_object_schema_without_properties_gets_normalized()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_ok_servers_excludes_failures()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_only_safe_vars_passed()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_overwrite_different_toolset_logs_warning()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_overwrite_same_toolset_no_warning()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_partial_failure_retry_on_second_call()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_preserves_toolset_check_if_other_tools_remain()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_dynamic_discovery.py
+- [[.test_rate_limit_error()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_read_resource_disconnected()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_read_resource_missing_uri()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_read_resource_schema_requires_uri()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_read_resource_success()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_reconnect_on_disconnect()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_register_and_dispatch()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_registry.py
+- [[.test_registers_only_utility_tools_supported_by_server_capabilities()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_rejects_over_limit()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_removes_tool()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_dynamic_discovery.py
+- [[.test_request_and_token_metrics()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_resources_and_prompts_can_be_disabled_explicitly()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_returns_correct_keys()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_returns_error_json()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_registry.py
+- [[.test_returns_openai_format()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_registry.py
+- [[.test_reuses_shared_check_fn_once_per_call()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_registry.py
+- [[.test_sampling_capabilities_type()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_sampling_handler_created_when_enabled()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_sampling_handler_none_when_disabled()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_schema_format_correct()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_schemas_have_descriptions()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_secret_request_result_does_not_include_secret_value()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_registry.py
+- [[.test_secret_vars_excluded()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_server_connection_failure_skipped()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_server_tools_with_object_schema_are_normalized()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_server_toolset_skips_builtin_collision()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_session_kwargs_used_in_stdio()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_session_none_returns_false()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_shutdown_clears_servers()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_shutdown_handles_errors()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_shutdown_is_parallel()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_shutdown_signals_task_exit()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_single_text_message()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_skips_already_connected_servers()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_skips_disabled_servers()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_skips_unavailable_tools()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_registry.py
+- [[.test_slash_in_build_utility_schemas()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_slash_in_convert_mcp_schema()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_slash_in_sync_mcp_toolsets()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_slashes_replaced()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_start_connects_and_discovers_tools()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_string_coercion()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_string_numeric_config_values()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_strips_bearer_token()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_strips_github_pat()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_strips_openai_key()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_strips_token_param()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_successful_call()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_system_prompt_prepended()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_text_response()_2]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_text_response_resets_counter()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_timeout_error()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_timeout_passed_to_handler()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_tool_name_prefix_format()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_tool_result_message()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_tool_use_count_metric()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_tool_use_message()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_tool_use_response()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_tools_registered_in_registry()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_toolset_created()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_user_env_merged()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_user_env_overrides_safe()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_utility_tools_have_check_fn()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_utility_tools_in_same_toolset()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_utility_tools_registered()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_valid_config_parsed()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[.test_window_expiry()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[A custom toolset is created for the MCP server.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[A text response resets the tool loop counter.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[After initial success, a connection drop triggers reconnection.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[After max_tool_rounds consecutive tool responses, an error is returned.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[An MCP tool whose prefixed name collides with a built-in is skipped.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[Assistant message with both text and tool_calls.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[Best-effort kill of MCP stdio subprocesses that survived loop shutdown.      Aft]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/mcp_tool.py
+- [[Build a CreateMessageResult from a normal text response.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/mcp_tool.py
+- [[Build a CreateMessageResultWithTools from an LLM tool_calls response.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/mcp_tool.py
+- [[Build a TOOLSET_REQUIREMENTS-compatible dict for backward compat.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/registry.py
+- [[Build a ``message_handler`` callback for ``ClientSession``.          Dispatches]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/mcp_tool.py
+- [[Build a filtered environment dict for stdio subprocesses.      Only passes throu]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/mcp_tool.py
+- [[Build schemas for the MCP utility tools (resources & prompts).      Returns a li]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/mcp_tool.py
+- [[Central registry for all hermes-agent tools.  Each tool file calls ``registry.re]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/registry.py
+- [[Check if ClientSession accepts ``message_handler`` kwarg.      Inspects the cons]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/mcp_tool.py
+- [[Check if a toolset's requirements are met.          Returns False (rather than c]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/registry.py
+- [[Check if this server uses HTTP transport.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/mcp_tool.py
+- [[Close all MCP server connections and stop the background loop.      Each server]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/mcp_tool.py
+- [[Coerce a config value to a numeric type, returning default on failure.      Ha]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/mcp_tool.py
+- [[Collision between two MCP toolsets is allowed (last wins).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[Config override  server hint  None (use default).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/mcp_tool.py
+- [[Config with both url and command logs a warning and uses HTTP.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[Connect to a single MCP server, discover tools, and register them.      Returns]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/mcp_tool.py
+- [[Connect to explicit MCP servers and register their tools.      Idempotent for al]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/mcp_tool.py
+- [[Convert MCP SamplingMessages to OpenAI format.          Uses ``msg.content_as_li]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/mcp_tool.py
+- [[Convert an MCP tool listing to the Hermes registry schema format.      Args]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/mcp_tool.py
+- [[Create a fake CreateMessageRequestParams using SimpleNamespace.      Each messag]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[Create a fake MCP CallToolResult.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[Create a fake MCP Tool object matching the SDK interface.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[Create a fake OpenAI chat completion response (text).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[Create a fake response with tool_calls.      ``tool_calls_data`` list of (id, n]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[Create an MCPServerTask with mock attributes for testing.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[Create an MCPServerTask, start it, and return when ready.      The server Task k]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/mcp_tool.py
+- [[Create the background Task and wait until ready (or failed).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/mcp_tool.py
+- [[Discover tools from the connected session.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/mcp_tool.py
+- [[Discovered MCP tools are dynamically injected into all hermes- toolsets.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[Empty env dict gets safe default env vars (PATH, HOME, etc.).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[Entry point load config, connect to MCP servers, register tools.      Called fr]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/mcp_tool.py
+- [[Execute a tool handler by name.           Async handlers are bridged automatica]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/registry.py
+- [[Expose each MCP server as a standalone toolset and inject into hermes- sets.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/mcp_tool.py
+- [[Failed servers are retried on subsequent discover_mcp_tools() calls.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[First connection failure reports error immediately, no retry.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[Full flow text response returns CreateMessageResult.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[Handles samplingcreateMessage requests for a single MCP server.      Each MCPSe]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/mcp_tool.py
+- [[Hyphens in toolserver names are replaced with underscores for LLM compat.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[If one server fails to connect, others still proceed.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[If shutdown is requested, don't attempt reconnection.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[LLM response without choices attribute is handled gracefully.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[LLM returning choices=None is handled gracefully, not TypeError.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[LLM returning choices= is handled gracefully, not IndexError.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[LLM tool_calls response returns CreateMessageResultWithTools.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[Long-lived coroutine connect, discover tools, wait, disconnect.          Includ]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/mcp_tool.py
+- [[MCP server named after a built-in toolset shouldn't overwrite it.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[MCP tools register normally when there's no collision.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[MCP tools that collide with built-in tool names are skipped.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[MCPServerTask]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/mcp_tool.py
+- [[MCPServerTask._sampling is None when sampling is disabled.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[MCPServerTask.run() creates a SamplingHandler when sampling is enabled.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[Malformed JSON arguments get wrapped in {_raw ...}.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[Manages a single MCP server connection in a dedicated asyncio Task.      The ent]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/mcp_tool.py
+- [[Metadata for a single registered tool.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/registry.py
+- [[Missing 'command' in config raises ValueError.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[Multiple servers are shut down in parallel via asyncio.gather.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[Multiple tool_calls in a single response.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[No MCP servers configured - empty list.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[No mcp_servers key in config - empty dict.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[None user_env still returns safe vars from os.environ.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[Normalize MCP input schemas for LLM tool-calling compatibility.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/mcp_tool.py
+- [[Normalize includeexclude config to a set of tool names.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/mcp_tool.py
+- [[Old timestamps should be purged from the sliding window.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[Old tools are removed and new tools registered on refresh.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_dynamic_discovery.py
+- [[Only safe baseline vars and XDG_ from os.environ are included.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[Overwriting a tool from a different toolset emits a warning.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[Parse a bool-like config value with safe fallback.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/mcp_tool.py
+- [[Prepend directory to env PATH if it is not already present.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/mcp_tool.py
+- [[Re-fetch tools from the server and update the registry.          Called when the]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/mcp_tool.py
+- [[Re-registering within the same toolset is silent (e.g. reconnect).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[Read ``mcp_servers`` from the Hermes config file.      Returns a dict of ``{serv]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/mcp_tool.py
+- [[Recursively resolve ``${VAR}`` placeholders from ``os.environ``.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/mcp_tool.py
+- [[Register a tool.  Called at module-import time by each tool file.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/registry.py
+- [[Register tools from an already-connected server into the registry.      Handles]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/mcp_tool.py
+- [[Registered schemas have the correct format.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[Remove a tool from the registry.          Also cleans up the toolset check if no]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/registry.py
+- [[Render nested MCP connection errors into an actionable short message.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/mcp_tool.py
+- [[Resolve a stdio MCP command against the exact subprocess environment.      This]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/mcp_tool.py
+- [[Return (available_toolsets, unavailable_info) like the old function.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/registry.py
+- [[Return OpenAI-format tool schemas for the requested tool names.          Only to]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/registry.py
+- [[Return ``{tool_name toolset_name}`` for every registered tool.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/registry.py
+- [[Return ``{toolset available_bool}`` for every toolset.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/registry.py
+- [[Return a JSON error string for tool handlers.       tool_error(file not foun]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/registry.py
+- [[Return a JSON result string for tool handlers.      Accepts a dict positional ar]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/registry.py
+- [[Return a check function that verifies the MCP connection is alive.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/mcp_tool.py
+- [[Return a patch for _run_on_mcp_loop that runs the coroutine directly._1]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[Return a patch for _run_on_mcp_loop that runs the coroutine directly.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[Return a set of current child process PIDs.      Uses proc on Linux, falls back]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/mcp_tool.py
+- [[Return a sync handler that calls an MCP tool via the background loop.      The h]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/mcp_tool.py
+- [[Return a sync handler that gets a prompt by name from an MCP server.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/mcp_tool.py
+- [[Return a sync handler that lists prompts from an MCP server.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/mcp_tool.py
+- [[Return a sync handler that lists resources from an MCP server.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/mcp_tool.py
+- [[Return a sync handler that reads a resource by URI from an MCP server.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/mcp_tool.py
+- [[Return a tool's raw schema dict, bypassing check_fn filtering.          Useful f]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/registry.py
+- [[Return an MCP name component safe for tool and prefix generation.      Preserves]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/mcp_tool.py
+- [[Return kwargs to pass to ClientSession for sampling support.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/mcp_tool.py
+- [[Return patches for stdio_client and ClientSession as async CMs.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[Return per-tool max result size, or default (or global default).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/registry.py
+- [[Return sorted list of all registered tool names.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/registry.py
+- [[Return status of all configured MCP servers for banner display.      Returns a l]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/mcp_tool.py
+- [[Return the emoji for a tool, or default if unset.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/registry.py
+- [[Return the toolset a tool belongs to, or None.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/registry.py
+- [[Return tool names for all currently connected servers.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/mcp_tool.py
+- [[Return toolset metadata for UI display.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/registry.py
+- [[Run the server using HTTPStreamableHTTP transport.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/mcp_tool.py
+- [[Run the server using stdio transport.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/mcp_tool.py
+- [[Sampling callback invoked by the MCP SDK.          Conforms to ``SamplingFnT`` p]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/mcp_tool.py
+- [[SamplingHandler]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/mcp_tool.py
+- [[Schedule a coroutine on the MCP event loop and block until done.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/mcp_tool.py
+- [[Select utility schemas based on config and server capabilities.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/mcp_tool.py
+- [[Sensitive env vars from os.environ are NOT passed through.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[Server names with slashes produce valid tool names via _convert_mcp_schema.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[Server names with slashes produce valid utility tool names.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[Server with no timeout config gets _DEFAULT_TOOL_TIMEOUT.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[Server with timeout=180 in config gets 180.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[Server-provided tools should gain empty properties for object schemas.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[Signal the Task to exit and wait for clean resource teardown.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/mcp_tool.py
+- [[Singleton registry that collects tool schemas + handlers from tool files.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/registry.py
+- [[Sliding-window rate limiter.  Returns True if request is allowed.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/mcp_tool.py
+- [[Start the background event loop thread if not already running.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/mcp_tool.py
+- [[Stop the background event loop and join its thread.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/mcp_tool.py
+- [[Strip credential-like patterns from error text before returning to LLM.      Rep]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/mcp_tool.py
+- [[Suppress benign 'Event loop is closed' noise during shutdown.      When the MCP]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/mcp_tool.py
+- [[System prompt is inserted as the first message.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[Temporarily connect to configured MCP servers and list their tools.      Designe]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/mcp_tool.py
+- [[Test the MCPServerTask lifecycle with mocked MCP SDK.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[TestBuildSafeEnv]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[TestCheckFnExceptionHandling]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_registry.py
+- [[TestCheckFunction]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[TestConfigurableTimeouts]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[TestConvertMessages_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[TestDeregister]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_dynamic_discovery.py
+- [[TestDiscoverAndRegister]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[TestDiscoveryFailedCount]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[TestEmojiMetadata]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_registry.py
+- [[TestGetDefinitions]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_registry.py
+- [[TestGracefulFallback]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[TestHTTPConfig]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[TestLoadMCPConfig]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[TestMCPBuiltinCollisionGuard]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[TestMCPSelectiveToolLoading]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[TestMCPServerTask]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[TestMCPServerTaskSamplingIntegration]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[TestMalformedToolCallArgs]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[TestMessageHandler]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_dynamic_discovery.py
+- [[TestMetricsTracking]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[TestModelWhitelist]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[TestRateLimit]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[TestReconnection]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[TestRefreshTools]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_dynamic_discovery.py
+- [[TestRegisterAndDispatch]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_registry.py
+- [[TestRegisterMcpServers]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[TestRegisterServerTools]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_dynamic_discovery.py
+- [[TestRegistryCollisionWarning]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[TestResolveModel]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[TestSafeNumeric]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[TestSamplingCallbackText]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[TestSamplingCallbackToolUse]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[TestSamplingErrors]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[TestSamplingHandlerInit]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[TestSanitizeError]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[TestSanitizeMcpNameComponent]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[TestSchemaConversion]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[TestSecretCaptureResultContract]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_registry.py
+- [[TestSessionKwargs]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[TestShutdown]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[TestToolHandler]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[TestToolLoopGovernance]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[TestToolsetAvailability]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_registry.py
+- [[TestToolsetInjection]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[TestUnknownToolDispatch]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_registry.py
+- [[TestUtilityHandlers]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[TestUtilitySchemas]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[TestUtilityToolRegistration]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[Tests for HTTP transport detection and handling.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[Tests for MCP dynamic tool discovery (notificationstoolslist_changed).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_dynamic_discovery.py
+- [[Tests for MCPServerTask._make_message_handler dispatch.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_dynamic_discovery.py
+- [[Tests for MCPServerTask._refresh_tools nuke-and-repave cycle.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_dynamic_discovery.py
+- [[Tests for ToolRegistry.deregister.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_dynamic_discovery.py
+- [[Tests for _build_safe_env() environment filtering.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[Tests for _build_utility_schemas() and the schema format of utility tools.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[Tests for _sanitize_error() credential stripping.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[Tests for automatic reconnection behavior in MCPServerTask.run().]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[Tests for configurable per-server timeouts.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[Tests for per-server MCP filtering and utility tool policies.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[Tests for the MCP (Model Context Protocol) client support.  All tests use mocks]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[Tests for the MCP Resources & Prompts handler functions.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[Tests for the central tool registry.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_registry.py
+- [[Tests for the extracted _register_server_tools helper.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_dynamic_discovery.py
+- [[The tool handler uses the server's configured timeout.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[Tool handlers are sync functions that schedule work on the MCP loop.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[ToolEntry]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/registry.py
+- [[ToolRegistry]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/registry.py
+- [[Tools are injected into hermes- toolsets but not custom ones.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_dynamic_discovery.py
+- [[User env can override safe defaults.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[User-specified env vars are merged into the safe env.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[Utility tools belong to the same mcp-{server} toolset.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[Utility tools have a working check_fn.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[Valid mcp_servers config is returned as-is.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[Verify discover_mcp_tools() correctly tracks failed server connections.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[Verify per-tool emoji registration and lookup.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_registry.py
+- [[Verify sanitize_mcp_name_component handles all edge cases.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[Verify that a raising check_fn is caught rather than crashing.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_registry.py
+- [[Verify the new register_mcp_servers() public API.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[Verify utility tools are registered alongside regular MCP tools.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[When _MCP_AVAILABLE is False, discover_mcp_tools is a no-op.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[When _discover_and_register_server raises, failed_count increments.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[When all servers fail, a summary with failure count is still printed.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[When arguments are already a dict, they pass through directly.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[When content_as_list is absent, falls back to content.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[When sampling is set, session_kwargs() are passed to ClientSession.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[YAML sometimes delivers numeric values as strings.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[_build_safe_env()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/mcp_tool.py
+- [[_build_utility_schemas()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/mcp_tool.py
+- [[_check_message_handler_support()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/mcp_tool.py
+- [[_connect_server()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/mcp_tool.py
+- [[_convert_mcp_schema()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/mcp_tool.py
+- [[_discover_and_register_server registers all 4 utility tools.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[_discover_and_register_server registers tools with correct names.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[_discover_and_register_server()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/mcp_tool.py
+- [[_dummy_handler()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_registry.py
+- [[_ensure_mcp_loop()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/mcp_tool.py
+- [[_error()_2]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/mcp_tool.py
+- [[_existing_tool_names()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/mcp_tool.py
+- [[_extract_tool_result_text()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/mcp_tool.py
+- [[_format_connect_error()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/mcp_tool.py
+- [[_interpolate_env_vars()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/mcp_tool.py
+- [[_kill_orphaned_mcp_children()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/mcp_tool.py
+- [[_load_mcp_config()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/mcp_tool.py
+- [[_make_call_result()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[_make_check_fn()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/mcp_tool.py
+- [[_make_get_prompt_handler()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/mcp_tool.py
+- [[_make_list_prompts_handler()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/mcp_tool.py
+- [[_make_list_resources_handler()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/mcp_tool.py
+- [[_make_llm_response()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[_make_llm_tool_response()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[_make_mcp_tool()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_dynamic_discovery.py
+- [[_make_mcp_tool()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[_make_mock_server()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[_make_read_resource_handler()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/mcp_tool.py
+- [[_make_sampling_params()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[_make_schema()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_registry.py
+- [[_make_tool_handler()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/mcp_tool.py
+- [[_mcp_loop_exception_handler()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/mcp_tool.py
+- [[_normalize_mcp_input_schema()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/mcp_tool.py
+- [[_normalize_name_filter()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/mcp_tool.py
+- [[_parse_boolish()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/mcp_tool.py
+- [[_prepend_path()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/mcp_tool.py
+- [[_register_server_tools()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/mcp_tool.py
+- [[_resolve_stdio_command()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/mcp_tool.py
+- [[_run_on_mcp_loop()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/mcp_tool.py
+- [[_safe_numeric()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/mcp_tool.py
+- [[_sanitize_error()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/mcp_tool.py
+- [[_select_utility_schemas()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/mcp_tool.py
+- [[_snapshot_child_pids()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/mcp_tool.py
+- [[_stop_mcp_loop()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/mcp_tool.py
+- [[_sync_mcp_toolsets uses sanitize consistently with _convert_mcp_schema.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[_sync_mcp_toolsets()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/mcp_tool.py
+- [[discover_mcp_tools()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/mcp_tool.py
+- [[finish_reason='length' maps to stopReason='maxTokens'.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[get_mcp_status()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/mcp_tool.py
+- [[max_tool_rounds=0 means tool loops are disabled entirely.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[mcp_servers set to non-dict value - empty dict.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[mcp_tool.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/mcp_tool.py
+- [[mock_registry()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_dynamic_discovery.py
+- [[mock_toolsets()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_dynamic_discovery.py
+- [[ok_servers count correctly excludes failed servers.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[probe_mcp_server_tools()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/mcp_tool.py
+- [[register_mcp_servers()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/mcp_tool.py
+- [[registry.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/registry.py
+- [[registry.register() warns when a tool name is overwritten by a different toolset]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[sanitize_mcp_name_component()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/mcp_tool.py
+- [[shutdown() signals the event and waits for task completion.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[shutdown_mcp_servers calls shutdown() on each server and clears dict.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[shutdown_mcp_servers handles errors during close gracefully.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[shutdown_mcp_servers with no servers does nothing.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[shutdown_mcp_servers()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/mcp_tool.py
+- [[start() creates a Task that connects, discovers tools, and waits.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[test_dispatches_tool_list_changed()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_dynamic_discovery.py
+- [[test_ignores_exceptions_and_other_messages()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_dynamic_discovery.py
+- [[test_mcp_dynamic_discovery.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_dynamic_discovery.py
+- [[test_mcp_tool.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py
+- [[test_nuke_and_repave()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_dynamic_discovery.py
+- [[test_registry.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_registry.py
+- [[tool_error()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/registry.py
+- [[tool_result()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/registry.py
+
+## Live Query (requires Dataview plugin)
+
+```dataview
+TABLE source_file, type FROM #community/Community_7
+SORT file.name ASC
+```

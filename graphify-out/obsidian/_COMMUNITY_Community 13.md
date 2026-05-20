@@ -1,0 +1,300 @@
+---
+type: community
+cohesion: 0.01
+members: 265
+---
+
+# Community 13
+
+**Cohesion:** 0.01 - loosely connected
+**Members:** 265 nodes
+
+## Members
+- [[.__init__()_211]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/process_registry.py
+- [[.__init__()_177]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/signal.py
+- [[._env_poller_loop()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/process_registry.py
+- [[._fetch_attachment()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/signal.py
+- [[._handle_envelope()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/signal.py
+- [[._move_to_finished()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/process_registry.py
+- [[._prune_if_needed()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/process_registry.py
+- [[._pty_reader_loop()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/process_registry.py
+- [[._reader_loop()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/process_registry.py
+- [[._refresh_detached_session()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/process_registry.py
+- [[._write_checkpoint()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/process_registry.py
+- [[.close_stdin()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/process_registry.py
+- [[.get()_7]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/process_registry.py
+- [[.has_active_for_session()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/process_registry.py
+- [[.has_active_processes()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/process_registry.py
+- [[.kill_all()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/process_registry.py
+- [[.kill_process()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/process_registry.py
+- [[.list_sessions()_4]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/process_registry.py
+- [[.poll()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/process_registry.py
+- [[.read_log()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/process_registry.py
+- [[.recover_from_checkpoint()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/process_registry.py
+- [[.spawn_local()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/process_registry.py
+- [[.spawn_via_env()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/process_registry.py
+- [[.submit_stdin()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/process_registry.py
+- [[.test_checkpoint_includes_notify()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_notify_on_complete.py
+- [[.test_checkpoint_without_notify()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_notify_on_complete.py
+- [[.test_close_stdin_allows_eof_driven_process_to_finish()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_process_registry.py
+- [[.test_close_stdin_not_found()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_process_registry.py
+- [[.test_close_stdin_pipe_mode()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_process_registry.py
+- [[.test_close_stdin_pty_mode()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_process_registry.py
+- [[.test_default_false()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_notify_on_complete.py
+- [[.test_detached_recovered_process_eventually_exits()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_process_registry.py
+- [[.test_empty()_3]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_process_registry.py
+- [[.test_env_poller_quotes_temp_paths_with_spaces()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_process_registry.py
+- [[.test_exited_not_active()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_process_registry.py
+- [[.test_filter_by_task_id()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_process_registry.py
+- [[.test_get_finished()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_process_registry.py
+- [[.test_get_not_found()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_process_registry.py
+- [[.test_get_running()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_process_registry.py
+- [[.test_handler_passes_notify()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_notify_on_complete.py
+- [[.test_has_active_for_session()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_process_registry.py
+- [[.test_has_active_processes()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_process_registry.py
+- [[.test_kill_already_exited()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_process_registry.py
+- [[.test_kill_detached_session_uses_host_pid()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_process_registry.py
+- [[.test_kill_not_found()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_process_registry.py
+- [[.test_list_action()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_process_registry.py
+- [[.test_list_entry_fields()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_process_registry.py
+- [[.test_lists_running_and_finished()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_process_registry.py
+- [[.test_move_to_finished_idempotent_no_duplicate()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_notify_on_complete.py
+- [[.test_move_to_finished_no_notify()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_notify_on_complete.py
+- [[.test_move_to_finished_nonzero_exit()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_notify_on_complete.py
+- [[.test_move_to_finished_with_notify()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_notify_on_complete.py
+- [[.test_multiple_completions_queued()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_notify_on_complete.py
+- [[.test_not_found()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_process_registry.py
+- [[.test_notify_on_complete_blocked_in_sandbox()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_notify_on_complete.py
+- [[.test_output_truncated_to_2000()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_notify_on_complete.py
+- [[.test_poll_exited()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_process_registry.py
+- [[.test_poll_missing_session_id()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_process_registry.py
+- [[.test_poll_not_found()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_process_registry.py
+- [[.test_poll_running()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_process_registry.py
+- [[.test_prune_expired_finished()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_process_registry.py
+- [[.test_prune_keeps_recent()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_process_registry.py
+- [[.test_prune_over_max_removes_oldest()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_process_registry.py
+- [[.test_queue_exists()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_notify_on_complete.py
+- [[.test_read_full_log()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_process_registry.py
+- [[.test_read_with_limit()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_process_registry.py
+- [[.test_read_with_offset()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_process_registry.py
+- [[.test_recover_dead_pid()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_process_registry.py
+- [[.test_recover_defaults_false()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_notify_on_complete.py
+- [[.test_recover_enqueues_watchers()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_process_registry.py
+- [[.test_recover_no_file()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_process_registry.py
+- [[.test_recover_preserves_notify()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_notify_on_complete.py
+- [[.test_recover_requeues_notify_watchers()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_notify_on_complete.py
+- [[.test_recover_skips_watcher_when_no_interval()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_process_registry.py
+- [[.test_recovery_keeps_live_checkpoint_entries()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_process_registry.py
+- [[.test_recovery_skips_explicit_sandbox_backed_entries()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_process_registry.py
+- [[.test_schema_has_notify_on_complete()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_notify_on_complete.py
+- [[.test_set_true()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_notify_on_complete.py
+- [[.test_spawn_local_strips_blocked_vars_from_background_env()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_process_registry.py
+- [[.test_spawn_via_env_uses_backend_temp_dir_for_artifacts()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_process_registry.py
+- [[.test_unknown_action()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_process_registry.py
+- [[.test_write_checkpoint()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_process_registry.py
+- [[.test_write_checkpoint_includes_watcher_metadata()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_process_registry.py
+- [[.wait()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/process_registry.py
+- [[.write_stdin()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/process_registry.py
+- [[A tracked background process with output buffering.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/process_registry.py
+- [[Accept one client connection and dispatch tool-call requests until     the clien]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/code_execution_tool.py
+- [[Acquire a machine-local lock keyed by scope + identity.      Used to prevent mul]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/status.py
+- [[Background thread poll a sandbox log file for non-local backends.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/process_registry.py
+- [[Background thread read output from a PTY process.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/process_registry.py
+- [[Background thread read stdout from a local Popen process.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/process_registry.py
+- [[Block until a process exits, timeout, or interrupt.          Args             s]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/process_registry.py
+- [[Build the execute_code schema with description listing only enabled tools.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/code_execution_tool.py
+- [[Build the source code for the hermes_tools.py stub module.      Only tools in bo]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/code_execution_tool.py
+- [[Calling _move_to_finished twice must NOT enqueue two notifications.          Reg]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_notify_on_complete.py
+- [[Check if the gateway daemon is currently running.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/status.py
+- [[Check if there are active (running) processes for a task_id.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/process_registry.py
+- [[Check if there are active processes for a gateway session key.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/process_registry.py
+- [[Check status and get new output for a background process.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/process_registry.py
+- [[Close a running process's stdin  send EOF without killing the process.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/process_registry.py
+- [[Code execution sandbox requires a POSIX OS for Unix domain sockets.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/code_execution_tool.py
+- [[Create a fresh ProcessRegistry.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_notify_on_complete.py
+- [[Create a fresh ProcessRegistry._1]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_process_registry.py
+- [[Get a session by ID (running or finished).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/process_registry.py
+- [[Get or create the terminal environment for task_id.      Reuses the same envir]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/code_execution_tool.py
+- [[Helper to create a ProcessSession for testing.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_process_registry.py
+- [[In-memory registry of running and finished background processes.      Thread-saf]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/process_registry.py
+- [[Kill a background process.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/process_registry.py
+- [[Kill all running processes, optionally filtered by task_id. Returns count killed]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/process_registry.py
+- [[Kill any individual test that takes longer than 30 seconds.     SIGALRM is Unix-]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/conftest.py
+- [[Kill the child and its entire process group.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/code_execution_tool.py
+- [[List all running and recently-finished processes.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/process_registry.py
+- [[Load code_execution config from CLI_CONFIG if available.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/code_execution_tool.py
+- [[Long output is truncated to last 2000 chars.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_notify_on_complete.py
+- [[Move a session from running to finished.          Idempotent if the session was]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/process_registry.py
+- [[Multiple notify processes all push to the same queue.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_notify_on_complete.py
+- [[Nonzero exit codes are captured correctly.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_notify_on_complete.py
+- [[Old checkpoint entries without the field default to False.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_notify_on_complete.py
+- [[On gateway startup, probe PIDs from checkpoint file.          Returns the number]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/process_registry.py
+- [[Persist gateway runtime health information for diagnosticsstatus.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/status.py
+- [[Poll a predicate until it returns truthy or the timeout elapses.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_process_registry.py
+- [[Poll the remote filesystem for tool call requests and dispatch them.      Runs i]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/code_execution_tool.py
+- [[Process Registry -- In-memory registry for managed background processes.  Tracks]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/process_registry.py
+- [[ProcessRegistry]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/process_registry.py
+- [[ProcessSession]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/process_registry.py
+- [[Processes with notify_on_complete push to queue.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_notify_on_complete.py
+- [[Processes without notify_on_complete don't enqueue.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_notify_on_complete.py
+- [[Provide a default event loop for sync tests that call get_event_loop().      Pyt]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/conftest.py
+- [[Provide a temporary directory that is cleaned up automatically.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/conftest.py
+- [[Read the full output log with optional pagination by lines.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/process_registry.py
+- [[Read the persisted gateway runtime healthstatus information.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/status.py
+- [[Redirect HERMES_HOME to a temp dir so tests never write to ~.hermes.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/conftest.py
+- [[Release a previously-acquired scope lock when owned by this process.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/status.py
+- [[Remove all scoped lock files in the lock directory.      Called during --replace]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/status.py
+- [[Remove oldest finished sessions if over MAX_PROCESSES. Must hold _lock.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/process_registry.py
+- [[Remove the gateway PID file if it exists.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/status.py
+- [[Return True when the live PID still looks like the Hermes gateway.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/status.py
+- [[Return a minimal hermes config dict suitable for unit tests.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/conftest.py
+- [[Return a writable temp dir for env-backed execute_code sandboxes.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/code_execution_tool.py
+- [[Return the PID of a running gateway instance, or ``None``.      Checks the PID f]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/status.py
+- [[Return the kernel start time for a process when available.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/status.py
+- [[Return the machine-local directory for token-scoped gateway locks.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/status.py
+- [[Return the path to the gateway PID file, respecting HERMES_HOME.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/status.py
+- [[Return the persisted runtime healthstatus file path.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/status.py
+- [[Return the process command line as a space-separated string.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/status.py
+- [[Run a Python script in a sandboxed child process with RPC access     to a subset]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/code_execution_tool.py
+- [[Run a script on the remote terminal backend via file-based RPC.      The script]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/code_execution_tool.py
+- [[Send data + newline to a running process's stdin (like pressing Enter).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/process_registry.py
+- [[Send raw data to a running process's stdin (no newline appended).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/process_registry.py
+- [[Spawn a background process locally.          Only for TERMINAL_ENV=local. Other]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/process_registry.py
+- [[Spawn a background process through a non-local environment backend.          For]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/process_registry.py
+- [[Spawn a portable short-lived Python sleep process.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_process_registry.py
+- [[Terminate a PID with platform-appropriate force semantics.      POSIX uses SIGTE]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/status.py
+- [[TestActiveQueries]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_process_registry.py
+- [[TestCheckpoint]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_process_registry.py
+- [[TestCheckpointNotify]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_notify_on_complete.py
+- [[TestCodeExecutionBlocked]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_notify_on_complete.py
+- [[TestCompletionQueue]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_notify_on_complete.py
+- [[TestGetAndPoll]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_process_registry.py
+- [[TestKillProcess]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_process_registry.py
+- [[TestListSessions]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_process_registry.py
+- [[TestProcessSessionField]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_notify_on_complete.py
+- [[TestProcessToolHandler]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_process_registry.py
+- [[TestPruning]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_process_registry.py
+- [[TestReadLog]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_process_registry.py
+- [[TestSpawnEnvSanitization]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_process_registry.py
+- [[TestStdinHelpers]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_process_registry.py
+- [[TestTerminalSchema]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_notify_on_complete.py
+- [[Tests for notify_on_complete background process feature.  Covers   - ProcessSes]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_notify_on_complete.py
+- [[Tests for toolsprocess_registry.py — ProcessRegistry query methods, pruning, ch]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_process_registry.py
+- [[Update recovered host-PID sessions when the underlying process has exited.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/process_registry.py
+- [[Validate gateway identity from PID-file metadata when cmdline is unavailable.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/status.py
+- [[Write content to remote_path on the remote environment.      Uses ``echo …]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/code_execution_tool.py
+- [[Write running process metadata to checkpoint file atomically.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/process_registry.py
+- [[Write the current process PID and metadata to the gateway PID file.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/status.py
+- [[_build_pid_record()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/status.py
+- [[_build_runtime_status_record()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/status.py
+- [[_clean_shell_noise()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/process_registry.py
+- [[_configured_model_label()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/status.py
+- [[_effective_provider_label()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/status.py
+- [[_enforce_test_timeout()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/conftest.py
+- [[_ensure_current_event_loop()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/conftest.py
+- [[_ensure_discord_mock()_10]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/e2e/conftest.py
+- [[_ensure_slack_mock()_5]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/e2e/conftest.py
+- [[_ensure_telegram_mock()_8]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/e2e/conftest.py
+- [[_env_temp_dir()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/code_execution_tool.py
+- [[_env_temp_dir()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/process_registry.py
+- [[_execute_remote()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/code_execution_tool.py
+- [[_ext_to_mime()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/signal.py
+- [[_format_iso_timestamp()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/status.py
+- [[_get_lock_dir()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/status.py
+- [[_get_or_create_env()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/code_execution_tool.py
+- [[_get_pid_path()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/status.py
+- [[_get_process_start_time()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/status.py
+- [[_get_runtime_status_path()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/status.py
+- [[_get_scope_lock_path()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/status.py
+- [[_guess_extension()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/signal.py
+- [[_handle_process()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/process_registry.py
+- [[_handle_terminal passes notify_on_complete to terminal_tool.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_notify_on_complete.py
+- [[_is_audio_ext()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/signal.py
+- [[_is_host_pid_alive()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/process_registry.py
+- [[_is_image_ext()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/signal.py
+- [[_isolate_hermes_home()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/conftest.py
+- [[_kill_process_group()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/code_execution_tool.py
+- [[_load_config()_2]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/code_execution_tool.py
+- [[_looks_like_gateway_process()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/status.py
+- [[_make_session()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_notify_on_complete.py
+- [[_make_session()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_process_registry.py
+- [[_parse_comma_list()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/signal.py
+- [[_read_json_file()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/status.py
+- [[_read_pid_record()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/status.py
+- [[_read_process_cmdline()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/status.py
+- [[_record_looks_like_gateway()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/status.py
+- [[_redact_phone()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/signal.py
+- [[_render_mentions()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/signal.py
+- [[_rpc_poll_loop()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/code_execution_tool.py
+- [[_rpc_server_loop()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/code_execution_tool.py
+- [[_scope_hash()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/status.py
+- [[_ship_file_to_remote()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/code_execution_tool.py
+- [[_spawn_python_sleep()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_process_registry.py
+- [[_terminate_host_pid()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/process_registry.py
+- [[_timeout_handler()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/conftest.py
+- [[_utc_now_iso()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/status.py
+- [[_wait_until()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_process_registry.py
+- [[_write_json_file()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/status.py
+- [[acquire_scoped_lock()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/status.py
+- [[adapter()_12]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/e2e/conftest.py
+- [[build_execute_code_schema()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/code_execution_tool.py
+- [[check_mark()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/status.py
+- [[check_sandbox_requirements()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/code_execution_tool.py
+- [[check_signal_requirements()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/signal.py
+- [[code_execution_tool.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/code_execution_tool.py
+- [[conftest.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/e2e/conftest.py
+- [[execute_code()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/code_execution_tool.py
+- [[generate_hermes_tools_module()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/code_execution_tool.py
+- [[get_running_pid()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/status.py
+- [[is_gateway_running()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/status.py
+- [[make_adapter()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/e2e/conftest.py
+- [[make_event()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/e2e/conftest.py
+- [[make_runner()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/e2e/conftest.py
+- [[make_session_entry()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/e2e/conftest.py
+- [[make_source()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/e2e/conftest.py
+- [[mock_config()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/conftest.py
+- [[platform()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/e2e/conftest.py
+- [[process_registry.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/process_registry.py
+- [[read_runtime_status()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/status.py
+- [[redact_key()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/status.py
+- [[registry()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_notify_on_complete.py
+- [[registry()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_process_registry.py
+- [[release_all_scoped_locks()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/status.py
+- [[release_scoped_lock()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/status.py
+- [[remove_pid_file()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/status.py
+- [[runner()_3]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/e2e/conftest.py
+- [[send_and_capture()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/e2e/conftest.py
+- [[session_entry()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/e2e/conftest.py
+- [[show_status()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/status.py
+- [[signal.py]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/signal.py
+- [[source()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/e2e/conftest.py
+- [[status.py]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/status.py
+- [[terminate_pid()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/status.py
+- [[test_notify_on_complete.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_notify_on_complete.py
+- [[test_process_registry.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_process_registry.py
+- [[tmp_dir()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/conftest.py
+- [[write_pid_file()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/status.py
+- [[write_runtime_status()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/status.py
+
+## Live Query (requires Dataview plugin)
+
+```dataview
+TABLE source_file, type FROM #community/Community_13
+SORT file.name ASC
+```
+
+## Connections to other communities
+- 16 edges to [[_COMMUNITY_Community 0]]
+- 15 edges to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 32]]
+- 1 edge to [[_COMMUNITY_Community 3]]
+- 1 edge to [[_COMMUNITY_Community 33]]
+- 1 edge to [[_COMMUNITY_Community 4]]
+
+## Top bridge nodes
+- [[signal.py]] - degree 21, connects to 6 communities
+- [[status.py]] - degree 34, connects to 2 communities
+- [[._fetch_attachment()]] - degree 7, connects to 2 communities
+- [[._handle_envelope()]] - degree 7, connects to 2 communities
+- [[conftest.py]] - degree 22, connects to 1 community

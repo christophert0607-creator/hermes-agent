@@ -1,0 +1,17 @@
+---
+source_file: "/home/tsukii0607/.hermes/hermes-agent/optional-skills/blockchain/solana/scripts/solana_client.py"
+type: "rationale"
+community: "Community 154"
+location: "L285"
+tags:
+  - graphify/rationale
+  - graphify/EXTRACTED
+  - community/Community_154
+---
+
+# SOL balance + SPL token holdings with USD values.
+
+## Connections
+- [[cmd_wallet()_1]] - `rationale_for` [EXTRACTED]
+
+#graphify/rationale #graphify/EXTRACTED #community/Community_154

@@ -1,0 +1,1301 @@
+---
+type: community
+cohesion: 0.00
+members: 1261
+---
+
+# Community 3
+
+**Cohesion:** 0.00 - loosely connected
+**Members:** 1261 nodes
+
+## Members
+- [[(think not producing think tags)' should pass through.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_stream_delta_think_tag.py
+- [[(text, images) tuple is correctly split.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[.__init__()_7]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[.__init__()_8]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[.__init__()_138]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/session.py
+- [[.__init__()_128]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_approval_ui.py
+- [[._agent_spacer_height()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[._apply_tui_skin_style()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[._approval_callback()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[._approval_choices()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[._async_writer_loop()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/session.py
+- [[._audio_level_bar()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[._build_context_bar()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[._build_messages()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_reasoning_command.py
+- [[._build_msg()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_reasoning_command.py
+- [[._build_status_bar_text()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[._build_tui_layout_children()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[._build_tui_style_dict()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[._cancel_secret_capture()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[._capture_display()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_resume_display.py
+- [[._capture_modal_input_snapshot()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[._check_config_mcp_changes()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[._clarify_callback()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[._clear_secret_input_buffer()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[._cli()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[._close_reasoning_box()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[._command_available()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[._command_spinner_frame()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[._current_reasoning_callback()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[._disable_voice_mode()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[._display_resumed_history()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[._dynamic_reasoning_level()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/session.py
+- [[._emit_reasoning_preview()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[._emit_stream_text()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[._enable_voice_mode()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[._ensure_runtime_credentials()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[._fast_command_available()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[._fetch_peer_card()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/session.py
+- [[._fetch_peer_context()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/session.py
+- [[._flush_reasoning_preview()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[._flush_session()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/session.py
+- [[._flush_stream()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[._get_approval_display_fragments()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[._get_extra_tui_widgets()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[._get_extractor()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_reasoning_command.py
+- [[._get_or_create_honcho_session()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/session.py
+- [[._get_or_create_peer()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/session.py
+- [[._get_status_bar_fragments()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[._get_status_bar_snapshot()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[._get_tui_prompt_fragments()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[._get_tui_prompt_symbols()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[._get_tui_prompt_text()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[._get_voice_status_fragments()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[._handle_approval_selection()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[._handle_background_command()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[._handle_branch_command()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[._handle_browser_command()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[._handle_btw_command()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[._handle_cron_command()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[._handle_fast_command()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[._handle_image_command()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[._handle_model_switch()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[._handle_paste_command()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[._handle_personality_command()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[._handle_plan_command()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[._handle_profile_command()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[._handle_reasoning_command()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[._handle_resume_command()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[._handle_rollback_command()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[._handle_skills_command()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[._handle_skin_command()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[._handle_stop_command()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[._handle_tools_command()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[._handle_voice_command()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[._init_agent()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[._invalidate()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[._list_recent_sessions()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[._make_agent()_5]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_reasoning_command.py
+- [[._make_agent()_6]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_reasoning_command.py
+- [[._make_agent_with_stream()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[._make_cached_manager()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_session.py
+- [[._make_cli()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_loading_indicator.py
+- [[._make_cli()_2]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_personality_none.py
+- [[._make_cli()_3]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_personality_none.py
+- [[._make_cli()_4]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_quick_commands.py
+- [[._make_cli()_5]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_reasoning_command.py
+- [[._make_cli()_7]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_reasoning_command.py
+- [[._make_cli()_6]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_reasoning_command.py
+- [[._make_cli()_8]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_reasoning_command.py
+- [[._make_event()_3]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_personality_none.py
+- [[._make_event()_4]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_quick_commands.py
+- [[._make_image()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[._make_provider_with_config()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_session.py
+- [[._make_runner()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_personality_none.py
+- [[._make_session()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_session.py
+- [[._make_session_with_message()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_async_memory.py
+- [[._make_wide_cli()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_status_bar.py
+- [[._manual_compress()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[._mock_vision_failure()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[._mock_vision_success()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[._normalize_model_for_provider()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[._notify_session_boundary()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[._on_reasoning()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[._on_thinking()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[._on_tool_complete()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[._on_tool_gen_start()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[._on_tool_progress()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[._on_tool_start()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[._parse()_2]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_reasoning_command.py
+- [[._preload_resumed_session()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[._preprocess_images_with_vision()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[._print_exit_summary()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[._register_extra_tui_keybindings()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[._reload_mcp()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[._reset_stream_state()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[._resolve_checkpoint_ref()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[._resolve_turn_agent_config()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[._restore_modal_input_snapshot()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[._sanitize_id()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/session.py
+- [[._secret_capture_callback()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[._show_gateway_status()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[._show_insights()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[._show_model_and_providers()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[._show_recent_sessions()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[._show_session_status()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[._show_status()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[._show_tool_availability_warnings()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[._show_usage()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[._show_voice_status()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[._slow_command_status()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[._spinner_widget_height()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[._status_bar_context_style()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[._stream_delta()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[._stream_reasoning_delta()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[._submit_secret_response()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[._sudo_password_callback()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[._toggle_verbose()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[._toggle_voice_tts()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[._toggle_yolo()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[._try_attach_clipboard_image()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[._tui_input_rule_height()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[._use_minimal_tui_chrome()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[._voice_speak_response()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[._voice_start_recording()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[._voice_stop_and_transcribe()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[.add_message()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/session.py
+- [[.chat()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[.clear()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/session.py
+- [[.create_conclusion()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/session.py
+- [[.delete()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/session.py
+- [[.dialectic_query()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/session.py
+- [[.flush_all()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/session.py
+- [[.get_ai_representation()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/session.py
+- [[.get_history()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/session.py
+- [[.get_or_create()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/session.py
+- [[.get_peer_card()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/session.py
+- [[.get_prefetch_context()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/session.py
+- [[.list_sessions()_2]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/session.py
+- [[.migrate_local_history()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/session.py
+- [[.migrate_memory_files()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/session.py
+- [[.new_session()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[.new_session()_2]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/session.py
+- [[.pop_context_result()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/session.py
+- [[.pop_dialectic_result()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/session.py
+- [[.prefetch_context()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/session.py
+- [[.prefetch_dialectic()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/session.py
+- [[.print()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[.process_command()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[.reset()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_approval_ui.py
+- [[.retry_last()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[.run()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[.save()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/session.py
+- [[.save_conversation()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[.search_context()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/session.py
+- [[.seed_ai_identity()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/session.py
+- [[.set_context_result()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/session.py
+- [[.set_dialectic_result()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/session.py
+- [[.setup_method()_44]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[.setup_method()_40]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[.setup_method()_41]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[.setup_method()_42]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[.setup_method()_43]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[.show_banner()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[.show_config()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[.show_help()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[.show_history()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[.show_tools()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[.show_toolsets()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[.shutdown()_7]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/session.py
+- [[.test_activates_when_elevenlabs_and_sounddevice_available()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[.test_add_message()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_session.py
+- [[.test_add_message_updates_timestamp()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_session.py
+- [[.test_add_message_with_kwargs()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_session.py
+- [[.test_agent_spacer_reclaimed_on_narrow_terminals()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_status_bar.py
+- [[.test_alias_command_passes_args()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_quick_commands.py
+- [[.test_alias_command_routes_to_target()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_quick_commands.py
+- [[.test_alias_no_target_shows_error()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_quick_commands.py
+- [[.test_allows_auto_attach_for_empty_paste()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[.test_allows_auto_attach_for_whitespace_only_paste()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[.test_alphanumeric_preserved()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_session.py
+- [[.test_ambiguous_between_builtin_and_skill()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_prefix_matching.py
+- [[.test_ambiguous_prefix_shows_suggestions()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_prefix_matching.py
+- [[.test_any_bare_model_trusted()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_codex_models.py
+- [[.test_any_provider_prefix_stripped()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_codex_models.py
+- [[.test_apply_tui_skin_style_updates_running_app()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_skin_integration.py
+- [[.test_approval_callback_includes_view_for_long_commands()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_approval_ui.py
+- [[.test_approval_display_places_title_inside_box_not_border()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_approval_ui.py
+- [[.test_approval_display_shows_full_command_after_view()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_approval_ui.py
+- [[.test_ares_prompt_fragments_use_skin_symbol()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_skin_integration.py
+- [[.test_assistant_with_no_content_no_tools_skipped()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_resume_display.py
+- [[.test_assistant_with_text_and_tool_calls()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_resume_display.py
+- [[.test_async_mode_enqueues()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_async_memory.py
+- [[.test_async_writer_calls_flush()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_async_memory.py
+- [[.test_background_task_thread_safety()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_background_tui_refresh.py
+- [[.test_bare_codex_model_passes_through()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_codex_models.py
+- [[.test_bare_non_codex_model_passes_through()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_codex_models.py
+- [[.test_bare_tools_shows_tool_list()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_tools_command.py
+- [[.test_basic_transcript()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_session.py
+- [[.test_bmp_extraction_with_pillow_convert()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[.test_bottom_input_rule_hides_on_narrow_terminals()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_status_bar.py
+- [[.test_branch_auto_title_lineage()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_branch_command.py
+- [[.test_branch_copies_history()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_branch_command.py
+- [[.test_branch_creates_new_session()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_branch_command.py
+- [[.test_branch_empty_conversation()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_branch_command.py
+- [[.test_branch_ends_original_session()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_branch_command.py
+- [[.test_branch_has_fork_alias()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_branch_command.py
+- [[.test_branch_in_registry()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_branch_command.py
+- [[.test_branch_in_session_category()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_branch_command.py
+- [[.test_branch_no_session_db()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_branch_command.py
+- [[.test_branch_preserves_parent_link()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_branch_command.py
+- [[.test_branch_sets_resumed_flag()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_branch_command.py
+- [[.test_branch_syncs_agent()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_branch_command.py
+- [[.test_branch_with_custom_name()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_branch_command.py
+- [[.test_build_assistant_message_fires_callback_without_streaming()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_reasoning_command.py
+- [[.test_build_assistant_message_skips_callback_when_already_streamed()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_reasoning_command.py
+- [[.test_build_assistant_message_skips_callback_when_streaming_active()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_reasoning_command.py
+- [[.test_build_status_bar_text_collapses_for_narrow_terminal()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_status_bar.py
+- [[.test_build_status_bar_text_for_wide_terminal()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_status_bar.py
+- [[.test_build_status_bar_text_handles_missing_agent()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_status_bar.py
+- [[.test_build_status_bar_text_no_cost_in_status_bar()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_status_bar.py
+- [[.test_build_status_bar_text_uses_pt_width()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_status_bar.py
+- [[.test_build_tui_style_dict_uses_skin_overrides()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_skin_integration.py
+- [[.test_callback_fires_for_inline_think()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_reasoning_command.py
+- [[.test_callback_invoked_with_reasoning()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_reasoning_command.py
+- [[.test_callback_none_does_not_crash()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_reasoning_command.py
+- [[.test_callback_not_invoked_without_reasoning()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_reasoning_command.py
+- [[.test_case_insensitive()_10]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_reasoning_command.py
+- [[.test_chat_has_finally_for_tts_cleanup()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[.test_clean_id_unchanged()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_session.py
+- [[.test_clear()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_session.py
+- [[.test_clear_updates_timestamp()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_session.py
+- [[.test_cli_defaults_have_resume_display()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_resume_display.py
+- [[.test_clipboard_has_image()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[.test_clipboard_has_image()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[.test_clipboard_info_fails()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[.test_clipboard_no_image()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[.test_clipboard_no_image()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[.test_collect_query_images_accepts_explicit_image_arg()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_image_command.py
+- [[.test_collect_query_images_extracts_leading_path()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_image_command.py
+- [[.test_collect_query_images_supports_tilde_paths()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_image_command.py
+- [[.test_colons_replaced()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_session.py
+- [[.test_command_with_images_not_treated_as_command()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[.test_compact_badges_summarize_multiple_images()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_image_command.py
+- [[.test_compact_badges_use_filename_on_narrow_terminals()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_image_command.py
+- [[.test_compact_banner_does_not_crash_on_narrow_terminal()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_context_warning.py
+- [[.test_compact_banner_shows_version_label()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/test_cli_skin_integration.py
+- [[.test_complex_response()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[.test_context_style_thresholds()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_status_bar.py
+- [[.test_continuation_prefix()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_session.py
+- [[.test_creates_parent_dirs()_2]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[.test_ctrl_c_handler_resets_voice_continuous()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[.test_deepseek_reasoning_field()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_reasoning_command.py
+- [[.test_default_clears_system_prompt()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_personality_none.py
+- [[.test_default_compact_banner_keeps_legacy_nous_hermes_branding()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/test_cli_skin_integration.py
+- [[.test_default_config_has_resume_display()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_resume_display.py
+- [[.test_default_config_has_show_reasoning()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_reasoning_command.py
+- [[.test_default_fallback_when_api_fails()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_codex_models.py
+- [[.test_default_model_replaced()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_codex_models.py
+- [[.test_default_prompt_fragments_use_default_symbol()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_skin_integration.py
+- [[.test_defaults_to_async()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_async_memory.py
+- [[.test_delete_cached_session()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_session.py
+- [[.test_delete_nonexistent_returns_false()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_session.py
+- [[.test_dict_personality_includes_style()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_personality_none.py
+- [[.test_dict_personality_includes_tone()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_personality_none.py
+- [[.test_dict_personality_uses_system_prompt()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_personality_none.py
+- [[.test_disable_always_resets_session()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_tools_command.py
+- [[.test_disable_applies_directly_and_resets_session()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_tools_command.py
+- [[.test_disable_does_not_prompt_for_confirmation()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_tools_command.py
+- [[.test_disable_missing_name_prints_usage()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_tools_command.py
+- [[.test_disable_voice_mode_calls_stop_playback()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[.test_dispatches_on_win32()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[.test_dispatches_to_linux_on_linux()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[.test_dispatches_to_macos_on_darwin()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[.test_dispatches_to_windows_on_win32()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[.test_does_not_activate_for_non_elevenlabs_provider()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[.test_does_not_activate_when_elevenlabs_missing()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[.test_does_not_activate_when_sounddevice_missing()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[.test_drops_after_two_failures()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_async_memory.py
+- [[.test_effort_level_sets_config()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_reasoning_command.py
+- [[.test_effort_none_disables_reasoning()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_reasoning_command.py
+- [[.test_empty_after_stripping_returns_empty()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[.test_empty_file_rejected()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[.test_empty_history_no_output()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_resume_display.py
+- [[.test_empty_message()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_session.py
+- [[.test_empty_messages()_4]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_session.py
+- [[.test_empty_output()_2]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[.test_empty_output()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[.test_empty_reasoning_treated_as_none()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_reasoning_command.py
+- [[.test_empty_returns_none()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_reasoning_command.py
+- [[.test_empty_text_gets_default_question()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[.test_empty_text_with_images()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[.test_empty_think_block_ignored()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_reasoning_command.py
+- [[.test_empty_title_falls_back_to_dirname()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_async_memory.py
+- [[.test_enable_applies_directly_and_resets_session()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_tools_command.py
+- [[.test_enable_missing_name_prints_usage()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_tools_command.py
+- [[.test_enable_voice_mode_does_not_modify_system_prompt()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[.test_error_messages_use_force_in_run_agent()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[.test_exact_command_still_works()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_prefix_matching.py
+- [[.test_exact_command_with_args_does_not_recurse()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_prefix_matching.py
+- [[.test_exact_limit_single_chunk()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_session.py
+- [[.test_exact_typed_name_dispatches_over_longer_match()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_prefix_matching.py
+- [[.test_exactly_10_lines_not_collapsed()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_reasoning_command.py
+- [[.test_exec_command_no_output_shows_fallback()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_quick_commands.py
+- [[.test_exec_command_runs_and_prints_output()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_quick_commands.py
+- [[.test_exec_command_stderr_shown_on_no_stdout()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_quick_commands.py
+- [[.test_explicit_peer_name_not_overridden_by_user_id()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_session.py
+- [[.test_explicit_width_skips_pt_lookup()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_status_bar.py
+- [[.test_extraction_fails_cleans_up()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[.test_extraction_returns_fail()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[.test_extraction_writes_empty_file()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[.test_file_still_usable_when_no_converter()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[.test_fire_reasoning_delta_calls_callback()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_reasoning_command.py
+- [[.test_flush_all_drains_async_queue()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_async_memory.py
+- [[.test_flush_all_tolerates_errors()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_async_memory.py
+- [[.test_flush_recovers_buffered_content()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_stream_delta_think_tag.py
+- [[.test_flushes_all_cached_sessions()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_async_memory.py
+- [[.test_force_shown_during_streaming()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[.test_force_shown_when_not_streaming()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[.test_fork_alias()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_branch_command.py
+- [[.test_forwards_contexts_without_exception()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_stability.py
+- [[.test_forwards_non_runtime_errors()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_stability.py
+- [[.test_forwards_other_runtime_errors()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_stability.py
+- [[.test_fragments_fall_back_to_shutil_when_no_app()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_status_bar.py
+- [[.test_fragments_fit_within_announced_width()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_status_bar.py
+- [[.test_fragments_use_pt_width_over_shutil()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_status_bar.py
+- [[.test_generate_edge_tts_calls_lazy_import()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[.test_generic_hint_for_other_servers()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_context_warning.py
+- [[.test_get_ai_representation_uses_peer_api()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_session.py
+- [[.test_get_history()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_session.py
+- [[.test_get_history_max_messages()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_session.py
+- [[.test_get_history_max_messages_larger_than_total()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_session.py
+- [[.test_get_history_strips_extra_fields()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_session.py
+- [[.test_get_peer_card_uses_direct_peer_lookup()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_session.py
+- [[.test_get_prefetch_context_fetches_user_and_ai_from_peer_api()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_session.py
+- [[.test_global_strategy_returns_workspace()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_async_memory.py
+- [[.test_handle_approval_selection_view_expands_in_place()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_approval_ui.py
+- [[.test_handle_image_command_attaches_local_image()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_image_command.py
+- [[.test_handle_image_command_rejects_non_image_file()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_image_command.py
+- [[.test_handle_image_command_supports_quoted_path_with_spaces()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_image_command.py
+- [[.test_handle_skin_command_refreshes_live_tui()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_skin_integration.py
+- [[.test_handler_installed_on_mcp_loop()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_stability.py
+- [[.test_has_bmp_only()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[.test_has_image()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[.test_has_png()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[.test_hide_disables_display()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_reasoning_command.py
+- [[.test_history_stays_clean()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[.test_host_block_overrides_root()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_async_memory.py
+- [[.test_icon_only_skin_symbol_still_visible_in_special_states()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_skin_integration.py
+- [[.test_image_extraction_success()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[.test_image_found_attaches()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[.test_image_path_follows_naming_convention()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[.test_imagemagick_failure_preserves_original()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[.test_imagemagick_not_installed_preserves_original()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[.test_imagemagick_timeout_preserves_original()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[.test_images_only_not_treated_as_command()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[.test_init_agent_skips_db_when_preloaded()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_resume_display.py
+- [[.test_initial_state()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_session.py
+- [[.test_input_height_counts_wide_characters_using_cell_width()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_status_bar.py
+- [[.test_input_height_uses_prompt_toolkit_width_over_shutil()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_status_bar.py
+- [[.test_int_frequency_flushes_on_nth_turn()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_async_memory.py
+- [[.test_int_frequency_skips_other_turns()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_async_memory.py
+- [[.test_integer_frequency()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_async_memory.py
+- [[.test_integer_string_coerced()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_async_memory.py
+- [[.test_intermediate_callback_collapses_to_5()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_reasoning_command.py
+- [[.test_invalid_argument_rejected()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_reasoning_command.py
+- [[.test_invalid_base64()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[.test_invalid_base64()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[.test_invalidate_called_before_error_output()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_background_tui_refresh.py
+- [[.test_invalidate_called_before_success_output()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_background_tui_refresh.py
+- [[.test_kill_orphaned_falls_back_without_sigkill()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_stability.py
+- [[.test_kill_orphaned_handles_dead_pids()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_stability.py
+- [[.test_kill_orphaned_noop_when_empty()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_stability.py
+- [[.test_kill_orphaned_uses_sigkill_when_available()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_stability.py
+- [[.test_known_personality_still_works()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_personality_none.py
+- [[.test_large_history_shows_truncation_indicator()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_resume_display.py
+- [[.test_large_message_many_chunks()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_session.py
+- [[.test_linux_wayland_dispatch()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[.test_linux_wsl_dispatch()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[.test_linux_x11_dispatch()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[.test_list_calls_backend()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_tools_command.py
+- [[.test_list_does_not_modify_enabled_toolsets()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_tools_command.py
+- [[.test_list_sessions()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_session.py
+- [[.test_list_shows_none_option()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_personality_none.py
+- [[.test_list_types_fails()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[.test_lm_studio_specific_hint()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_context_warning.py
+- [[.test_loads_session_successfully()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_resume_display.py
+- [[.test_lock_protects_state()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[.test_long_assistant_message_truncated()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_resume_display.py
+- [[.test_long_query_truncated()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_session.py
+- [[.test_long_reasoning_collapsed()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_reasoning_command.py
+- [[.test_long_text_not_truncated()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[.test_long_user_message_truncated()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_resume_display.py
+- [[.test_macos_dispatch()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[.test_manual_beats_session_id()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_async_memory.py
+- [[.test_manual_override_beats_title()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_async_memory.py
+- [[.test_minimal_config_suppresses_display()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_resume_display.py
+- [[.test_minimal_tui_chrome_threshold()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_status_bar.py
+- [[.test_missing_command_field_shows_error()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_quick_commands.py
+- [[.test_missing_fields_handled()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_session.py
+- [[.test_missing_image_skipped()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[.test_mix_of_existing_and_missing()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[.test_mixed_success_and_failure()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[.test_moonshot_reasoning_content()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_reasoning_command.py
+- [[.test_multiline_assistant_truncated()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_resume_display.py
+- [[.test_multiline_think_block()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_reasoning_command.py
+- [[.test_multimodal_content_handled()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_resume_display.py
+- [[.test_multiple_attaches_increment_counter()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[.test_multiple_images()_2]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[.test_multiple_think_blocks_extracted()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_reasoning_command.py
+- [[.test_narrow_terminals_compact_voice_prompt_fragments()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_skin_integration.py
+- [[.test_narrow_terminals_compact_voice_recording_prompt_fragments()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_skin_integration.py
+- [[.test_native_provider_prefix_is_stripped_before_agent_startup()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_codex_models.py
+- [[.test_neutral_clears_system_prompt()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_personality_none.py
+- [[.test_no_args_shows_status()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_reasoning_command.py
+- [[.test_no_crash_when_app_is_none()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_background_tui_refresh.py
+- [[.test_no_image()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[.test_no_image_doesnt_attach()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[.test_no_image_in_clipboard()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[.test_no_image_in_clipboard()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[.test_no_image_returns_false()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[.test_no_image_returns_false()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[.test_no_image_type_in_clipboard()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[.test_no_image_types()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[.test_no_powershell_available()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[.test_no_powershell_returns_false()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[.test_no_prefix_for_multimodal_content()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[.test_no_prefix_when_voice_mode_inactive()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[.test_no_reasoning_model_pipeline()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_reasoning_command.py
+- [[.test_no_reasoning_returns_none()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_reasoning_command.py
+- [[.test_no_signal_handler_registration()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[.test_no_think_blocks_no_reasoning()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_reasoning_command.py
+- [[.test_no_thread_for_turn_mode()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_async_memory.py
+- [[.test_no_warning_above_boundary()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_context_warning.py
+- [[.test_no_warning_at_boundary()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_context_warning.py
+- [[.test_no_warning_for_normal_context()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_context_warning.py
+- [[.test_no_warning_when_no_context_length()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_context_warning.py
+- [[.test_no_xclip_installed()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[.test_non_codex_provider_is_noop()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_codex_models.py
+- [[.test_none_clears_system_prompt()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_personality_none.py
+- [[.test_none_disables()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_reasoning_command.py
+- [[.test_none_forces_agent_reinit()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_personality_none.py
+- [[.test_none_saves_to_config()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_personality_none.py
+- [[.test_none_title_falls_back_to_dirname()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_async_memory.py
+- [[.test_not_installed()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[.test_off_disables_display()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_reasoning_command.py
+- [[.test_ollama_specific_hint()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_context_warning.py
+- [[.test_on_enables_display()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_reasoning_command.py
+- [[.test_only_system_messages_no_output()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_resume_display.py
+- [[.test_opencode_go_prefix_stripped()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_codex_models.py
+- [[.test_opencode_zen_claude_sets_messages_mode()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_codex_models.py
+- [[.test_openrouter_claude_pipeline()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_reasoning_command.py
+- [[.test_openrouter_reasoning_details()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_reasoning_command.py
+- [[.test_output_stream_closed_in_finally()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[.test_panel_has_title()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_resume_display.py
+- [[.test_parse_subcommands()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[.test_per_session_no_id_falls_back_to_dirname()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_async_memory.py
+- [[.test_per_session_uses_session_id()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_async_memory.py
+- [[.test_per_session_with_peer_prefix()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_async_memory.py
+- [[.test_picks_last_assistant()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_reasoning_command.py
+- [[.test_pillow_conversion()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[.test_pillow_not_available_tries_imagemagick()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[.test_plain_string_stays_string()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[.test_plan_command_queues_plan_skill_message()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_plan_command.py
+- [[.test_plan_without_args_uses_skill_context_guidance()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_plan_command.py
+- [[.test_png_detected()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[.test_png_extraction()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[.test_poseidon_compact_banner_uses_skin_branding_instead_of_nous_hermes()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/test_cli_skin_integration.py
+- [[.test_poseidon_compact_banner_uses_skin_colors()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/test_cli_skin_integration.py
+- [[.test_powershell_error()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[.test_powershell_error()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[.test_powershell_not_found()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[.test_powershell_not_found()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[.test_prefers_png_over_bmp()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[.test_prefix_added_when_voice_mode_active()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[.test_preserves_literal_brackets()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_skin_integration.py
+- [[.test_proc_version_missing()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[.test_processing_guard_in_start_path()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[.test_processing_set_atomically_with_recording_false()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[.test_provider_prefix_stripped()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_codex_models.py
+- [[.test_pure_reasoning_message_skipped()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_resume_display.py
+- [[.test_quick_command_takes_priority_over_skill_commands()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_quick_commands.py
+- [[.test_reasoning_in_commands()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_reasoning_command.py
+- [[.test_reasoning_is_known_command()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_reasoning_command.py
+- [[.test_reasoning_none()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_reasoning_command.py
+- [[.test_reasoning_present()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_reasoning_command.py
+- [[.test_reasoning_scratchpad_stripped()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_resume_display.py
+- [[.test_refresh_stops_when_recording_false()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[.test_regular_linux()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[.test_reload_mcp_sets_busy_state_and_prints_status()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_loading_indicator.py
+- [[.test_reload_timeout_does_not_block_forever()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_stability.py
+- [[.test_reopens_session_in_db()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_resume_display.py
+- [[.test_resolve_prompt_dict_no_tone_no_style()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_personality_none.py
+- [[.test_resolve_prompt_string()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_personality_none.py
+- [[.test_result_is_cached()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[.test_retries_once_on_failure()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_async_memory.py
+- [[.test_retries_when_flush_reports_failure()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_async_memory.py
+- [[.test_returns_false_when_no_session_db()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_resume_display.py
+- [[.test_returns_false_when_not_resumed()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_resume_display.py
+- [[.test_returns_false_when_session_has_no_messages()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_resume_display.py
+- [[.test_returns_false_when_session_not_found()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_resume_display.py
+- [[.test_run_agent_homeassistant_uses_default_platform_toolset()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_reasoning_command.py
+- [[.test_run_agent_includes_enabled_mcp_servers_in_gateway_toolsets()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_reasoning_command.py
+- [[.test_run_agent_reloads_reasoning_config_per_message()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_reasoning_command.py
+- [[.test_search_context_uses_peer_context_response()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_session.py
+- [[.test_secret_prompt_fragments_preserve_secret_state()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_skin_integration.py
+- [[.test_session_mode_does_not_flush()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_async_memory.py
+- [[.test_set_and_pop_context_result()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_async_memory.py
+- [[.test_set_and_pop_dialectic_result()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_async_memory.py
+- [[.test_short_message_single_chunk()_2]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_session.py
+- [[.test_short_reasoning_not_collapsed()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_reasoning_command.py
+- [[.test_shortest_match_preferred_over_longer_skill()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_prefix_matching.py
+- [[.test_show_enables_display()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_reasoning_command.py
+- [[.test_show_reasoning_non_streaming_uses_final_box_only()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_reasoning_command.py
+- [[.test_show_reasoning_streaming_uses_live_reasoning_box()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_reasoning_command.py
+- [[.test_show_usage_includes_estimated_cost()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_status_bar.py
+- [[.test_show_usage_marks_unknown_pricing()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_status_bar.py
+- [[.test_show_voice_status_not_hardcoded()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[.test_show_voice_status_reads_config()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[.test_shown_when_not_streaming()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[.test_shutdown_joins_thread()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_async_memory.py
+- [[.test_shutdown_sentinel_stops_loop()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_async_memory.py
+- [[.test_simple_history_shows_user_and_assistant()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_resume_display.py
+- [[.test_single_image_with_text()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[.test_single_think_block_extracted()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_reasoning_command.py
+- [[.test_singular_user_message_grammar()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_resume_display.py
+- [[.test_skill_command_prefix_matches()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_prefix_matching.py
+- [[.test_skills_command_sets_busy_state_and_prints_status()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_loading_indicator.py
+- [[.test_skips_auto_attach_for_plain_text_paste()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[.test_skips_auto_attach_for_whitespace_and_text_paste()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[.test_snapshot_returns_set()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_stability.py
+- [[.test_soul_upload_targets_ai_peer()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_async_memory.py
+- [[.test_special_chars_replaced()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_session.py
+- [[.test_spinner_line_hidden_on_narrow_terminals()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_status_bar.py
+- [[.test_splits_at_paragraph_boundary()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_session.py
+- [[.test_splits_at_sentence_boundary()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_session.py
+- [[.test_splits_at_word_boundary()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_session.py
+- [[.test_stale_boolean_imports_no_longer_exist()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[.test_start_recording_not_called_directly_in_handler()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[.test_status_with_disabled_reasoning()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_reasoning_command.py
+- [[.test_status_with_explicit_level()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_reasoning_command.py
+- [[.test_stdio_pids_starts_empty()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_stability.py
+- [[.test_string_async()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_async_memory.py
+- [[.test_string_personality_still_works()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_personality_none.py
+- [[.test_string_session()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_async_memory.py
+- [[.test_string_turn()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_async_memory.py
+- [[.test_strips_ansi_but_keeps_plain_text()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_skin_integration.py
+- [[.test_strips_bold()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[.test_strips_fenced_code_blocks()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[.test_strips_headers()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[.test_strips_horizontal_rules()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[.test_strips_inline_code()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[.test_strips_italic()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[.test_strips_list_markers()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[.test_strips_markdown_links()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[.test_strips_urls()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[.test_structured_reasoning_takes_priority()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_reasoning_command.py
+- [[.test_subprocess_exception()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[.test_success_with_png()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[.test_success_with_tiff()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[.test_success_writes_file()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[.test_successful_extraction()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[.test_successful_extraction()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[.test_sudo_prompt_restores_existing_draft_after_response()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_approval_ui.py
+- [[.test_suppressed_during_streaming()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[.test_suppresses_event_loop_closed()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_stability.py
+- [[.test_system_messages_hidden()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_resume_display.py
+- [[.test_targets_check_timeout()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[.test_termux_example_image_path_prefers_real_shared_storage_root()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_image_command.py
+- [[.test_text_only()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[.test_text_only()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[.test_think_after_newline()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_stream_delta_think_tag.py
+- [[.test_think_after_newline_with_whitespace()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_stream_delta_think_tag.py
+- [[.test_think_at_start_of_stream()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_stream_delta_think_tag.py
+- [[.test_think_tag_after_text_on_same_line()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_stream_delta_think_tag.py
+- [[.test_think_tag_in_backticks()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_stream_delta_think_tag.py
+- [[.test_think_tag_mid_sentence()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_stream_delta_think_tag.py
+- [[.test_think_with_only_whitespace_before()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_stream_delta_think_tag.py
+- [[.test_thread_started_on_async_mode()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_async_memory.py
+- [[.test_tied_shortest_matches_still_ambiguous()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_prefix_matching.py
+- [[.test_tiff_detected()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[.test_timeout()_2]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[.test_timeout()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[.test_timeout_returns_false()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[.test_timeout_shows_error()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_quick_commands.py
+- [[.test_title_all_invalid_chars_falls_back_to_dirname()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_async_memory.py
+- [[.test_title_beats_dirname()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_async_memory.py
+- [[.test_title_beats_session_id()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_async_memory.py
+- [[.test_title_sanitized()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_async_memory.py
+- [[.test_title_with_peer_prefix()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_async_memory.py
+- [[.test_tool_calls_shown_as_summary()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_resume_display.py
+- [[.test_tool_messages_hidden()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_resume_display.py
+- [[.test_tools_eager_init()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_session.py
+- [[.test_tools_eager_prefetch_still_empty()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_session.py
+- [[.test_tools_lazy_default()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_session.py
+- [[.test_tools_lazy_prefetch_empty()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_session.py
+- [[.test_tuple_unpacks_text_and_images()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[.test_turn_flushes_immediately()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_async_memory.py
+- [[.test_unique_prefix_dispatches_command()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_prefix_matching.py
+- [[.test_unique_prefix_with_args_does_not_recurse()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_prefix_matching.py
+- [[.test_unknown_command_shows_error()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_prefix_matching.py
+- [[.test_unknown_command_still_shows_error()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_quick_commands.py
+- [[.test_unknown_personality_shows_none_in_available()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_personality_none.py
+- [[.test_unknown_returns_none()_5]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_reasoning_command.py
+- [[.test_unknown_subcommand_falls_back_to_show_tools()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_tools_command.py
+- [[.test_unsupported_type_shows_error()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_quick_commands.py
+- [[.test_user_id_used_when_no_peer_name()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_session.py
+- [[.test_valid_levels()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_reasoning_command.py
+- [[.test_verbose_without_show_reasoning_uses_preview_callback()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_reasoning_command.py
+- [[.test_vision_exception_includes_path()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[.test_vision_failure_includes_path()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[.test_voice_recording_status_bar_compacts_on_narrow_terminals()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_status_bar.py
+- [[.test_voice_status_bar_compacts_on_narrow_terminals()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_status_bar.py
+- [[.test_voice_transcript_clears_stale_attached_images()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[.test_warning_for_2048_context()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_context_warning.py
+- [[.test_warning_for_low_context()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_context_warning.py
+- [[.test_wayland_fails_falls_through_to_xclip()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[.test_wayland_tried_when_display_set()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[.test_windows_launch_falls_back_to_common_install_dirs()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_browser_connect.py
+- [[.test_windows_launch_uses_browser_found_on_path()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_browser_connect.py
+- [[.test_wl_paste_not_installed()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[.test_wl_paste_not_installed()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[.test_write_frequency_default()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_async_memory.py
+- [[.test_write_frequency_set()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_async_memory.py
+- [[.test_wsl1_detected()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[.test_wsl2_detected()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[.test_wsl_fails_falls_through_to_xclip()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[.test_wsl_tried_first()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[.test_xclip_not_installed()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[.test_xclip_used_on_plain_x11()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[.test_zero_priced_provider_models_stay_unknown()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_status_bar.py
+- [[.undo_last()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[con set key value should expand to config set key value without infinite recur]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_prefix_matching.py
+- [[con should dispatch to config when it uniquely matches.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_prefix_matching.py
+- [[config set key value hits exact branch and does not loop back to prefix.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_prefix_matching.py
+- [[help should still work as exact match.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_prefix_matching.py
+- [[help typed with help-extra skill installed → exact match wins.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_prefix_matching.py
+- [[qui should dispatch to quit (5 chars) not report ambiguous with quint-pipelin]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_prefix_matching.py
+- [[re matches reset and retry (both 6 chars) — no unique shortest, stays ambiguo]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_prefix_matching.py
+- [[re matches multiple commands — should show ambiguous message.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_prefix_matching.py
+- [[xyz should show unknown command error.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_prefix_matching.py
+- [[1 user message should say 'message' not 'messages'.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_resume_display.py
+- [[REASONING_SCRATCHPAD blocks should be stripped from display.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_resume_display.py
+- [[think mentioned in prose should NOT trigger reasoning suppression.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_stream_delta_think_tag.py
+- [[think' (whitespace only prefix) should trigger.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_stream_delta_think_tag.py
+- [[thinkreasoningthinkanswer' should suppress reasoning.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_stream_delta_think_tag.py
+- [[A prefix that uniquely matches a skill command should dispatch it.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_prefix_matching.py
+- [[AST check _generate_edge_tts must call _import_edge_tts(), not         referenc]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[AST check chat() method must have a finally block that cleans up         text_q]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[AST check handle_voice_record must NOT call _voice_start_recording()         di]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[AST check stream_tts_to_speaker's finally block must close         output_strea]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[Add a message to the local cache.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/session.py
+- [[Alias quick commands forward user arguments to the target.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_quick_commands.py
+- [[Alias quick commands rewrite to the target command.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_quick_commands.py
+- [[Ambiguous prefix spanning builtin + skill commands shows suggestions.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_prefix_matching.py
+- [[An explicit width= argument must bypass both PT and shutil lookups.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_status_bar.py
+- [[App.invalidate() is called before printing background error output.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_background_tui_refresh.py
+- [[App.invalidate() is called before printing background success output.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_background_tui_refresh.py
+- [[Assistant messages that are only reasoning should be skipped.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_resume_display.py
+- [[Assistant messages with no visible output (e.g. pure reasoning)         are skip]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_resume_display.py
+- [[Auto-clone Honcho config for a new profile from the default host block.      Cal]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/cli.py
+- [[BMP file should still be reported as success if no converter available.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[Background daemon thread drains the async write queue.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/session.py
+- [[Background task tracking is thread-safe.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_background_tui_refresh.py
+- [[Branch should set _resumed=True to prevent auto-title generation.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_branch_command.py
+- [[Branching should copy all messages to the new session.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_branch_command.py
+- [[Branching should create a new session in the DB.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_branch_command.py
+- [[Branching with no history should show an error.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_branch_command.py
+- [[Branching without a session DB should show an error.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_branch_command.py
+- [[Bug 2 chat() must clean up streaming TTS resources on exception.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[Bug 3 _generate_edge_tts must use lazy import, not bare module name.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[Bug 4 Ctrl+C cancel must reset _voice_continuous.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[Bug 5 _disable_voice_mode must stop active TTS playback.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[Bug 7 output_stream must be closed in finally block.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[Bug 8 _show_voice_status must read record key from config.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[Bug _refresh_level thread read _voice_recording without lock.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[Build a history with many exchanges to test truncation.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_resume_display.py
+- [[Build a minimal HermesCLI stub without running __init__.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_tools_command.py
+- [[Build the ``hermes honcho`` argparse subcommand tree.      Called by the plugin]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/cli.py
+- [[CLI commands for Honcho integration management.  Handles hermes honcho setup]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/cli.py
+- [[ChatConsole]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[Check honcho-ai is importable; offer to install if not. Returns True if ready.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/cli.py
+- [[Clear all messages in the session.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/session.py
+- [[Compact mode should still have ctx_len defined for warning logic.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_context_warning.py
+- [[Confirm _HAS_ELEVENLABS and _HAS_AUDIO are not in tts_tool module.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[Conversation with multimodal (image) content.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_resume_display.py
+- [[Conversation with tool calls and tool results.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_resume_display.py
+- [[Create a HermesCLI instance with minimal mocking._1]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_resume_display.py
+- [[Create a HermesCLI with minimal mocking.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_codex_models.py
+- [[Create a HonchoMemoryProvider with mocked config and dependencies.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_session.py
+- [[Create a minimal CLI stub with the reasoning attributes.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_reasoning_command.py
+- [[Create a minimal HermesCLI instance for banner testing.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_context_warning.py
+- [[Create a minimal HermesCLI instance for testing.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_background_tui_refresh.py
+- [[Create a minimal HermesCLI with only voice-related attrs initialized.      Uses]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[Create a minimal HermesCLI-like object for testing _handle_branch_command.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_branch_command.py
+- [[Create a minimal HermesCLI-like object with stream state.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_stream_delta_think_tag.py
+- [[Create a minimal agent with _build_assistant_message.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_reasoning_command.py
+- [[Create a minimal agent-like object with _vprint.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[Create a mock API response message.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_reasoning_command.py
+- [[Create a new session, preserving the old one for user modeling.          Creates]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/session.py
+- [[Create a real SessionDB for testing.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_branch_command.py
+- [[Create the AI peer in Honcho if it doesn't already exist.      Idempotent -- saf]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/cli.py
+- [[Cron subcommand for hermes CLI.  Handles standalone cron management commands lik]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/cron.py
+- [[Custom branch name should be used as the title.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_branch_command.py
+- [[DEFAULT_CONFIG in hermes_cliconfig.py includes resume_display.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_resume_display.py
+- [[Delete a session from local cache.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/session.py
+- [[Disable Honcho for the active profile.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/cli.py
+- [[Disable applies immediately (no confirmation prompt) and resets session.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_tools_command.py
+- [[Disable no longer uses input() — it applies directly.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_tools_command.py
+- [[Empty text + images should not be treated as a command.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[Enable Honcho for the active profile.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/cli.py
+- [[Enable applies immediately (no confirmation prompt) and resets session.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_tools_command.py
+- [[Ensure status bar fragments don't overflow the terminal width.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_status_bar.py
+- [[Even a non-OpenAI bare model passes through — user explicitly set it.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_codex_models.py
+- [[Even without a confirmation prompt, disable always resets the session.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_tools_command.py
+- [[Explicit peerName in config must not be replaced by gateway user_id.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_session.py
+- [[Fetch a peer card directly from the peer object.          This avoids relying on]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/session.py
+- [[Fetch and display peer cards for the active profile.      Uses get_or_create to]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/cli.py
+- [[Fetch representation + peer card directly from a peer object.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/session.py
+- [[Fetch the AI peer's current Honcho representation.          Returns]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/session.py
+- [[Fetch the user peer's card — a curated list of key facts.          Fast, no LLM]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/session.py
+- [[Fire a dialectic_query in a background thread, caching the result.          Non-]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/session.py
+- [[Fire get_prefetch_context in a background thread, caching the result.          N]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/session.py
+- [[Flush all pending unsynced messages for all cached sessions.          Called at]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/session.py
+- [[Gateway user_id is used as peer_name when no explicit peerName configured.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_session.py
+- [[Generic fix shown for unknown servers.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_context_warning.py
+- [[Get an existing session or create a new one.          Args             key Ses]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/session.py
+- [[Get message history for LLM context.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/session.py
+- [[Get or create a Honcho peer.          Peers are lazy -- no API call until first]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/session.py
+- [[Get or create a Honcho session with peers configured.          Returns]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/session.py
+- [[Gracefully shut down the async writer thread.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/session.py
+- [[Handle cron subcommands.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/cron.py
+- [[HermesCLI]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[HonchoSession]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/session.py
+- [[HonchoSessionManager]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/session.py
+- [[If _reload_mcp hangs, the config watcher times out and returns.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_stability.py
+- [[If an agent is active, branch should sync it to the new session.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_branch_command.py
+- [[If conversation_history is already set, _init_agent should not         reload fr]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_resume_display.py
+- [[If somehow in reasoning block at flush, content is recovered.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_stream_delta_think_tag.py
+- [[Images without text — text should be empty string.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[Initialize the session manager.          Args             honcho Optional Honc]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/session.py
+- [[Interactive Honcho setup wizard.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/cli.py
+- [[Internal write unsynced messages to Honcho synchronously.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/session.py
+- [[Invalid arguments should be rejected (parsed returns None).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_reasoning_command.py
+- [[Isolate HERMES_HOME so tests don't touch real config.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_context_warning.py
+- [[LM Studio-specific fix shown when port 1234 detected.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_context_warning.py
+- [[List all cached sessions.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/session.py
+- [[List all scheduled jobs.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/cron.py
+- [[List is read-only — self.enabled_toolsets must not change.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_tools_command.py
+- [[List known directory → session name mappings.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/cli.py
+- [[Manages conversation sessions using Honcho.      Runs alongside hermes' existing]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/session.py
+- [[Map current directory to a Honcho session name.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/cli.py
+- [[Minimal HermesCLI with mocked internals.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[No crash when _app is None (non-TUI mode).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_background_tui_refresh.py
+- [[No model configured (empty default) gets swapped for codex.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_codex_models.py
+- [[No model configured falls back to gpt-5.3-codex when API unreachable.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_codex_models.py
+- [[No warning at exactly 8192 — 8192 is borderline but included in warning.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_context_warning.py
+- [[No warning when context is 32k+.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_context_warning.py
+- [[No warning when context length is not yet known.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_context_warning.py
+- [[Normal _vprint output is shown when streaming is not active.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[Normal _vprint output is suppressed when streaming TTS is active.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[Ollama-specific fix shown when port 11434 detected.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_context_warning.py
+- [[Outside a TUI context (no running app), shutil must be used as fallback.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_status_bar.py
+- [[Pick a reasoning level for a dialectic query.          When dialecticDynamic is]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/session.py
+- [[Post-response reasoning display should be suppressed when reasoning     was alre]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_reasoning_command.py
+- [[Pre-fetch user and AI peer context from Honcho.          Fetches peer_representa]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/session.py
+- [[Queries exceeding dialectic_max_input_chars are truncated.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_session.py
+- [[Query Honcho's dialectic endpoint about a peer.          Runs an LLM on Honcho's]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/session.py
+- [[Quick commands must be checked before skill slash commands.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_quick_commands.py
+- [[Real think tags at block boundaries should still be caught.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_stream_delta_think_tag.py
+- [[Reasoning callback should fire when reasoning is extracted from inline think blo]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_reasoning_command.py
+- [[Regression test for 712 setup.py must import the correct function name.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_codex_models.py
+- [[Regression tests for loading feedback on slow slash commands.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_loading_indicator.py
+- [[Regular text input has no images.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[Resolve API key with host - root - env fallback.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/cli.py
+- [[Return (profile_name, host_key, host_block) for every known profile.      Reads]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/cli.py
+- [[Return an async mock that simulates a failed vision_analyze_tool call.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[Return an async mock that simulates a successful vision_analyze_tool call.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[Return and clear the cached context result for this session.          Returns em]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/session.py
+- [[Return and clear the cached dialectic result for this session.          Returns]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/session.py
+- [[Return the active Hermes profile name (respects --target-profile override).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/cli.py
+- [[Return the active Honcho config path for reading (instance-local or global).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/cli.py
+- [[Return the active Honcho host key, derived from the current Hermes profile.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/cli.py
+- [[Return the instance-local Honcho config path for writing.      Always returns $H]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/cli.py
+- [[Run _display_resumed_history and capture the Rich console output.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_resume_display.py
+- [[Run due jobs once and exit.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/cron.py
+- [[Sanitize an ID to match Honcho's pattern a-zA-Z0-9_-+]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/session.py
+- [[Save messages to Honcho, respecting write_frequency.          write_frequency mo]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/session.py
+- [[Seed AI peer identity or show both peer representations.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/cli.py
+- [[Seed the AI peer's Honcho representation from text content.          Useful for]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/session.py
+- [[Semantic search over Honcho session context.          Returns raw excerpts ranke]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/session.py
+- [[Setting an effort level should update reasoning_config.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_reasoning_command.py
+- [[Show cron execution status.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/cron.py
+- [[Show current Honcho config and connection status.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/cli.py
+- [[Show or set the recall mode.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/cli.py
+- [[Show or set token budget settings.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/cli.py
+- [[Show or update peer names and dialectic reasoning level.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/cli.py
+- [[Show peer identities across all profiles.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/cli.py
+- [[Simulate the full pipeline extraction - result dict - display.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_reasoning_command.py
+- [[Source check Ctrl+C voice cancel block must set         _voice_continuous = Fal]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[Source check _disable_voice_mode must call stop_playback().]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[Source check _show_voice_status must not hardcode Ctrl+B.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[Source check _show_voice_status must use load_config().]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[Source check _voice_stop_and_transcribe must set _voice_processing = True]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[Source check browser_tool.py must not call signal.signal()         for SIGINT o]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[Source check key handler must check _voice_processing before         starting a]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[Step-by-step migration guide OpenClaw native memory → Hermes + Honcho.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/cli.py
+- [[Store a prefetched context result in a thread-safe way.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/session.py
+- [[Store a prefetched dialectic result in a thread-safe way.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/session.py
+- [[Sync Honcho config to all existing profiles.      Scans all Hermes profiles and]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/cli.py
+- [[Sync Honcho host blocks for all profiles. Returns count of newly created blocks.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/cli.py
+- [[Test _build_assistant_message extracts inline think blocks as reasoning     wh]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_reasoning_command.py
+- [[Test _extract_reasoning with real provider response formats.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_reasoning_command.py
+- [[Test _handle_voice_command logic without full CLI setup.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[Test dict-format custom personalities with description, tone, style.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_personality_none.py
+- [[Test quick command dispatch in GatewayRunner._handle_message.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_quick_commands.py
+- [[Test quick command dispatch in HermesCLI.process_command.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_quick_commands.py
+- [[Test that (text, images) tuples are correctly unpacked and routed.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[Test that _linux_save dispatches correctly to WSL → Wayland → X11.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[Test the branch command logic for the CLI.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_branch_command.py
+- [[Test the CommandDef registration for branch.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_branch_command.py
+- [[Test the clipboard → state flow.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[Test the combined _handle_reasoning_command method.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_reasoning_command.py
+- [[Test vision-based image pre-processing for the CLI.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[TestAnsiRichTextHelper]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_skin_integration.py
+- [[TestAsyncWriterRetry]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_async_memory.py
+- [[TestAsyncWriterThread]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_async_memory.py
+- [[TestAutoAttachClipboardImageOnPaste]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[TestBackgroundCommandTuiRefresh]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_background_tui_refresh.py
+- [[TestBranchCommandCLI]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_branch_command.py
+- [[TestBranchCommandDef]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_branch_command.py
+- [[TestBrowserToolSignalHandlerRemoved]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[TestCLILoadingIndicator]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_loading_indicator.py
+- [[TestCLIPersonalityNone]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_personality_none.py
+- [[TestCLIPlanCommand]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_plan_command.py
+- [[TestCLIQuickCommands]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_quick_commands.py
+- [[TestCLIStatusBar]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_status_bar.py
+- [[TestCLIUsageReport]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_status_bar.py
+- [[TestChatTTSCleanupOnException]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[TestChromeDebugLaunch]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_browser_connect.py
+- [[TestChunkMessage]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_session.py
+- [[TestCliApprovalUi]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_approval_ui.py
+- [[TestCliSkinPromptIntegration]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_skin_integration.py
+- [[TestCollectQueryImages]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_image_command.py
+- [[TestCommandRegistered]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_reasoning_command.py
+- [[TestCompactBannerSkinIntegration]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/test_cli_skin_integration.py
+- [[TestConfigDefault_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_reasoning_command.py
+- [[TestConvertToPng]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[TestCtrlCResetsContinuousMode]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[TestDialecticInputGuard]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_session.py
+- [[TestDisableVoiceModeReal]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[TestDisableVoiceModeStopsTTS]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[TestDisplayResumedHistory]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_resume_display.py
+- [[TestEdgeTTSLazyImport]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[TestEnableVoiceModeReal]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[TestEndToEndPipeline]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_reasoning_command.py
+- [[TestExtractReasoningFormats]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_reasoning_command.py
+- [[TestFlushAll]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_async_memory.py
+- [[TestFlushRecovery]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_stream_delta_think_tag.py
+- [[TestFormatMigrationTranscript]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_session.py
+- [[TestGatewayPersonalityNone]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_personality_none.py
+- [[TestGatewayQuickCommands]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_quick_commands.py
+- [[TestHandleReasoningCommand]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_reasoning_command.py
+- [[TestHandleVoiceCommandReal]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[TestHasClipboardImage]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[TestHasClipboardImageWin32]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[TestHonchoSession]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_session.py
+- [[TestImageBadgeFormatting]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_image_command.py
+- [[TestImageCommand]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_image_command.py
+- [[TestInitAgentSkipsPreloaded]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_resume_display.py
+- [[TestInlineThinkBlockExtraction]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_reasoning_command.py
+- [[TestIsWsl_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[TestKeyHandlerNeverBlocks]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[TestLastReasoningInResult]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_reasoning_command.py
+- [[TestLinuxSave]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[TestLowContextWarning]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_context_warning.py
+- [[TestMCPLoopExceptionHandler]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_stability.py
+- [[TestMCPReloadTimeout]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_stability.py
+- [[TestMacosHasImage]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[TestMacosOsascript]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[TestMacosPngpaste]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[TestManagerCacheOps]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_session.py
+- [[TestMarkdownStripping]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[TestMemoryFileMigrationTargets]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_async_memory.py
+- [[TestNewConfigFieldDefaults]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_async_memory.py
+- [[TestNormalizeModelForProvider]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_codex_models.py
+- [[TestParseReasoningConfig]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_reasoning_command.py
+- [[TestPeerLookupHelpers]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_session.py
+- [[TestPersonalityDictFormat]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_personality_none.py
+- [[TestPrefetchCacheAccessors]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_async_memory.py
+- [[TestPreloadResumedSession]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_resume_display.py
+- [[TestPreprocessImagesWithVision]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[TestQueueRouting]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[TestRealReasoningBlock]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_stream_delta_think_tag.py
+- [[TestReasoningCallback]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_reasoning_command.py
+- [[TestReasoningCollapse]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_reasoning_command.py
+- [[TestReasoningCommand]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_reasoning_command.py
+- [[TestReasoningDeltasFiredFlag]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_reasoning_command.py
+- [[TestReasoningDisplayModeSelection]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_reasoning_command.py
+- [[TestReasoningPreviewBuffering]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_reasoning_command.py
+- [[TestReasoningShownThisTurnFlag]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_reasoning_command.py
+- [[TestRefreshLevelLock]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[TestResolveSessionNameTitle]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_async_memory.py
+- [[TestResumeDisplayConfig]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_resume_display.py
+- [[TestSanitizeId]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_session.py
+- [[TestSaveClipboardImage]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[TestSaveRouting]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_async_memory.py
+- [[TestSlashCommandPrefixMatching]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_prefix_matching.py
+- [[TestStatusBarWidthSource]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_status_bar.py
+- [[TestStdioPidTracking]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_stability.py
+- [[TestStreamingTTSActivation]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[TestStreamingTTSOutputStreamCleanup]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[TestTermuxImageHints]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_image_command.py
+- [[TestThinkTagInProse]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_stream_delta_think_tag.py
+- [[TestToolsModeInitBehavior]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_session.py
+- [[TestToolsSlashDisableWithReset]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_tools_command.py
+- [[TestToolsSlashEnableWithReset]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_tools_command.py
+- [[TestToolsSlashList]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_tools_command.py
+- [[TestToolsSlashNoSubcommand]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_tools_command.py
+- [[TestTryAttachClipboardImage]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[TestVoiceCommandParsing]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[TestVoiceMessagePrefix]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[TestVoiceSpeakResponseReal]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[TestVoiceStateLock]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[TestVoiceStatusUsesConfigKey]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[TestVoiceStopAndTranscribeReal]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[TestVoiceSubmission]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[TestVprintForceParameter]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[TestWaylandHasImage]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[TestWaylandSave]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[TestWindowsHasImage]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[TestWindowsSave]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[TestWriteFrequencyParsing]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_async_memory.py
+- [[TestWslHasImage]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[TestWslSave]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[TestXclipHasImage]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[TestXclipSave]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[Tests _disable_voice_mode with real CLI instance.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[Tests _enable_voice_mode with real CLI instance.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[Tests _handle_voice_command routing with real CLI instance.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[Tests _voice_speak_response with real CLI instance.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[Tests _voice_stop_and_transcribe with real CLI instance.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[Tests for personality none — clearing personality overlay.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_personality_none.py
+- [[Tests for tools slash command handler in the interactive CLI.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_tools_command.py
+- [[Tests for CLI status command behavior.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_status_command.py
+- [[Tests for CLI background command TUI refresh behavior.  Ensures the TUI is prope]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_background_tui_refresh.py
+- [[Tests for CLI browser CDP auto-launch helpers.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_browser_connect.py
+- [[Tests for CLI voice mode integration -- command parsing, markdown stripping, sta]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[Tests for MCP stability fixes — event loop handler, PID tracking, shutdown robus]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_stability.py
+- [[Tests for TUI refresh in background command output.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_background_tui_refresh.py
+- [[Tests for _stream_delta's handling of think tags in prose vs real reasoning bl]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_stream_delta_think_tag.py
+- [[Tests for clipboard image paste — clipboard extraction, multimodal conversion, a]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[Tests for session resume history display — _display_resumed_history() and _prelo]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_resume_display.py
+- [[Tests for slash command prefix matching in HermesCLI.process_command.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_prefix_matching.py
+- [[Tests for the branch (fork) command — session branching.  Verifies that - Bra]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_branch_command.py
+- [[Tests for the plan CLI slash command.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_plan_command.py
+- [[Tests for the async-memory Honcho improvements.  Covers   - write_frequency par]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_async_memory.py
+- [[Tests for the low context length warning in the CLI banner.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_context_warning.py
+- [[Tests for user-defined quick commands that bypass the agent loop.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_quick_commands.py
+- [[Tests that the CLI warns about low context lengths.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_context_warning.py
+- [[Text starting with  in a tuple should still be a command.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[The fork alias should resolve to 'branch'.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_branch_command.py
+- [[The Ctrl+B key handler runs in prompt_toolkit's event-loop thread.     Any block]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[The branch command should be in the Session category.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_branch_command.py
+- [[The branch command should be in the command registry.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_branch_command.py
+- [[The branch command should have 'fork' as an alias.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_branch_command.py
+- [[The new session should reference the original as parent.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_branch_command.py
+- [[The original session should be marked as ended with 'branched' reason.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_branch_command.py
+- [[The turn flag should be reset at the start of a new user turn.         This happ]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_reasoning_command.py
+- [[Total fragment text length must not exceed the width used to build them.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_status_bar.py
+- [[Two-turn conversation user → assistant → user → assistant.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_resume_display.py
+- [[Unix-like platforms should keep using SIGKILL for orphan cleanup.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_stability.py
+- [[Upload MEMORY.md and USER.md to Honcho as files.          Used when Honcho activ]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/session.py
+- [[Upload local session history to Honcho as a file.          Used when Honcho acti]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/session.py
+- [[Verify reasoning is in the COMMANDS dict.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_reasoning_command.py
+- [[Verify _parse_reasoning_config handles all effort levels.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_reasoning_command.py
+- [[Verify config default for show_reasoning.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_reasoning_command.py
+- [[Verify has_clipboard_image dispatches to _windows_has_image on win32.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[Verify initOnSessionStart controls session init timing in tools mode.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_session.py
+- [[Verify long reasoning is collapsed to 10 lines in the box.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_reasoning_command.py
+- [[Verify reasoning extraction from the messages list.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_reasoning_command.py
+- [[Verify reasoning_callback invocation.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_reasoning_command.py
+- [[Verify streaming TTS uses lazy imports to check availability.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[Verify subcommand extraction from voice commands.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[Verify that concurrent state changes don't corrupt state.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[Verify that critical error _vprint calls in run_agent.py         include force=T]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[Verify the auto-launch command has all required flags.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_browser_connect.py
+- [[Voice mode should inject instruction via user message prefix,     not by modifyi]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[Warning shown for 2048 tokens (common LM Studio default).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_context_warning.py
+- [[Warning shown when context is 4096 (Ollama default).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_context_warning.py
+- [[When ImageMagick convert fails, the original file must not be lost.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[When ImageMagick is not installed, the original file must not be lost.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[When ImageMagick times out, the original file must not be lost.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[When an assistant message has both text content AND tool_calls.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_resume_display.py
+- [[When both PNG and BMP are available, PNG should be preferred.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[When message is a list (multimodal), no prefix is added.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[When no streaming is active, callback always fires for structured         reason]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_reasoning_command.py
+- [[When prompt_toolkit reports a width, shutil.get_terminal_size must not be used.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_status_bar.py
+- [[When streaming already fired reasoning deltas, the post-stream         _build_as]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_reasoning_command.py
+- [[When streaming is active, callback should NEVER fire from         _build_assista]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_reasoning_command.py
+- [[When structured API reasoning exists, inline think blocks should NOT override.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_reasoning_command.py
+- [[When voice mode is active and message is str, agent_message         should have]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[When voice mode is off, message passes through unchanged.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[Windows-like signal modules without SIGKILL should fall back to SIGTERM.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_stability.py
+- [[With no args, should show current state (no crash).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_reasoning_command.py
+- [[Without a name, branch should auto-generate a title from the parent's title.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_branch_command.py
+- [[Write a conclusion about the user back to Honcho.          Conclusions are facts]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/session.py
+- [[_FakeBuffer]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_approval_ui.py
+- [[_accent_hex()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[_active_profile_name()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/cli.py
+- [[_all_profile_host_configs()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/cli.py
+- [[_assert_chrome_debug_cmd()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_browser_connect.py
+- [[_attach_agent()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_status_bar.py
+- [[_build_assistant_message should not re-fire reasoning_callback when     reasonin]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_reasoning_command.py
+- [[_build_compact_banner()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[_build_status_bar_text() must also prefer prompt_toolkit width.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_status_bar.py
+- [[_busy_command()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[_check_config_mcp_changes uses a timeout on _reload_mcp.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_stability.py
+- [[_cleanup_worktree()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[_cmd_status_all()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/cli.py
+- [[_collect_query_images()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[_config_path()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/cli.py
+- [[_cprint()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[_cron_api()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/cron.py
+- [[_detect_file_drop()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[_display_resumed_history() renders a Rich panel with conversation recap.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_resume_display.py
+- [[_enable_voice_mode should NOT modify self.system_prompt or         agent.ephemer]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[_ensure_mcp_loop installs the exception handler on the new loop.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_stability.py
+- [[_ensure_peer_exists()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/cli.py
+- [[_ensure_sdk_installed()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/cli.py
+- [[_flush_stream should recover content from false-positive reasoning blocks.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_stream_delta_think_tag.py
+- [[_format_image_attachment_badges()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[_get_chrome_debug_candidates()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[_get_plugin_cmd_handler_names()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[_get_tui_terminal_width()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[_git_repo_root()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[_host_key()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/cli.py
+- [[_init_agent() should skip DB load when history is already populated.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_resume_display.py
+- [[_isolate()_3]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_context_warning.py
+- [[_job_action()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/cron.py
+- [[_kill_orphaned_mcp_children does nothing when no PIDs tracked.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_stability.py
+- [[_kill_orphaned_mcp_children gracefully handles already-dead PIDs.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_stability.py
+- [[_large_history()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_resume_display.py
+- [[_load_prefill_messages()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[_local_config_path()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/cli.py
+- [[_looks_like_slash_command()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[_make_cli()_7]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_background_tui_refresh.py
+- [[_make_cli()_11]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_image_command.py
+- [[_make_cli()_10]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_plan_command.py
+- [[_make_cli()_12]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_prefix_matching.py
+- [[_make_cli()_5]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_status_bar.py
+- [[_make_cli()_9]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_status_command.py
+- [[_make_cli()_4]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_tools_command.py
+- [[_make_cli()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_codex_models.py
+- [[_make_cli()_3]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_resume_display.py
+- [[_make_cli_stub()_2]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_approval_ui.py
+- [[_make_cli_stub()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_skin_integration.py
+- [[_make_cli_stub()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_stream_delta_think_tag.py
+- [[_make_event()_22]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_reasoning_command.py
+- [[_make_image()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_image_command.py
+- [[_make_manager()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_async_memory.py
+- [[_make_plan_skill()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_plan_command.py
+- [[_make_runner()_21]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_reasoning_command.py
+- [[_make_session()_2]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_async_memory.py
+- [[_make_voice_cli()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[_mcp_loop_exception_handler suppresses benign 'Event loop is closed'.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_stability.py
+- [[_multimodal_history()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_resume_display.py
+- [[_normalize_model_for_provider() trusts user-selected models.      Only two thing]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_codex_models.py
+- [[_normalize_skills()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/cron.py
+- [[_on_reasoning shows max 5 lines.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_reasoning_command.py
+- [[_parse_reasoning_config()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[_parse_service_tier_config()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[_parse_skills_argument()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[_path_is_within_root()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[_preload_resumed_session() loads session from DB early.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_resume_display.py
+- [[_printed_plain()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_quick_commands.py
+- [[_prompt()_3]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/cli.py
+- [[_prune_orphaned_branches()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[_prune_stale_worktrees()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[_read_config()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/cli.py
+- [[_reasoning_shown_this_turn must NOT be cleared by         _reset_stream_state (c]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_reasoning_command.py
+- [[_resolve_api_key()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/cli.py
+- [[_resolve_attachment_path()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[_resolve_personality_prompt()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[_rich_text_from_ansi()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[_run_cleanup()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[_setup_worktree()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[_should_auto_attach_clipboard_image_on_paste()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[_show_peer_cards()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/cli.py
+- [[_simple_history()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_resume_display.py
+- [[_snapshot_child_pids and _stdio_pids track subprocess PIDs.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_stability.py
+- [[_split_path_input()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[_status_bar_display_width()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[_strip_markdown_for_tts does NOT truncate — that's the caller's job.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[_termux_example_image_path()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[_tool_call_history()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_resume_display.py
+- [[_trim_status_bar_text()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[_try_launch_chrome_debug()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[_vprint should suppress output during streaming TTS unless force=True.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[_write_config()_3]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/cli.py
+- [[`think`' should NOT trigger reasoning.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_stream_delta_think_tag.py
+- [[anthropicclaude-opus-4.6 → claude-opus-4.6 (strip prefix only).         User ex]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_codex_models.py
+- [[browser_tool.py must NOT register SIGINTSIGTERM handlers that call     sys.exit]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[cli()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[cli.py]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/cli.py
+- [[cli.py load_cli_config defaults include resume_display.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_resume_display.py
+- [[cli_instance()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_branch_command.py
+- [[cli_obj()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_context_warning.py
+- [[clone_honcho_for_profile()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/cli.py
+- [[cmd_disable()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/cli.py
+- [[cmd_enable()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/cli.py
+- [[cmd_identity()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/cli.py
+- [[cmd_map()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/cli.py
+- [[cmd_migrate()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/cli.py
+- [[cmd_mode()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/cli.py
+- [[cmd_peer()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/cli.py
+- [[cmd_peers()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/cli.py
+- [[cmd_sessions()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/cli.py
+- [[cmd_setup()_2]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/cli.py
+- [[cmd_status()_2]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/cli.py
+- [[cmd_sync()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/cli.py
+- [[cmd_tokens()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/cli.py
+- [[conversation_history should contain the original message,         not the prefix]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[cron.py]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/cron.py
+- [[cron_command()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/cron.py
+- [[cron_create()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/cron.py
+- [[cron_edit()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/cron.py
+- [[cron_list()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/cron.py
+- [[cron_status()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/cron.py
+- [[cron_tick()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/cron.py
+- [[force=True bypasses the streaming suppression.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[force=True works normally when not streaming (no regression).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[gpt-5.4 (no 'codex' suffix) passes through — user chose it.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_codex_models.py
+- [[honcho_command()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/cli.py
+- [[load_cli_config()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[main()_3]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[openaigpt-5.4 → gpt-5.4 (strip prefix, keep model).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_codex_models.py
+- [[register_cli()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/cli.py
+- [[resume_display config option defaults and behavior.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_resume_display.py
+- [[save_config_value()]] - code - /home/tsukii0607/.hermes/hermes-agent/cli.py
+- [[session_db()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_branch_command.py
+- [[some text think' should NOT trigger reasoning.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_stream_delta_think_tag.py
+- [[sync_honcho_profiles_quiet()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/cli.py
+- [[test_active_recording_cancelled()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[test_all_flags_reset()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[test_already_enabled_noop()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[test_async_memory.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_async_memory.py
+- [[test_auto_tts_from_config()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[test_branch_command.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_branch_command.py
+- [[test_cli_approval_ui.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_approval_ui.py
+- [[test_cli_background_tui_refresh.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_background_tui_refresh.py
+- [[test_cli_browser_connect.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_browser_connect.py
+- [[test_cli_context_warning.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_context_warning.py
+- [[test_cli_image_command.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_image_command.py
+- [[test_cli_loading_indicator.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_loading_indicator.py
+- [[test_cli_plan_command.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_plan_command.py
+- [[test_cli_prefix_matching.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_prefix_matching.py
+- [[test_cli_skin_integration.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_skin_integration.py
+- [[test_cli_status_bar.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_status_bar.py
+- [[test_cli_status_command.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_status_command.py
+- [[test_cli_tools_command.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_tools_command.py
+- [[test_clipboard.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_clipboard.py
+- [[test_code_blocks_removed()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[test_codex_models.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_codex_models.py
+- [[test_config_exception_still_enables()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[test_continuous_no_restart_on_success()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[test_continuous_restarts_on_no_speech()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[test_default_clears_ephemeral_prompt()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_personality_none.py
+- [[test_early_return_when_tts_off()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[test_empty_after_strip_returns_early()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[test_empty_transcript_not_queued()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[test_env_check_fails()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[test_exception_caught()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[test_exception_sets_done_event()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[test_exec_command_returns_output()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_quick_commands.py
+- [[test_gateway_config_object_supports_quick_commands()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_quick_commands.py
+- [[test_get_codex_model_ids_adds_forward_compat_models_from_templates()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_codex_models.py
+- [[test_get_codex_model_ids_falls_back_to_curated_defaults()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_codex_models.py
+- [[test_get_codex_model_ids_prioritizes_default_and_cache()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_codex_models.py
+- [[test_guard_not_recording()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[test_handle_reasoning_command_updates_config_and_cache()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_reasoning_command.py
+- [[test_list_includes_none()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_personality_none.py
+- [[test_long_text_truncated()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[test_markdown_stripped()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[test_mcp_stability.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_stability.py
+- [[test_model_command_uses_runtime_access_token_for_codex_list()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_codex_models.py
+- [[test_no_auto_tts_default()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[test_no_recorder_no_crash()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[test_no_recorder_returns_early()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[test_no_speech_detected()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[test_none_clears_ephemeral_prompt()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_personality_none.py
+- [[test_off_calls_disable()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[test_on_calls_enable()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[test_pending_reasoning_flushes_when_thinking_stops()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_reasoning_command.py
+- [[test_personality_none.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_personality_none.py
+- [[test_play_audio_called()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[test_process_command_status_dispatches_without_toggling_status_bar()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_status_command.py
+- [[test_processing_flag_cleared()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[test_quick_commands.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_quick_commands.py
+- [[test_reasoning_command.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_reasoning_command.py
+- [[test_reasoning_command_reloads_current_state_from_config()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_reasoning_command.py
+- [[test_reasoning_flush_threshold_tracks_terminal_width()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_reasoning_command.py
+- [[test_reasoning_in_help_output()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_reasoning_command.py
+- [[test_reasoning_preview_compacts_newlines_and_wraps_to_terminal()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_reasoning_command.py
+- [[test_requirements_fail()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[test_resume_display.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_resume_display.py
+- [[test_setup_wizard_codex_import_resolves()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_codex_models.py
+- [[test_show_session_status_prints_gateway_style_summary()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_status_command.py
+- [[test_status_calls_show()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[test_status_command_is_available_in_cli_registry()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_status_command.py
+- [[test_status_prefix_prefers_status_command_over_statusbar_toggle()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_status_command.py
+- [[test_statusbar_still_toggles_visibility()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_status_command.py
+- [[test_stop_playback_called()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[test_stop_playback_exception_swallowed()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[test_stream_delta_think_tag.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_stream_delta_think_tag.py
+- [[test_streamed_reasoning_chunks_wait_for_boundary()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_reasoning_command.py
+- [[test_streaming_reasoning_sets_turn_flag()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_reasoning_command.py
+- [[test_stt_model_from_config()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[test_success_sets_voice_mode()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[test_successful_transcription_queues_input()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[test_timeout_returns_error()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_quick_commands.py
+- [[test_toggle_off_when_enabled()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[test_toggle_on_when_disabled()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[test_transcription_failure()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[test_tts_calls_toggle()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[test_tts_done_event_set()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[test_turn_flag_cleared_before_new_turn()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_reasoning_command.py
+- [[test_turn_flag_survives_reset_stream_state()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_reasoning_command.py
+- [[test_unknown_shows_none_in_available()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_personality_none.py
+- [[test_unknown_subcommand()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[test_unsupported_type_returns_error()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_quick_commands.py
+- [[test_voice_cli_integration.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[textn  think' should trigger reasoning block.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_stream_delta_think_tag.py
+- [[textnthink' should trigger reasoning block.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_stream_delta_think_tag.py
+- [[tools + initOnSessionStart=false → session NOT initialized after initialize().]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_session.py
+- [[tools + initOnSessionStart=true → session IS initialized after initialize().]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_session.py
+- [[tools mode with eager init still returns empty from prefetch() (no auto-injectio]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_session.py
+- [[tools mode with lazy init also returns empty from prefetch().]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_session.py
+- [[use_streaming_tts should be True when provider is elevenlabs         and both la]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[use_streaming_tts stays False when elevenlabs import fails.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[use_streaming_tts stays False when provider is not elevenlabs.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+- [[use_streaming_tts stays False when sounddevice import fails.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_voice_cli_integration.py
+
+## Live Query (requires Dataview plugin)
+
+```dataview
+TABLE source_file, type FROM #community/Community_3
+SORT file.name ASC
+```
+
+## Connections to other communities
+- 222 edges to [[_COMMUNITY_Community 1]]
+- 56 edges to [[_COMMUNITY_Community 2]]
+- 41 edges to [[_COMMUNITY_Community 0]]
+- 22 edges to [[_COMMUNITY_Community 5]]
+- 5 edges to [[_COMMUNITY_Community 14]]
+- 5 edges to [[_COMMUNITY_Community 15]]
+- 1 edge to [[_COMMUNITY_Community 94]]
+- 1 edge to [[_COMMUNITY_Community 20]]
+- 1 edge to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 10]]
+- 1 edge to [[_COMMUNITY_Community 144]]
+- 1 edge to [[_COMMUNITY_Community 13]]
+
+## Top bridge nodes
+- [[cli.py]] - degree 87, connects to 7 communities
+- [[HermesCLI]] - degree 453, connects to 4 communities
+- [[HonchoSessionManager]] - degree 111, connects to 4 communities
+- [[HonchoSession]] - degree 34, connects to 3 communities
+- [[ChatConsole]] - degree 20, connects to 3 communities

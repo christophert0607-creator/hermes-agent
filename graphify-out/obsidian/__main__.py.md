@@ -1,0 +1,87 @@
+---
+source_file: "/home/tsukii0607/.hermes/hermes-agent/acp_adapter/__main__.py"
+type: "code"
+community: "Community 1"
+location: "L1"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_1
+---
+
+# __main__.py
+
+## Connections
+- [[Allow running the ACP adapter as ``python -m acp_adapter``.]] - `rationale_for` [EXTRACTED]
+- [[_add_upstream_remote()]] - `contains` [EXTRACTED]
+- [[_apply_profile_override()]] - `contains` [EXTRACTED]
+- [[_clear_bytecode_cache()]] - `contains` [EXTRACTED]
+- [[_coalesce_session_name_args()]] - `contains` [EXTRACTED]
+- [[_count_commits_between()]] - `contains` [EXTRACTED]
+- [[_current_reasoning_effort()_1]] - `contains` [EXTRACTED]
+- [[_gateway_prompt()]] - `contains` [EXTRACTED]
+- [[_get_origin_url()]] - `contains` [EXTRACTED]
+- [[_has_any_provider_configured()]] - `contains` [EXTRACTED]
+- [[_has_upstream_remote()]] - `contains` [EXTRACTED]
+- [[_install_python_dependencies_with_optional_fallback()]] - `contains` [EXTRACTED]
+- [[_invalidate_update_cache()]] - `contains` [EXTRACTED]
+- [[_is_fork()]] - `contains` [EXTRACTED]
+- [[_load_installable_optional_extras()]] - `contains` [EXTRACTED]
+- [[_mark_skip_upstream_prompt()]] - `contains` [EXTRACTED]
+- [[_model_flow_anthropic()]] - `contains` [EXTRACTED]
+- [[_model_flow_api_key_provider()]] - `contains` [EXTRACTED]
+- [[_model_flow_copilot()]] - `contains` [EXTRACTED]
+- [[_model_flow_copilot_acp()]] - `contains` [EXTRACTED]
+- [[_model_flow_custom()]] - `contains` [EXTRACTED]
+- [[_model_flow_kimi()]] - `contains` [EXTRACTED]
+- [[_model_flow_named_custom()]] - `contains` [EXTRACTED]
+- [[_model_flow_nous()]] - `contains` [EXTRACTED]
+- [[_model_flow_openai_codex()]] - `contains` [EXTRACTED]
+- [[_model_flow_openrouter()]] - `contains` [EXTRACTED]
+- [[_model_flow_qwen_oauth()]] - `contains` [EXTRACTED]
+- [[_print_stash_cleanup_guidance()]] - `contains` [EXTRACTED]
+- [[_prompt_provider_choice()]] - `contains` [EXTRACTED]
+- [[_prompt_reasoning_effort_selection()]] - `contains` [EXTRACTED]
+- [[_relative_time()]] - `contains` [EXTRACTED]
+- [[_remove_custom_provider()]] - `contains` [EXTRACTED]
+- [[_require_tty()]] - `contains` [EXTRACTED]
+- [[_resolve_last_cli_session()]] - `contains` [EXTRACTED]
+- [[_resolve_session_by_name_or_id()]] - `contains` [EXTRACTED]
+- [[_resolve_stash_selector()]] - `contains` [EXTRACTED]
+- [[_restore_stashed_changes()]] - `contains` [EXTRACTED]
+- [[_run_anthropic_oauth_flow()]] - `contains` [EXTRACTED]
+- [[_save_custom_provider()]] - `contains` [EXTRACTED]
+- [[_session_browse_picker()]] - `contains` [EXTRACTED]
+- [[_set_reasoning_effort()_1]] - `contains` [EXTRACTED]
+- [[_should_skip_upstream_prompt()]] - `contains` [EXTRACTED]
+- [[_stash_local_changes_if_needed()]] - `contains` [EXTRACTED]
+- [[_sync_fork_with_upstream()]] - `contains` [EXTRACTED]
+- [[_sync_with_upstream_if_needed()]] - `contains` [EXTRACTED]
+- [[_update_via_zip()]] - `contains` [EXTRACTED]
+- [[cmd_auth()]] - `contains` [EXTRACTED]
+- [[cmd_chat()]] - `contains` [EXTRACTED]
+- [[cmd_completion()]] - `contains` [EXTRACTED]
+- [[cmd_config()]] - `contains` [EXTRACTED]
+- [[cmd_cron()]] - `contains` [EXTRACTED]
+- [[cmd_doctor()]] - `contains` [EXTRACTED]
+- [[cmd_dump()]] - `contains` [EXTRACTED]
+- [[cmd_gateway()]] - `contains` [EXTRACTED]
+- [[cmd_login()]] - `contains` [EXTRACTED]
+- [[cmd_logout()]] - `contains` [EXTRACTED]
+- [[cmd_logs()]] - `contains` [EXTRACTED]
+- [[cmd_model()]] - `contains` [EXTRACTED]
+- [[cmd_profile()]] - `contains` [EXTRACTED]
+- [[cmd_setup()_1]] - `contains` [EXTRACTED]
+- [[cmd_status()_1]] - `contains` [EXTRACTED]
+- [[cmd_uninstall()]] - `contains` [EXTRACTED]
+- [[cmd_update()_1]] - `contains` [EXTRACTED]
+- [[cmd_version()]] - `contains` [EXTRACTED]
+- [[cmd_webhook()]] - `contains` [EXTRACTED]
+- [[cmd_whatsapp()]] - `contains` [EXTRACTED]
+- [[entry.py]] - `imports_from` [EXTRACTED]
+- [[hermes_constants.py]] - `imports_from` [EXTRACTED]
+- [[hermes_logging.py]] - `imports_from` [EXTRACTED]
+- [[main()_6]] - `contains` [EXTRACTED]
+- [[select_provider_and_model()]] - `contains` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_1

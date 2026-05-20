@@ -1,0 +1,438 @@
+{
+  "chunk_id": "chunk6",
+  "source": "kiro-quant-backup-legacy/logs/HOURLY_REVIEW_20260311_1935 to HOURLY_REVIEW_20260318_2022",
+  "file_count": 82,
+  "date_range": {
+    "start": "2026-03-11T11:35:00Z",
+    "end": "2026-03-18T12:22:00Z"
+  },
+  "nodes": [
+    {
+      "id": "C6_N001",
+      "name": "US Trading Loop (V2)",
+      "type": "component",
+      "description": "Legacy US market trading loop (quant_v2.py), last active 2026-03-06",
+      "status": "stale_inactive",
+      "symbols": ["TSLA", "F", "NVDA"],
+      "mode": "SIMULATE",
+      "data_source": "MASSIVE (fallback from Futu)"
+    },
+    {
+      "id": "C6_N002",
+      "name": "V3 Pipeline",
+      "type": "component",
+      "description": "V3 live trading pipeline (v3_launcher.py), took over from V2 around Mar 14-17",
+      "status": "active",
+      "profile": "lite/standard",
+      "symbols": ["TSLA", "TSLL", "NVDA", "AMD", "META", "AAPL", "COIN", "GOOGL", "AMZN", "00700", "09988"],
+      "mode": "PAPER",
+      "data_source": "yfinance (primary), Finnhub (secondary), FutuOpenD (when available)"
+    },
+    {
+      "id": "C6_N003",
+      "name": "FutuOpenD Connection Failure",
+      "type": "error",
+      "description": "FutuOpenD server repeatedly rejecting connections (RemoteClose), causing reconnect loop",
+      "status": "persistent_issue",
+      "first_seen": "2026-03-13T12:43:00Z",
+      "root_cause": "FutuOpenD service not running on Windows host or network blocked",
+      "impact": "V3 pipeline stuck in reconnect loop, wasting CPU cycles",
+      "connection_attempts_observed": "3800+ attempts over 2+ days",
+      "reconnect_interval": "~10 seconds (no backoff)",
+      "pattern": "on_disconnect: Disconnected: conn=N reason=RemoteClose"
+    },
+    {
+      "id": "C6_N004",
+      "name": "Reconnect Backoff Reset Bug",
+      "type": "bug",
+      "description": "Exponential backoff counter resets on each reconnect() call instead of persisting",
+      "status": "identified_not_fixed",
+      "location": "v3_pipeline/core/futu_connector.py lines 287-303",
+      "root_cause": "for attempt in range(1, max_retries+1) starts fresh each call",
+      "proposed_fix": "Add instance-level _reconnect_attempts counter",
+      "impact": "Tight reconnect loop that never reaches longer delays"
+    },
+    {
+      "id": "C6_N005",
+      "name": "Cron Path Misconfiguration",
+      "type": "configuration_error",
+      "description": "Cron job points to futu-api/ but actual code is in kiro-quant/",
+      "status": "persistent_issue",
+      "cron_points_to": "/home/tsukii0607/.openclaw/workspace/skills/futu-api/",
+      "actual_location": "/home/tsukii0607/.openclaw/workspace/skills/kiro-quant/",
+      "impact": "Hourly reviews run on wrong directory, creating orphan files",
+      "action_required": "哥哥大人 needs to fix cron job path"
+    },
+    {
+      "id": "C6_N006",
+      "name": "Paper Cash Depletion (Early Period)",
+      "type": "issue",
+      "description": "Paper trading cash depleted to HKD 2,669 (needed ~HKD 10k for trades)",
+      "status": "resolved",
+      "first_seen": "2026-03-13T21:55:00Z",
+      "resolved_by": "2026-03-14 ~15:33 when paper cash replenished to HKD 99,767"
+    },
+    {
+      "id": "C6_N007",
+      "name": "State.json Staleness",
+      "type": "issue",
+      "description": "state.json not synced from V3 pipeline, shows stale date (Mar 12 vs current)",
+      "status": "known_limitation",
+      "note": "V3 uses internal in-memory state tracking, not writing to state.json"
+    },
+    {
+      "id": "C6_N008",
+      "name": "Log Bloat",
+      "type": "issue",
+      "description": "v3_live logs accumulated to 520MB+ across multiple files",
+      "status": "ongoing",
+      "observed_max": "~520MB total (Mar 13)",
+      "current_active_log": "~3-5MB (Mar 14-18 after rotation attempts)",
+      "recommendation": "Implement RotatingFileHandler with 10MB max, 5 backups"
+    },
+    {
+      "id": "C6_N009",
+      "name": "US.F Short Position Issue",
+      "type": "error",
+      "description": "US.F has stuck short position (-1 share) that cannot be closed",
+      "status": "persistent",
+      "first_seen": "2026-03-11T19:35:00Z",
+      "error_message": "持有空头，请先平仓再买入多头 (ShortPositionExists)",
+      "root_cause": "Simulated account has special restriction on short covering",
+      "impact": "Cannot trade US.F, capital idle"
+    },
+    {
+      "id": "C6_N010",
+      "name": "TSLA Model Low Accuracy",
+      "type": "error",
+      "description": "TSLA model accuracy at 48.31%, near random guessing (50%)",
+      "status": "known_issue",
+      "first_seen": "2026-03-11T19:35:00Z",
+      "model_accuracy_tSLA": 0.4831,
+      "model_accuracy_F": 0.6292,
+      "model_accuracy_NVDA": 0.5281,
+      "recommended_action": "Retrain with different features, adjust threshold to 65-70%"
+    },
+    {
+      "id": "C6_N011",
+      "name": "IndentationError (Historical)",
+      "type": "error",
+      "description": "IndentationError in quant_v2.py line 142 - model.fit() had unexpected indent",
+      "status": "resolved",
+      "first_seen": "2026-03-11T19:35:00Z",
+      "resolved_by": "2026-03-12 (verified in review)"
+    },
+    {
+      "id": "C6_N012",
+      "name": "HK Trading Loop",
+      "type": "component",
+      "description": "HK market trading via V3 pipeline (00700.HK, 09988.HK)",
+      "status": "active",
+      "symbols": ["00700", "09988"],
+      "positions_held": {
+        "00700": {"qty": 6, "avg_cost": 562.0},
+        "09988": {"qty": 20, "avg_cost": 134.2}
+      }
+    },
+    {
+      "id": "C6_N013",
+      "name": "V3.6 Feature: Kelly Position Sizer",
+      "type": "component",
+      "description": "Kelly formula-based position sizing integrated in V3.6 risk system",
+      "status": "active",
+      "kelly_factor": 0.5,
+      "fallback": "Fixed proportion when Kelly fails"
+    },
+    {
+      "id": "C6_N014",
+      "name": "V3.6 Feature: VaR/CVaR Risk Controls",
+      "type": "component",
+      "description": "Value-at-Risk and Conditional VaR risk measurement integrated",
+      "status": "active"
+    },
+    {
+      "id": "C6_N015",
+      "name": "NaN Prediction Issue",
+      "type": "error",
+      "description": "Model prediction returned NaN for inverse transform (scaled=-0.033977, inverse=nan)",
+      "status": "identified_with_fallback",
+      "first_seen": "2026-03-17T22:22:00Z",
+      "root_cause": "Scaler state mismatch or model weight corruption",
+      "location": "v3_pipeline/models/manager.py",
+      "fallback_mechanism": "Uses latest price when prediction is NaN (lines 495-505)"
+    },
+    {
+      "id": "C6_N016",
+      "name": "Input Dim Drift",
+      "type": "warning",
+      "description": "Data dimension changed from 10 to 25, triggering automatic model channel rebuild",
+      "status": "resolved_by_automatic_rebuild",
+      "first_seen": "2026-03-17T22:22:00Z",
+      "auto_action": "ModelManager rebuilds KiroLSTM channels to match new dimension"
+    },
+    {
+      "id": "C6_N017",
+      "name": "Quote Fetch Timeout",
+      "type": "warning",
+      "description": "Quote fetch exceeded 10 second timeout for multiple stocks",
+      "status": "handled",
+      "timeout_seconds": 10.0,
+      "impact": "Using fallback data source"
+    },
+    {
+      "id": "C6_N018",
+      "name": "Stale Bytecode Cache Crash",
+      "type": "error",
+      "description": "AttributeError: 'LiveTradingLoop' object has no attribute '_sync_broker_state'",
+      "status": "resolved",
+      "first_seen": "2026-03-16T03:55:00Z",
+      "root_cause": "Stale .pyc bytecode cache from previous imports",
+      "resolution": "Cleared all __pycache__ directories",
+      "fix_applied": "2026-03-16T03:55:00Z"
+    },
+    {
+      "id": "C6_N019",
+      "name": "Pattern Detection - Unknown",
+      "type": "warning",
+      "description": "Model returns 'Unknown' pattern with 0% confidence",
+      "status": "observed",
+      "first_seen": "2026-03-14T18:50:00Z",
+      "possible_cause": "May need model retraining or feature engineering update"
+    },
+    {
+      "id": "C6_N020",
+      "name": "Daily PnL Tracker",
+      "type": "component",
+      "description": "Tracks daily realized P&L from paper trades",
+      "status": "active",
+      "observed_pnl": {
+        "2026-03-17": 18.10,
+        "realized_pnl_total": -56.66,
+        "note": "Includes transaction costs"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "C6_E001",
+      "source": "C6_N003",
+      "target": "C6_N004",
+      "relationship": "compounds_into",
+      "description": "FutuOpenD failure + backoff reset bug together cause infinite reconnect loop"
+    },
+    {
+      "id": "C6_E002",
+      "source": "C6_N005",
+      "target": "C6_N007",
+      "relationship": "causes",
+      "description": "Cron path misconfiguration causes reviews to run on wrong directory, orphan files created"
+    },
+    {
+      "id": "C6_E003",
+      "source": "C6_N015",
+      "target": "C6_N016",
+      "relationship": "possibly_related",
+      "description": "NaN prediction may be related to input dimension drift"
+    },
+    {
+      "id": "C6_E004",
+      "source": "C6_N018",
+      "target": "C6_N003",
+      "relationship": "precedes",
+      "description": "Stale bytecode crash on Mar 16 preceded extended FutuOpenD reconnect loop issues"
+    },
+    {
+      "id": "C6_E005",
+      "source": "C6_N002",
+      "target": "C6_N012",
+      "relationship": "includes",
+      "description": "V3 Pipeline includes HK market trading for 00700 and 09988 stocks"
+    },
+    {
+      "id": "C6_E006",
+      "source": "C6_N002",
+      "target": "C6_N013",
+      "relationship": "includes",
+      "description": "V3 Pipeline includes Kelly position sizing component"
+    },
+    {
+      "id": "C6_E007",
+      "source": "C6_N002",
+      "target": "C6_N014",
+      "relationship": "includes",
+      "description": "V3 Pipeline includes VaR/CVaR risk control component"
+    },
+    {
+      "id": "C6_E008",
+      "source": "C6_N002",
+      "target": "C6_N006",
+      "relationship": "resolved",
+      "description": "V3 Pipeline (after Mar 14 ~15:33) resolved paper cash depletion issue"
+    }
+  ],
+  "key_decisions": [
+    {
+      "id": "C6_D001",
+      "timestamp": "2026-03-11T19:35:00Z",
+      "decision": "Identify P0 issues: IndentationError, US.F short position, TSLA model 48% accuracy",
+      "action": "Report to 哥哥大人 for manual intervention"
+    },
+    {
+      "id": "C6_D002",
+      "timestamp": "2026-03-12T10:58:00Z",
+      "decision": "Apply 4 non-destructive improvements: training exception handler, feature importance logging, timestamp handling, NoPosition log suppression",
+      "action": "Enhance robustness without breaking existing functionality"
+    },
+    {
+      "id": "C6_D003",
+      "timestamp": "2026-03-13T22:53:00Z",
+      "decision": "Identify backoff reset bug as root cause of reconnect loop (HIGH priority)",
+      "action": "Propose persistent reconnect counter fix in futu_connector.py"
+    },
+    {
+      "id": "C6_D004",
+      "timestamp": "2026-03-14T13:22:00Z",
+      "decision": "V3 pipeline restarted successfully with PID 651592, yfinance fallback active",
+      "action": "Continue paper trading in degraded but functional mode"
+    },
+    {
+      "id": "C6_D005",
+      "timestamp": "2026-03-14T15:33:00Z",
+      "decision": "Paper cash replenished to HKD 99,767, NVDA trades executed (BUY 6 @ $180.35, SELL 6 @ $180.17)",
+      "action": "System returning to normal paper trading operation"
+    },
+    {
+      "id": "C6_D006",
+      "timestamp": "2026-03-16T03:55:00Z",
+      "decision": "Clear __pycache__ to resolve AttributeError on _sync_broker_state",
+      "action": "Cache cleared, restart required to verify fix"
+    },
+    {
+      "id": "C6_D007",
+      "timestamp": "2026-03-17T21:22:00Z",
+      "decision": "V3.6 integration confirmed: Kelly formula, VaR/CVaR, Monte Carlo all functional",
+      "action": "HK stocks (00700, 09988) positions maintained, daily PnL +$18.10"
+    },
+    {
+      "id": "C6_D008",
+      "timestamp": "2026-03-17T22:22:00Z",
+      "decision": "Investigate NaN prediction issue - model inverse transform failed",
+      "action": "Confirm NaN fallback mechanism exists in manager.py lines 495-505"
+    }
+  ],
+  "agent_actions": [
+    {
+      "id": "C6_A001",
+      "timestamp": "2026-03-12T10:58:00Z",
+      "action": "Added Model Training Exception Handler to quant_v2.py",
+      "type": "code_improvement"
+    },
+    {
+      "id": "C6_A002",
+      "timestamp": "2026-03-12T10:58:00Z",
+      "action": "Added Feature Importance Logging to model training",
+      "type": "code_improvement"
+    },
+    {
+      "id": "C6_A003",
+      "timestamp": "2026-03-12T10:58:00Z",
+      "action": "Fixed State Timestamp Handling - added validation for timestamp sanity",
+      "type": "code_improvement"
+    },
+    {
+      "id": "C6_A004",
+      "timestamp": "2026-03-12T10:58:00Z",
+      "action": "Added Optional NoPosition Log Suppression option in config.py",
+      "type": "configuration"
+    },
+    {
+      "id": "C6_A005",
+      "timestamp": "2026-03-16T03:55:00Z",
+      "action": "Cleared all __pycache__ directories to fix stale bytecode AttributeError",
+      "type": "maintenance"
+    },
+    {
+      "id": "C6_A006",
+      "timestamp": "2026-03-14T13:22:00Z",
+      "action": "Verified new V3 process started (PID 651592) with yfinance fallback",
+      "type": "verification"
+    }
+  ],
+  "errors": [
+    {
+      "id": "C6_ERR001",
+      "error": "IndentationError: unexpected indent in quant_v2.py line 142",
+      "type": "syntax_error",
+      "status": "resolved",
+      "resolved_date": "2026-03-12"
+    },
+    {
+      "id": "C6_ERR002",
+      "error": "FutuOpenD connection refused - RemoteClose",
+      "type": "connection_error",
+      "status": "persistent_external",
+      "root_cause": "FutuOpenD service not running on host"
+    },
+    {
+      "id": "C6_ERR003",
+      "error": "Backoff timer resets on each reconnect() call",
+      "type": "logic_bug",
+      "status": "identified_not_fixed",
+      "location": "futu_connector.py lines 287-303"
+    },
+    {
+      "id": "C6_ERR004",
+      "error": "AttributeError: 'LiveTradingLoop' object has no attribute '_sync_broker_state'",
+      "type": "runtime_error",
+      "status": "resolved",
+      "resolved_date": "2026-03-16",
+      "root_cause": "Stale .pyc bytecode cache"
+    },
+    {
+      "id": "C6_ERR005",
+      "error": "Model prediction inverse=nan",
+      "type": "data_error",
+      "status": "mitigated_by_fallback",
+      "fallback": "Uses latest price when NaN"
+    },
+    {
+      "id": "C6_ERR006",
+      "error": "账户购买力不足 (insufficient buying power)",
+      "type": "trading_error",
+      "status": "resolved",
+      "resolved_date": "2026-03-14"
+    },
+    {
+      "id": "C6_ERR007",
+      "error": "ShortPositionExists - US.F cannot close short position",
+      "type": "trading_error",
+      "status": "persistent",
+      "impact": "US.F trading blocked"
+    }
+  ],
+  "summary": {
+    "period": "2026-03-11 to 2026-03-18",
+    "total_reviews": 82,
+    "system_health_trend": "Improving - from degraded (4.5/10) to healthy (8.5/10) as yfinance fallback became primary",
+    "main_issues_resolved": [
+      "IndentationError in quant_v2.py",
+      "FutuOpenD reconnect loop (via yfinance fallback)",
+      "Paper cash depletion",
+      "Stale bytecode AttributeError"
+    ],
+    "ongoing_issues": [
+      "Cron path misconfiguration (futu-api vs kiro-quant)",
+      "US.F short position cannot be closed",
+      "TSLA model accuracy 48% (below random)",
+      "Backoff reset bug in reconnect logic (identified but not fixed)",
+      "Log bloat (reduced but still needs rotation)"
+    ],
+    "new_developments": [
+      "V3 pipeline took over from V2 around Mar 14-17",
+      "V3.6 features integrated: Kelly formula, VaR/CVaR, Transaction Cost modeling",
+      "HK stocks (00700, 09988) added to portfolio",
+      "NaN prediction fallback mechanism verified"
+    ],
+    "safety_status": "NO FINANCIAL RISK - System consistently in SIMULATE/PAPER mode throughout entire period"
+  }
+}

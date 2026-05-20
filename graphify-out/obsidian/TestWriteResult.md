@@ -1,0 +1,26 @@
+---
+source_file: "/home/tsukii0607/.hermes/hermes-agent/tests/tools/test_file_operations.py"
+type: "code"
+community: "Community 11"
+location: "L97"
+tags:
+  - graphify/code
+  - graphify/INFERRED
+  - community/Community_11
+---
+
+# TestWriteResult
+
+## Connections
+- [[.test_to_dict_includes_error()]] - `method` [EXTRACTED]
+- [[.test_to_dict_omits_none()]] - `method` [EXTRACTED]
+- [[LintResult]] - `uses` [INFERRED]
+- [[PatchResult]] - `uses` [INFERRED]
+- [[ReadResult]] - `uses` [INFERRED]
+- [[SearchMatch]] - `uses` [INFERRED]
+- [[SearchResult]] - `uses` [INFERRED]
+- [[ShellFileOperations]] - `uses` [INFERRED]
+- [[WriteResult]] - `uses` [INFERRED]
+- [[test_file_operations.py]] - `contains` [EXTRACTED]
+
+#graphify/code #graphify/INFERRED #community/Community_11

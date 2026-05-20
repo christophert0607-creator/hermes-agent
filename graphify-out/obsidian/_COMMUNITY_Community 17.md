@@ -1,0 +1,243 @@
+---
+type: community
+cohesion: 0.02
+members: 206
+---
+
+# Community 17
+
+**Cohesion:** 0.02 - loosely connected
+**Members:** 206 nodes
+
+## Members
+- [[.get_unauthorized_dm_behavior()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/config.py
+- [[.test_custom_providers_with_model()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_config_validation.py
+- [[.test_custom_providers_without_model()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_config_validation.py
+- [[.test_dict_detects_misplaced_fields()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_config_validation.py
+- [[.test_dict_detects_nested_fallback()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_config_validation.py
+- [[.test_dict_instead_of_list()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_config_validation.py
+- [[.test_empty_fallback_dict_no_issues()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_config_validation.py
+- [[.test_equality()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_config_validation.py
+- [[.test_fields()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_config_validation.py
+- [[.test_list_entry_missing_base_url()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_config_validation.py
+- [[.test_list_entry_missing_name()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_config_validation.py
+- [[.test_list_entry_not_dict()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_config_validation.py
+- [[.test_missing_model()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_config_validation.py
+- [[.test_missing_provider()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_config_validation.py
+- [[.test_non_dict_fallback()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_config_validation.py
+- [[.test_none_custom_providers_no_issues()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_config_validation.py
+- [[.test_valid_fallback()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_config_validation.py
+- [[.test_valid_list_no_issues()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_config_validation.py
+- [[A detected config structure problem.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/config.py
+- [[API error classification for smart failover and recovery.  Provides a structured]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/error_classifier.py
+- [[Apply environment variable overrides to config.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/config.py
+- [[Build a user-facing error for managed installs.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/config.py
+- [[Check config version.          Returns (current_version, latest_version).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/config.py
+- [[Check if Hermes is running in package-manager-managed mode.      Two signals th]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/config.py
+- [[Check if a skill is compatible with the current OS platform.      Delegates to `]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/skills_tool.py
+- [[Check if a skill is disabled in config.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/skills_tool.py
+- [[Check which config fields are missing or outdated (recursive).          Walks th]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/config.py
+- [[Check which environment variables are missing.          Returns list of dicts wi]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/config.py
+- [[Classify 400 Bad Request — context overflow, format error, or generic.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/error_classifier.py
+- [[Classify an API error into a structured recovery recommendation.      Priority-o]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/error_classifier.py
+- [[Classify based on HTTP status code with message-aware refinement.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/error_classifier.py
+- [[Classify based on error message patterns when no status code is available.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/error_classifier.py
+- [[Classify by structured error codes from the response body.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/error_classifier.py
+- [[Coerce bool-ish config values, preserving a caller-provided default.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/config.py
+- [[ConfigIssue]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/config.py
+- [[ConfigIssue should be a proper dataclass.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_config_validation.py
+- [[Default destination for a platform.          When a cron job specifies deliver=]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/config.py
+- [[Disambiguate 402 billing exhaustion vs transient usage limit.      The key insi]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/error_classifier.py
+- [[Display current configuration.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/config.py
+- [[Empty fallback_model dict means disabled — no warnings needed.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_config_validation.py
+- [[Ensure ~.hermes directory structure exists with secure permissions.      In man]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/config.py
+- [[Enum]] - code
+- [[Extract an error code string from the response body.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/error_classifier.py
+- [[Extract category from skill path based on directory structure.      For paths li]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/skills_tool.py
+- [[Extract the most informative error message.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/error_classifier.py
+- [[Extract the structured error body from an SDK exception.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/error_classifier.py
+- [[Fix corrupted .env lines before writing.      Handles two known corruption patte]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/config.py
+- [[Gateway configuration management.  Handles loading and validating configuration]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/config.py
+- [[Get a value from ~.hermes.env or environment.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/config.py
+- [[Get the .env file path (for API keys).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/config.py
+- [[Get the main config file path.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/config.py
+- [[Get the project installation directory.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/config.py
+- [[Handle config subcommands.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/config.py
+- [[List all available skills (progressive disclosure tier 1 - minimal metadata).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/skills_tool.py
+- [[List available skill categories with descriptions (progressive disclosure tier 0]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/skills_tool.py
+- [[List entry without base_url should warn.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_config_validation.py
+- [[List entry without name should warn.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_config_validation.py
+- [[Load category description from DESCRIPTION.md if it exists.      Args         c]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/skills_tool.py
+- [[Load configuration from ~.hermesconfig.yaml.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/config.py
+- [[Load disabled skill names from config.      Delegates to ``agent.skill_utils.get]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/skills_tool.py
+- [[Load environment variables from ~.hermes.env.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/config.py
+- [[Load gateway configuration from multiple sources.      Priority (highest to lowe]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/config.py
+- [[Load profile-scoped environment variables from HERMES_HOME.env.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/skills_tool.py
+- [[Managed-mode variant verify dirs exist (activation creates them), seed SOUL.md.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/config.py
+- [[Migrate config to latest version, prompting for new required fields.          Ar]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/config.py
+- [[Move stale root-level providerbase_url into model section.      Some users (or]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/config.py
+- [[No custom_providers at all should be fine.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_config_validation.py
+- [[Non-dict list entries should warn.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_config_validation.py
+- [[Normalize legacy root-level max_turns into agent.max_turns.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/config.py
+- [[Normalize unauthorized DM behavior to a supported value.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/config.py
+- [[Open config file in user's editor.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/config.py
+- [[Parse YAML frontmatter from markdown content.      Delegates to ``agent.skill_ut]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/skills_tool.py
+- [[Parse tags from frontmatter value.      Handles     - Already-parsed list (from]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/skills_tool.py
+- [[Persist an Anthropic API key and clear the OAuthsetup-token slot.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/config.py
+- [[Persist an Anthropic OAuthsetup token and clear the API-key slot.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/config.py
+- [[Print config structure warnings to stderr at startup.      Called early in CLI a]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/config.py
+- [[Print user-friendly error for managed mode.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/config.py
+- [[Properly formatted custom_providers should produce no issues.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_config_validation.py
+- [[Read ~.hermesconfig.yaml as-is, without merging defaults or migrating.      Re]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/config.py
+- [[Read, sanitize, and rewrite ~.hermes.env in place.      Returns the number of]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/config.py
+- [[Recursively expand ``${VAR}`` references in config values.      Only string valu]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/config.py
+- [[Recursively find all skills in ~.hermesskills and external dirs.      Args]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/skills_tool.py
+- [[Recursively merge override into base, preserving nested defaults.      Keys]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/config.py
+- [[Redact an API key for display.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/config.py
+- [[Remove a key from ~.hermes.env and os.environ.      Returns True if the key wa]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/config.py
+- [[Return skill-declared config vars that are missing or empty in config.yaml.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/config.py
+- [[Return the best update command for the current installation.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/config.py
+- [[Return the effective unauthorized-DM behavior for a platform.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/config.py
+- [[Return the preferred upgrade command for a managed install.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/config.py
+- [[Rough token estimate (4 chars per token average).      Args         content Te]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/skills_tool.py
+- [[Save configuration to ~.hermesconfig.yaml.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/config.py
+- [[Save or update a value in ~.hermes.env.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/config.py
+- [[Seed a default SOUL.md into HERMES_HOME if the user doesn't have one yet.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/config.py
+- [[Set a configuration value.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/config.py
+- [[Set a value at an arbitrarily nested dotted key path.      Creates intermediate]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/config.py
+- [[Set directory to owner-only access (0700 by default). No-op on Windows.      Ski]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/config.py
+- [[SkillReadinessStatus]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_tool.py
+- [[Skills are always available -- the directory is created on first use if needed.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/skills_tool.py
+- [[TestConfigIssueDataclass]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_config_validation.py
+- [[TestCustomProvidersValidation]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_config_validation.py
+- [[TestFallbackModelValidation]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_config_validation.py
+- [[TestMissingModelSection]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_config_validation.py
+- [[Tests for config.yaml structure validation (validate_config_structure).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_config_validation.py
+- [[The exact Discord user scenario — custom_providers as flat dict.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_config_validation.py
+- [[Use Claude Code's own credential files instead of persisting env tokens.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/config.py
+- [[Validate config.yaml structure and return a list of detected issues.      Catche]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/config.py
+- [[View the content of a skill or a specific file within a skill directory.      Ar]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/skills_tool.py
+- [[Walk the error and its cause chain to find an HTTP status code.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/error_classifier.py
+- [[Warn when custom_providers exists but model section is missing.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_config_validation.py
+- [[When custom_providers is a dict, detect fields that look misplaced.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_config_validation.py
+- [[When fallback_model gets swallowed into custom_providers dict.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_config_validation.py
+- [[_apply_env_overrides()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/config.py
+- [[_build_setup_note()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_tool.py
+- [[_capture_required_environment_variables()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_tool.py
+- [[_classify_400()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/error_classifier.py
+- [[_classify_402()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/error_classifier.py
+- [[_classify_by_error_code()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/error_classifier.py
+- [[_classify_by_message()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/error_classifier.py
+- [[_classify_by_status()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/error_classifier.py
+- [[_coerce_bool()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/config.py
+- [[_collect_prerequisite_values()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_tool.py
+- [[_deep_merge()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/config.py
+- [[_ensure_default_soul_md()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/config.py
+- [[_ensure_hermes_home_managed()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/config.py
+- [[_estimate_tokens()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_tool.py
+- [[_expand_env_vars()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/config.py
+- [[_extract_error_body()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/error_classifier.py
+- [[_extract_error_code()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/error_classifier.py
+- [[_extract_message()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/error_classifier.py
+- [[_extract_status_code()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/error_classifier.py
+- [[_find_all_skills()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_tool.py
+- [[_gateway_setup_hint()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_tool.py
+- [[_get_category_from_path()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_tool.py
+- [[_get_disabled_skill_names()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_tool.py
+- [[_get_required_environment_variables()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_tool.py
+- [[_get_terminal_backend_name()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_tool.py
+- [[_is_env_var_persisted()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_tool.py
+- [[_is_gateway_surface()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_tool.py
+- [[_is_skill_disabled()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_tool.py
+- [[_load_category_description()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_tool.py
+- [[_normalize_max_turns_config()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/config.py
+- [[_normalize_prerequisite_values()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_tool.py
+- [[_normalize_root_model_keys()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/config.py
+- [[_normalize_setup_metadata()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_tool.py
+- [[_normalize_unauthorized_dm_behavior()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/config.py
+- [[_parse_frontmatter()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_tool.py
+- [[_parse_tags()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_tool.py
+- [[_remaining_required_environment_names()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_tool.py
+- [[_sanitize_env_lines()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/config.py
+- [[_secure_dir()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/config.py
+- [[_secure_file()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/config.py
+- [[_set_nested()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/config.py
+- [[check_config_version()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/config.py
+- [[check_skills_requirements()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_tool.py
+- [[classify_api_error()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/error_classifier.py
+- [[config.py]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/config.py
+- [[config_command()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/config.py
+- [[custom_providers must be a YAML list, not a dict.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_config_validation.py
+- [[delivery.py]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/delivery.py
+- [[edit_config()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/config.py
+- [[ensure_hermes_home()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/config.py
+- [[error_classifier.py]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/error_classifier.py
+- [[fallback_model should be a top-level dict with provider + model.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_config_validation.py
+- [[format_managed_message()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/config.py
+- [[from_dict()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/config.py
+- [[get_config_path()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/config.py
+- [[get_env_path()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/config.py
+- [[get_env_value()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/config.py
+- [[get_managed_system()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/config.py
+- [[get_managed_update_command()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/config.py
+- [[get_missing_config_fields()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/config.py
+- [[get_missing_env_vars()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/config.py
+- [[get_missing_skill_config_vars()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/config.py
+- [[get_project_root()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/config.py
+- [[is_auth()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/error_classifier.py
+- [[is_managed()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/config.py
+- [[load_config()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/config.py
+- [[load_env()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/config.py
+- [[load_env()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_tool.py
+- [[load_gateway_config()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/config.py
+- [[managed_error()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/config.py
+- [[migrate_config()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/config.py
+- [[parse()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/delivery.py
+- [[print_config_warnings()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/config.py
+- [[read_raw_config()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/config.py
+- [[recommended_update_command()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/config.py
+- [[redact_key()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/config.py
+- [[remove_env_value()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/config.py
+- [[sanitize_env_file()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/config.py
+- [[save_anthropic_api_key()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/config.py
+- [[save_anthropic_oauth_token()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/config.py
+- [[save_config()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/config.py
+- [[save_env_value()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/config.py
+- [[save_env_value_secure()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/config.py
+- [[set_config_value()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/config.py
+- [[set_secret_capture_callback()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_tool.py
+- [[show_config()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/config.py
+- [[skill_matches_platform()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_tool.py
+- [[skill_view()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_tool.py
+- [[skills_categories()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_tool.py
+- [[skills_list()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_tool.py
+- [[skills_tool.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/skills_tool.py
+- [[str]] - code
+- [[test_config_validation.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_config_validation.py
+- [[use_anthropic_claude_code_credentials()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/config.py
+- [[validate_config_structure()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/config.py
+
+## Live Query (requires Dataview plugin)
+
+```dataview
+TABLE source_file, type FROM #community/Community_17
+SORT file.name ASC
+```
+
+## Connections to other communities
+- 48 edges to [[_COMMUNITY_Community 1]]
+- 16 edges to [[_COMMUNITY_Community 0]]
+- 2 edges to [[_COMMUNITY_Community 9]]
+- 2 edges to [[_COMMUNITY_Community 15]]
+- 2 edges to [[_COMMUNITY_Community 5]]
+- 2 edges to [[_COMMUNITY_Community 2]]
+- 2 edges to [[_COMMUNITY_Community 11]]
+- 1 edge to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 4]]
+
+## Top bridge nodes
+- [[config.py]] - degree 63, connects to 6 communities
+- [[delivery.py]] - degree 7, connects to 4 communities
+- [[Enum]] - degree 10, connects to 3 communities
+- [[Default destination for a platform.          When a cron job specifies deliver=]] - degree 3, connects to 2 communities
+- [[skills_tool.py]] - degree 29, connects to 1 community

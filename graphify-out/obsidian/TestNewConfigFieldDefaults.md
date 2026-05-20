@@ -1,0 +1,22 @@
+---
+source_file: "/home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_async_memory.py"
+type: "code"
+community: "Community 3"
+location: "L443"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_3
+---
+
+# TestNewConfigFieldDefaults
+
+## Connections
+- [[.test_write_frequency_default()]] - `method` [EXTRACTED]
+- [[.test_write_frequency_set()]] - `method` [EXTRACTED]
+- [[HonchoClientConfig]] - `uses` [INFERRED]
+- [[HonchoSession]] - `uses` [INFERRED]
+- [[HonchoSessionManager]] - `uses` [INFERRED]
+- [[test_async_memory.py]] - `contains` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_3

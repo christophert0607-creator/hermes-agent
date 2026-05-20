@@ -1,0 +1,18 @@
+---
+source_file: "/home/tsukii0607/.hermes/hermes-agent/tests/hermes_cli/test_tools_config.py"
+type: "code"
+community: "Community 149"
+location: "L236"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_149
+---
+
+# test_save_platform_tools_does_not_preserve_hermes_telegram()
+
+## Connections
+- [[Same bug for Telegram — hermes-telegram must not be preserved.]] - `rationale_for` [EXTRACTED]
+- [[test_tools_config.py]] - `contains` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_149

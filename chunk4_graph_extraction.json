@@ -1,0 +1,371 @@
+{
+  "chunk_id": "chunk4",
+  "source": "legacy_archive/dev_logs/HOURLY_REVIEW_20260316_* and HOURLY_REVIEW_20260317_*",
+  "file_count": 36,
+  "date_range": {
+    "start": "2026-03-16T08:48:00Z",
+    "end": "2026-03-17T19:21:00Z"
+  },
+  "nodes": [
+    {
+      "id": "C4_N001",
+      "name": "Stale Bytecode Cache Error",
+      "type": "error",
+      "description": "AttributeError: 'LiveTradingLoop' object has no attribute '_sync_broker_state' caused by stale __pycache__ files",
+      "status": "resolved",
+      "first_seen": "2026-03-16T08:25:00Z",
+      "resolved_by": "Cleared all __pycache__ directories"
+    },
+    {
+      "id": "C4_N002",
+      "name": "WILLR_14 Feature Mismatch",
+      "type": "error",
+      "description": "ValueError: Missing required features for inference: ['WILLR_14'] - WFA feature selection excludes model-trained features",
+      "status": "resolved",
+      "first_seen": "2026-03-16T17:33:00Z",
+      "root_cause": "alpha_engine.select_features() performs correlation-based selection that excludes WILLR_14 when not in top-k"
+    },
+    {
+      "id": "C4_N003",
+      "name": "manager.py Missing Feature Fix",
+      "type": "code_fix",
+      "description": "Lines 176-182 in v3_pipeline/models/manager.py now add missing columns with 0.0 instead of raising error",
+      "applied": "2026-03-16T19:27:00Z",
+      "code": "missing = [c for c in self.feature_columns if c not in features.columns]; features[col] = 0.0"
+    },
+    {
+      "id": "C4_N004",
+      "name": "EastMoney API Connectivity Failure",
+      "type": "error",
+      "description": "100+ consecutive timeouts for HK stock data (03690, 09988, 00700) from EastMoney API",
+      "status": "persistent",
+      "first_seen": "2026-03-16T13:22:00Z",
+      "error_messages": [
+        "RemoteDisconnected('Remote end closed connection without response')",
+        "Read timed out. (read timeout=10)"
+      ],
+      "impact": "HK loop crashed, positions force-closed"
+    },
+    {
+      "id": "C4_N005",
+      "name": "Input Dimension Drift",
+      "type": "warning",
+      "description": "ModelManager detects input dim drift: US symbols=24 features, HK symbols=22 features causing model rebuilds",
+      "status": "known",
+      "first_seen": "2026-03-16T13:58:00Z",
+      "impact": "Performance degradation, excessive logging"
+    },
+    {
+      "id": "C4_N006",
+      "name": "Cron Path Misconfiguration",
+      "type": "issue",
+      "description": "Hourly cron job points to /skills/futu-api/ instead of /skills/kiro-quant/",
+      "status": "flagged",
+      "first_seen": "2026-03-16T12:38:00Z",
+      "fix_action": "Update cron job path to correct kiro-quant location"
+    },
+    {
+      "id": "C4_N007",
+      "name": "Log File Bloat",
+      "type": "issue",
+      "description": "Total log size ~215MB+ with large v3_live_*.log files (up to 48MB each)",
+      "status": "known",
+      "recommendation": "Implement log rotation or archive old logs >7 days"
+    },
+    {
+      "id": "C4_N008",
+      "name": "Telegram Delivery Errors",
+      "type": "error",
+      "description": "23 consecutive delivery errors 'requires target <chatId>'",
+      "status": "persistent",
+      "first_seen": "2026-03-17T00:02:00Z"
+    },
+    {
+      "id": "C4_N009",
+      "name": "US Trading Loop",
+      "type": "component",
+      "description": "US market trading loop (PID 878559, started Mar16 18:17) - processes TSLA, NVDA, AMD, META, AAPL",
+      "status": "running_then_stopped",
+      "last_activity": "2026-03-17T09:02:00Z",
+      "data_source": "YFINANCE (fallback - broker offline)"
+    },
+    {
+      "id": "C4_N010",
+      "name": "HK Trading Loop",
+      "type": "component",
+      "description": "HK market trading loop - processes 00700, 09988, 03690",
+      "status": "crashed",
+      "crashed_at": "2026-03-16T17:33:00Z",
+      "crash_reason": "WILLR_14 missing feature error + EastMoney API failures"
+    },
+    {
+      "id": "C4_N011",
+      "name": "Paper Trading Mode",
+      "type": "mode",
+      "description": "System operates in SIMULATE/paper trading mode - no real capital at risk",
+      "trade_mode": "SIMULATE"
+    },
+    {
+      "id": "C4_N012",
+      "name": "Daily PnL +$18.10",
+      "type": "metric",
+      "description": "Paper trading profit of $18.10 from 5 trades executed on March 16",
+      "trades_count": 5,
+      "realized_pnl": 18.10
+    },
+    {
+      "id": "C4_N013",
+      "name": "HK Positions",
+      "type": "position",
+      "description": "Active Hong Kong stock positions held",
+      "positions": [
+        {"symbol": "00700 (Tencent)", "qty": 6, "avg_cost": 562.00, "value": 3372},
+        {"symbol": "09988 (BABA)", "qty": 20, "avg_cost": 134.20, "value": 2684}
+      ],
+      "total_invested": 6056.0
+    },
+    {
+      "id": "C4_N014",
+      "name": "Lite Runtime Profile",
+      "type": "configuration",
+      "description": "Runtime profile: lookback=40, hidden_dim=32, layers=1, low memory footprint (~400MB)",
+      "used_for": "Paper trading optimization"
+    },
+    {
+      "id": "C4_N015",
+      "name": "High RSI Overbought Conditions",
+      "type": "market_condition",
+      "description": "All US stocks showing RSI 73-95 (overbought) with negative predicted moves",
+      "symbols": {
+        "META": {"rsi": 90.95, "pred_move": -3.19},
+        "NVDA": {"rsi": 84.34, "pred_move": -1.96},
+        "AMD": {"rsi": 85.58, "pred_move": -1.51},
+        "TSLA": {"rsi": 78.56, "pred_move": -1.23},
+        "AAPL": {"rsi": 73.74, "pred_move": -0.38}
+      },
+      "system_response": "All HOLD signals generated - correct defensive behavior"
+    },
+    {
+      "id": "C4_N016",
+      "name": "v3_pipeline Architecture",
+      "type": "architecture",
+      "description": "Modular V3 pipeline structure",
+      "modules": ["core/", "data/", "execution/", "features/", "models/", "portfolio/", "risk/"],
+      "key_files": {
+        "main_loop.py": "39KB - main trading logic",
+        "futu_connector.py": "24KB - Futu API integration",
+        "manager.py": "model management with graceful missing feature handling",
+        "alpha_engine.py": "Walk-Forward Analysis feature selection",
+        "indicators.py": "Technical indicators including WILLR_14"
+      }
+    },
+    {
+      "id": "C4_N017",
+      "name": "Circuit Breaker System",
+      "type": "risk_control",
+      "description": "RiskGuardV36 with circuit breaker, position limits, daily loss protection",
+      "status": "active",
+      "consecutive_errors": 0,
+      "circuit_broken": false,
+      "features": ["circuit breaker mechanism", "duplicate order prevention", "position limits (max 5, 60% exposure)", "daily loss threshold (-3%)"]
+    },
+    {
+      "id": "C4_N018",
+      "name": "Pattern Detection System",
+      "type": "component",
+      "description": "Model pattern classification - observed patterns include Consolidation, UpTrend",
+      "confidence_threshold": 0.60,
+      "observed_patterns": ["Consolidation (majority)", "UpTrend (META)"]
+    }
+  ],
+  "edges": [
+    {
+      "id": "C4_E001",
+      "source": "US Trading Loop",
+      "target": "YFINANCE",
+      "label": "uses_fallback_data_source",
+      "reason": "broker_offline in SIMULATE mode"
+    },
+    {
+      "id": "C4_E002",
+      "source": "HK Trading Loop",
+      "target": "EastMoney API",
+      "label": "experiences_connectivity_failures",
+      "details": "100+ consecutive timeouts causing crash"
+    },
+    {
+      "id": "C4_E003",
+      "source": "alpha_engine.select_features()",
+      "target": "WILLR_14 Feature Mismatch",
+      "label": "causes_feature_exclusion",
+      "details": "WFA correlation-based selection excludes WILLR_14 when not in top-k factors"
+    },
+    {
+      "id": "C4_E004",
+      "source": "manager.py",
+      "target": "WILLR_14 Feature Mismatch",
+      "label": "resolves_with_graceful_handling",
+      "details": "Lines 176-182 add missing columns with 0.0 instead of raising ValueError"
+    },
+    {
+      "id": "C4_E005",
+      "source": "Input Dimension Drift",
+      "target": "ModelManager",
+      "label": "triggers_model_rebuilds",
+      "details": "US=24 features vs HK=22 features causes dimension mismatch"
+    },
+    {
+      "id": "C4_E006",
+      "source": "Stale Bytecode Cache Error",
+      "target": "__pycache__",
+      "label": "caused_by_stale_files",
+      "resolution": "Cleared all __pycache__ directories"
+    },
+    {
+      "id": "C4_E007",
+      "source": "Lite Runtime Profile",
+      "target": "US Trading Loop",
+      "label": "optimizes",
+      "metrics": {"lookback": 40, "hidden_dim": 32, "layers": 1, "memory": "~400MB"}
+    },
+    {
+      "id": "C4_E008",
+      "source": "High RSI Overbought Conditions",
+      "target": "Pattern Detection System",
+      "label": "results_in_hold_signals",
+      "details": "All stocks RSI>70 with negative predictions generate HOLD"
+    },
+    {
+      "id": "C4_E009",
+      "source": "Paper Trading Mode",
+      "target": "Daily PnL +$18.10",
+      "label": "generates",
+      "details": "5 trades executed in paper mode producing $18.10 profit"
+    },
+    {
+      "id": "C4_E010",
+      "source": "HK Positions",
+      "target": "HK Trading Loop",
+      "label": "held_by",
+      "details": "00700 (6 shares @562), 09988 (20 shares @134.2) totaling $6,056 invested"
+    },
+    {
+      "id": "C4_E011",
+      "source": "Circuit Breaker System",
+      "target": "HK Trading Loop",
+      "label": "not_triggered",
+      "status": "OK - consecutive_errors=0"
+    },
+    {
+      "id": "C4_E012",
+      "source": "Cron Path Misconfiguration",
+      "target": "kiro-quant",
+      "label": "points_to_wrong_path",
+      "details": "Cron at /skills/futu-api/ instead of /skills/kiro-quant/"
+    }
+  ],
+  "key_decisions": [
+    {
+      "timestamp": "2026-03-16T19:27:00Z",
+      "decision": "Apply fix to manager.py - add missing columns with 0.0 for graceful feature handling",
+      "rationale": "Prevent WILLR_14 missing feature crash without retraining model",
+      "code_location": "v3_pipeline/models/manager.py lines 176-182"
+    },
+    {
+      "timestamp": "2026-03-16T08:25:00Z",
+      "decision": "Clear all __pycache__ directories to resolve stale bytecode AttributeError",
+      "rationale": "Stale bytecode from previous code versions causing runtime errors"
+    },
+    {
+      "timestamp": "2026-03-16 onwards",
+      "decision": "Keep system in SIMULATE/paper trading mode",
+      "rationale": "Safe mode while debugging EastMoney API and WILLR_14 issues"
+    }
+  ],
+  "strategy_changes": [
+    {
+      "timestamp": "2026-03-16T19:27:00Z",
+      "change": "Added defensive missing feature handling in DataPreparer",
+      "before": "Raise ValueError when model features missing from inference data",
+      "after": "Add missing columns with 0.0 (neutral value) and log warning"
+    },
+    {
+      "timestamp": "2026-03-16-17",
+      "change": "US loop uses YFINANCE fallback exclusively",
+      "before": "Primary: broker API (Futu/Infoway)",
+      "after": "Fallback to YFINANCE when broker offline"
+    }
+  ],
+  "errors": [
+    {
+      "error_id": "E001",
+      "type": "AttributeError",
+      "message": "'LiveTradingLoop' object has no attribute '_sync_broker_state'",
+      "timestamp": "2026-03-16T08:25:00Z",
+      "root_cause": "Stale Python bytecode in __pycache__",
+      "resolution": "Cleared __pycache__ directories"
+    },
+    {
+      "error_id": "E002",
+      "type": "ValueError",
+      "message": "Missing required features for inference: ['WILLR_14']",
+      "timestamp": "2026-03-16T17:33:00Z",
+      "root_cause": "WFA feature selection excludes model-trained WILLR_14",
+      "resolution": "manager.py now gracefully adds missing columns with 0.0"
+    },
+    {
+      "error_id": "E003",
+      "type": "NetworkError",
+      "message": "EastMoney API: RemoteDisconnected, Read timed out",
+      "timestamp": "2026-03-16T13:22:00Z onwards",
+      "count": "100+ consecutive failures",
+      "root_cause": "WSL2 network environment / EastMoney server issues",
+      "impact": "HK stock data feed unreliable, HK loop crashed"
+    },
+    {
+      "error_id": "E004",
+      "type": "DeliveryError",
+      "message": "Telegram delivery failed: requires target <chatId>",
+      "timestamp": "2026-03-17T00:02:00Z onwards",
+      "count": "23 consecutive errors",
+      "status": "persistent"
+    }
+  ],
+  "agent_actions": [
+    {
+      "agent": "Automated System Review",
+      "action": "Identified and documented stale bytecode cache issue",
+      "timestamp": "2026-03-16T08:48:00Z"
+    },
+    {
+      "agent": "Automated System Review",
+      "action": "Applied fix to manager.py for graceful missing feature handling",
+      "timestamp": "2026-03-16T19:27:00Z"
+    },
+    {
+      "agent": "Automated System Review",
+      "action": "Identified EastMoney API as root cause of HK loop failures",
+      "timestamp": "2026-03-16T19:23:00Z"
+    },
+    {
+      "agent": "Auto-Cron Agent",
+      "action": "Documented system status (IDLE, both loops stopped)",
+      "timestamp": "2026-03-17T13:52:00Z onwards"
+    }
+  ],
+  "summary": {
+    "total_files_analyzed": 36,
+    "date_range": "2026-03-16 to 2026-03-17",
+    "primary_issue": "WILLR_14 feature mismatch between WFA-selected features and model-trained features causing inference crashes",
+    "root_cause_analysis": "alpha_engine.select_features() uses correlation-based Walk-Forward Analysis that can exclude features (like WILLR_14) that the model was trained on",
+    "resolution_applied": "manager.py lines 176-182 now gracefully add missing columns with 0.0 instead of raising errors",
+    "secondary_issues": [
+      "EastMoney API connectivity failures (100+ timeouts)",
+      "Cron job pointing to wrong path",
+      "Log file bloat (~215MB)"
+    ],
+    "trading_status": "Paper trading mode, +$18.10 PnL, 2 HK positions held (00700, 09988), US market showing overbought conditions (RSI 73-95) with all HOLD signals",
+    "health_score_trend": "8.5/10 (US loop healthy) → 5.0/10 (both loops crashed) → 7.5/10 (US recovered, HK pending restart)",
+    "system_stability": "STABLE - code compiles cleanly, circuit breaker not triggered, graceful degradation in place"
+  }
+}

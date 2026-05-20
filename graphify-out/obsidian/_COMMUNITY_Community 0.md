@@ -1,0 +1,3507 @@
+---
+type: community
+cohesion: 0.00
+members: 3364
+---
+
+# Community 0
+
+**Cohesion:** 0.00 - loosely connected
+**Members:** 3364 nodes
+
+## Members
+- [[!alt(url) should be converted to just the URL.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_matrix.py
+- [[!alt(url) should be converted to just the URL._1]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_mattermost.py
+- [[(empty bold) should not crash.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_format.py
+- [[bold should produce strong tags.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_matrix.py
+- [[bold still works after adding bold italic support.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[italic should produce em tags.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_matrix.py
+- [[italic still works after adding bold italic support.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[text onnmultiple lines should NOT become italic.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_format.py
+- [[.__init__()_170]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/api_server.py
+- [[.__init__()_169]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/api_server.py
+- [[.__init__()_168]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/api_server.py
+- [[.__init__()_167]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[.__init__()_156]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[.__init__()_154]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/slack.py
+- [[.__init__()_166]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/telegram.py
+- [[.__init__()_55]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_anthropic_error_handling.py
+- [[.__init__()_54]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_anthropic_error_handling.py
+- [[.__init__()_58]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_anthropic_error_handling.py
+- [[.__init__()_53]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_anthropic_error_handling.py
+- [[.__init__()_57]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_anthropic_error_handling.py
+- [[.__init__()_56]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_anthropic_error_handling.py
+- [[.__init__()_98]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_discord_document_handling.py
+- [[.__init__()_90]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_discord_reactions.py
+- [[.__init__()_92]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_internal_event_bypass_pairing.py
+- [[.__init__()_108]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_queue_consumption.py
+- [[.__init__()_109]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_reasoning_command.py
+- [[.__init__()_84]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_run_progress_topics.py
+- [[.__init__()_96]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session_hygiene.py
+- [[.__init__()_71]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session_race_guard.py
+- [[.__init__()_73]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_network.py
+- [[.__init__()_110]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_photo_interrupts.py
+- [[.__init__()_72]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_thread_fallback.py
+- [[.__init__()_173]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/weixin.py
+- [[.__len__()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/api_server.py
+- [[._add_reaction()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[._add_reaction()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/slack.py
+- [[._assistant_thread_key()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/slack.py
+- [[._auto_create_thread()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[._build_message_event()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/telegram.py
+- [[._build_model_keyboard()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/telegram.py
+- [[._build_slash_event()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[._cache_assistant_thread_metadata()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/slack.py
+- [[._cache_dm_topic_from_message()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/telegram.py
+- [[._check_auth()_3]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/api_server.py
+- [[._check_auth()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[._check_auth()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[._check_job_id()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/api_server.py
+- [[._check_jobs_available()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/api_server.py
+- [[._clean_bot_trigger_text()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/telegram.py
+- [[._compile_mention_patterns()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/telegram.py
+- [[._cors_headers_for_origin()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/api_server.py
+- [[._create_agent()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/api_server.py
+- [[._create_dm_topic()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/telegram.py
+- [[._create_thread()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[._deliver_local()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/delivery.py
+- [[._deliver_to_platform()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/delivery.py
+- [[._dispatch_thread_session()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[._download_slack_file()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/slack.py
+- [[._download_slack_file_bytes()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/slack.py
+- [[._enqueue_photo_event()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/telegram.py
+- [[._enqueue_text_event()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[._enqueue_text_event()_2]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/telegram.py
+- [[._ensure_loaded()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/session.py
+- [[._ensure_loaded_locked()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/session.py
+- [[._ensure_session_db()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/api_server.py
+- [[._extract_assistant_thread_metadata()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/slack.py
+- [[._fallback_ips()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/telegram.py
+- [[._fetch_new_messages()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/email.py
+- [[._fetch_thread_context()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/slack.py
+- [[._finalize_shutdown_agents()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/run.py
+- [[._flush_media_group_event()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/telegram.py
+- [[._flush_photo_batch()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/telegram.py
+- [[._flush_text_batch()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[._flush_text_batch()_2]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/telegram.py
+- [[._format_thread_chat_name()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[._generate_session_key()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/session.py
+- [[._get_client()_2]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/slack.py
+- [[._get_dm_topic_info()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/telegram.py
+- [[._get_effective_topic()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[._get_parent_channel_id()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[._handle_approval_action()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/slack.py
+- [[._handle_assistant_thread_lifecycle_event()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/slack.py
+- [[._handle_callback_query()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/telegram.py
+- [[._handle_chat_completions()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/api_server.py
+- [[._handle_command()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/telegram.py
+- [[._handle_create_job()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/api_server.py
+- [[._handle_delete_job()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/api_server.py
+- [[._handle_delete_response()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/api_server.py
+- [[._handle_get_job()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/api_server.py
+- [[._handle_get_response()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/api_server.py
+- [[._handle_health()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/api_server.py
+- [[._handle_list_jobs()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/api_server.py
+- [[._handle_location_message()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/telegram.py
+- [[._handle_media_message()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/telegram.py
+- [[._handle_message()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[._handle_model_picker_callback()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/telegram.py
+- [[._handle_models()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/api_server.py
+- [[._handle_pause_job()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/api_server.py
+- [[._handle_polling_conflict()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/telegram.py
+- [[._handle_polling_network_error()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/telegram.py
+- [[._handle_responses()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/api_server.py
+- [[._handle_resume_job()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/api_server.py
+- [[._handle_run_events()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/api_server.py
+- [[._handle_run_job()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/api_server.py
+- [[._handle_runs()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/api_server.py
+- [[._handle_slack_message()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/slack.py
+- [[._handle_slash_command()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/slack.py
+- [[._handle_sticker()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/telegram.py
+- [[._handle_text_message()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/telegram.py
+- [[._handle_thread_create_slash()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[._handle_update_job()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/api_server.py
+- [[._has_active_session_for_thread()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/slack.py
+- [[._infer_user_for_ssrc()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[._install_speaking_hook()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[._interrupt_running_agents()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/run.py
+- [[._is_allowed_user()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[._is_duplicate()_2]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/dingtalk.py
+- [[._is_forum_parent()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[._is_group_chat()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/telegram.py
+- [[._is_reply_to_bot()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/telegram.py
+- [[._is_session_expired()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/session.py
+- [[._keep_typing()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[._lookup_assistant_thread_metadata()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/slack.py
+- [[._make_adapter()_7]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[._make_adapter()_4]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[._make_adapter()_8]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[._make_adapter()_9]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[._make_adapter()_6]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[._make_adapter()_5]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[._make_client_capturing_hooks()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_media_download_retry.py
+- [[._make_discord_adapter()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[._make_receiver()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[._make_redirect_response()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_media_download_retry.py
+- [[._make_run_event_callback()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/api_server.py
+- [[._mark_connected()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[._mark_disconnected()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[._markdown_to_html()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/matrix.py
+- [[._message_matches_mention_patterns()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/telegram.py
+- [[._message_mentions_bot()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/telegram.py
+- [[._notify_fatal_error()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[._on_message()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/dingtalk.py
+- [[._on_packet()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[._origin_allowed()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/api_server.py
+- [[._persist_dm_topic_thread_id()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/telegram.py
+- [[._photo_batch_key()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/telegram.py
+- [[._process_voice_input()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[._purge()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/api_server.py
+- [[._queue_media_group_event()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/telegram.py
+- [[._reactions_enabled()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[._reactions_enabled()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/telegram.py
+- [[._register_slash_commands()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[._reload_dm_topics_from_config()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/telegram.py
+- [[._remove_reaction()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[._remove_reaction()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/slack.py
+- [[._reset_voice_timeout()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[._resolve_allowed_usernames()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[._resolve_channel_skills()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[._resolve_interaction_channel()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[._resolve_thread_ts()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/slack.py
+- [[._resolve_user_name()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/slack.py
+- [[._run_agent()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/api_server.py
+- [[._run_processing_hook()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[._run_simple_slash()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[._run_stream()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/dingtalk.py
+- [[._save()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/session.py
+- [[._save_full_output()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/delivery.py
+- [[._save_participated_threads()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[._seed_assistant_thread_session()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/slack.py
+- [[._send_file_attachment()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[._set_fatal_error()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[._set_reaction()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/telegram.py
+- [[._setup_dm_topics()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/telegram.py
+- [[._should_process_message()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/telegram.py
+- [[._should_reset()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/session.py
+- [[._should_thread_reply()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/telegram.py
+- [[._slack_free_response_channels()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/slack.py
+- [[._slack_require_mention()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/slack.py
+- [[._sweep_orphaned_runs()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/api_server.py
+- [[._telegram_free_response_chats()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/telegram.py
+- [[._telegram_require_mention()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/telegram.py
+- [[._text_batch_key()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[._text_batch_key()_2]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/telegram.py
+- [[._thread_parent_channel()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[._track_thread()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[._upload_and_send()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/matrix.py
+- [[._upload_file()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/slack.py
+- [[._voice_listen_loop()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[._voice_timeout_handler()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[._write_sse_chat_completion()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/api_server.py
+- [[.aclose()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/telegram_network.py
+- [[.append_to_transcript()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/session.py
+- [[.build_source()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[.cancel_background_tasks()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[.check_silence()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[.close()_14]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/api_server.py
+- [[.close()_10]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_anthropic_error_handling.py
+- [[.command()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_discord_reactions.py
+- [[.connect()_21]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/api_server.py
+- [[.connect()_29]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/dingtalk.py
+- [[.connect()_15]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[.connect()_13]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/slack.py
+- [[.connect()_20]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/telegram.py
+- [[.connect()_11]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_command_bypass_active_session.py
+- [[.connect()_10]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_queue_consumption.py
+- [[.connect()_5]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session_hygiene.py
+- [[.delete()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/api_server.py
+- [[.deliver()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/delivery.py
+- [[.disconnect()_21]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/api_server.py
+- [[.disconnect()_15]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[.disconnect()_13]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/slack.py
+- [[.disconnect()_20]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/telegram.py
+- [[.disconnect()_11]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_command_bypass_active_session.py
+- [[.disconnect()_10]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_queue_consumption.py
+- [[.disconnect()_5]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session_hygiene.py
+- [[.edit_message()_6]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[.edit_message()_7]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/matrix.py
+- [[.edit_message()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/slack.py
+- [[.edit_message()_5]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/telegram.py
+- [[.format_message()_7]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[.format_message()_2]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[.format_message()_9]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/matrix.py
+- [[.format_message()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/slack.py
+- [[.format_message()_6]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/telegram.py
+- [[.get()_4]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/api_server.py
+- [[.get()_2]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_internal_event_bypass_pairing.py
+- [[.get_chat_info()_21]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/api_server.py
+- [[.get_chat_info()_15]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[.get_chat_info()_13]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/slack.py
+- [[.get_chat_info()_20]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/telegram.py
+- [[.get_chat_info()_11]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_command_bypass_active_session.py
+- [[.get_chat_info()_10]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_queue_consumption.py
+- [[.get_chat_info()_5]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session_hygiene.py
+- [[.get_command()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[.get_command_args()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[.get_connected_platforms()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/config.py
+- [[.get_conversation()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/api_server.py
+- [[.get_home_channel()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/config.py
+- [[.get_or_create_session()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/session.py
+- [[.get_or_set()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/api_server.py
+- [[.get_pending_message()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[.get_reset_policy()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/config.py
+- [[.get_transcript_path()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/session.py
+- [[.get_user_voice_channel()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[.get_voice_channel_context()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[.get_voice_channel_info()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[.has_any_sessions()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/session.py
+- [[.has_pending_interrupt()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[.is_command()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[.is_in_voice_channel()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[.join_voice_channel()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[.leave_voice_channel()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[.list_sessions()_3]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/session.py
+- [[.load_transcript()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/session.py
+- [[.log file under 100KB should be treated as textplain and injected.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_discord_document_handling.py
+- [[.map_ssrc()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[.md file under 100KB should have its content injected.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_discord_document_handling.py
+- [[.on_processing_complete()_3]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[.on_processing_complete()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[.on_processing_complete()_2]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/telegram.py
+- [[.on_processing_start()_3]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[.on_processing_start()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[.on_processing_start()_2]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/telegram.py
+- [[.on_timeout()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[.on_timeout()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[.pause()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[.pause_typing_for_chat()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[.play_in_voice_channel()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[.play_tts()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[.process()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/dingtalk.py
+- [[.put()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/api_server.py
+- [[.reset_session()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/session.py
+- [[.resume()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[.resume_typing_for_chat()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[.rewrite_transcript()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/session.py
+- [[.run_conversation()_9]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_reasoning_command.py
+- [[.run_conversation()_4]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_run_progress_topics.py
+- [[.run_conversation()_5]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_run_progress_topics.py
+- [[.send()_22]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/api_server.py
+- [[.send()_16]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[.send()_25]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/matrix.py
+- [[.send()_14]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/slack.py
+- [[.send()_21]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/telegram.py
+- [[.send()_12]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_command_bypass_active_session.py
+- [[.send()_11]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_queue_consumption.py
+- [[.send()_6]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session_hygiene.py
+- [[.send()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session_race_guard.py
+- [[.send_animation()_2]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/telegram.py
+- [[.send_document()_2]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[.send_document()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/slack.py
+- [[.send_document()_5]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/telegram.py
+- [[.send_exec_approval()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[.send_exec_approval()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/slack.py
+- [[.send_exec_approval()_3]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/telegram.py
+- [[.send_image()_2]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[.send_image()_8]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/matrix.py
+- [[.send_image()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/slack.py
+- [[.send_image()_5]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/telegram.py
+- [[.send_image_file()_2]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[.send_image_file()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/slack.py
+- [[.send_image_file()_5]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/telegram.py
+- [[.send_model_picker()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[.send_model_picker()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/telegram.py
+- [[.send_typing()_13]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[.send_typing()_8]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[.send_typing()_6]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/slack.py
+- [[.send_typing()_12]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/telegram.py
+- [[.send_update_prompt()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[.send_update_prompt()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/telegram.py
+- [[.send_video()_2]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[.send_video()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/slack.py
+- [[.send_video()_5]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/telegram.py
+- [[.send_voice()_2]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[.send_voice()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/slack.py
+- [[.send_voice()_5]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/telegram.py
+- [[.set_busy_session_handler()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[.set_conversation()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/api_server.py
+- [[.set_fatal_error_handler()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[.set_message_handler()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[.set_session_store()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[.setup_method()_9]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_approve_deny_commands.py
+- [[.setup_method()_11]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_approve_deny_commands.py
+- [[.setup_method()_12]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_approve_deny_commands.py
+- [[.setup_method()_8]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_approve_deny_commands.py
+- [[.setup_method()_10]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_approve_deny_commands.py
+- [[.setup_method()_13]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_approve_deny_commands.py
+- [[.setup_method()_17]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_matrix.py
+- [[.setup_method()_18]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_matrix.py
+- [[.setup_method()_14]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_matrix.py
+- [[.setup_method()_34]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_mattermost.py
+- [[.start()_6]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[.stop()_5]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[.stop_typing()_2]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[.stop_typing()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[.switch_session()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/session.py
+- [[.test_active_processes_prevent_expiry()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_async_memory_flush.py
+- [[.test_active_session_not_expired()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_async_memory_flush.py
+- [[.test_adapter_has_on_voice_disconnect_attr()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[.test_agent_interrupt_called_on_disconnect()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_sse_agent_cancel.py
+- [[.test_agent_ref_none_still_cancels_task()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_sse_agent_cancel.py
+- [[.test_agent_task_cancelled_on_client_disconnect()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_sse_agent_cancel.py
+- [[.test_agent_task_not_cancelled_on_normal_completion()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_sse_agent_cancel.py
+- [[.test_all_lines_corrupt_returns_empty()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session.py
+- [[.test_allows_loopback_without_key()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_api_server_bind_guard.py
+- [[.test_already_done_task_not_cancelled_on_disconnect()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_sse_agent_cancel.py
+- [[.test_app_mention_registered_on_connect()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[.test_apply_env_overrides_signal()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_signal.py
+- [[.test_assistant_threads_cache_eviction()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[.test_asterisk_list_items_preserved()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_format.py
+- [[.test_audio_blocks_private_redirect()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_media_download_retry.py
+- [[.test_auto_reset_creates_new_session_after_flush()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_async_memory_flush.py
+- [[.test_background_autocompletes()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_background_command.py
+- [[.test_background_in_commands_dict()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_background_command.py
+- [[.test_background_in_session_category()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_background_command.py
+- [[.test_base_empty_check_in_source()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[.test_basic_mxc_conversion()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_matrix.py
+- [[.test_bg_alias_in_commands_dict()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_background_command.py
+- [[.test_blocking_approval_approve_once()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_approve_deny_commands.py
+- [[.test_blocking_approval_deny()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_approve_deny_commands.py
+- [[.test_blocking_approval_timeout()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_approve_deny_commands.py
+- [[.test_blockquote_mixed_with_plain()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[.test_blockquote_preserved()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[.test_blockquote_with_code()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[.test_blockquote_with_formatting()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[.test_bluebubbles_enum_exists()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_bluebubbles.py
+- [[.test_bold_conversion()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_matrix.py
+- [[.test_bold_conversion()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[.test_bold_italic_combined()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[.test_bold_italic_does_not_break_plain_bold()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[.test_bold_italic_does_not_break_plain_italic()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[.test_bold_italic_mixed_with_bold()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[.test_bold_italic_with_surrounding_text()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[.test_both_empty_returns_empty()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session.py
+- [[.test_bridges_group_sessions_per_user_from_config_yaml()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_config.py
+- [[.test_bridges_quick_commands_from_config_yaml()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_config.py
+- [[.test_bridges_thread_sessions_per_user_from_config_yaml()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_config.py
+- [[.test_bridges_unauthorized_dm_behavior_from_config_yaml()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_config.py
+- [[.test_broken_pipe_also_cancels_agent()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_sse_agent_cancel.py
+- [[.test_bullet_list_not_corrupted()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_format.py
+- [[.test_caches_valid_jpeg()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_media_download_retry.py
+- [[.test_caches_valid_png()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_media_download_retry.py
+- [[.test_callback_set_before_join()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[.test_caption_truncated_to_1024()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_send_image_file.py
+- [[.test_channel_link_preserved()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[.test_channel_mention_preserved()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[.test_channel_type()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session.py
+- [[.test_chat_id_coerced_to_string()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session.py
+- [[.test_check_inbox_dispatches_messages()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[.test_check_requirements_encryption_false_no_e2ee_deps_ok()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_matrix.py
+- [[.test_check_requirements_encryption_true_no_e2ee_deps()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_matrix.py
+- [[.test_check_requirements_encryption_true_with_e2ee_deps()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_matrix.py
+- [[.test_check_requirements_with_token()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_matrix.py
+- [[.test_check_requirements_without_creds()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_matrix.py
+- [[.test_check_requirements_without_homeserver()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_matrix.py
+- [[.test_check_silence_holds_lock()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[.test_check_sms_requirements_both_set()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_sms.py
+- [[.test_check_sms_requirements_missing_sid()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_sms.py
+- [[.test_check_sms_requirements_missing_token()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_sms.py
+- [[.test_cleanup_handles_empty_dir()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_send_image_file.py
+- [[.test_cleanup_handles_nonexistent_dir()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_send_image_file.py
+- [[.test_cleanup_ignores_non_screenshot_files()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_send_image_file.py
+- [[.test_cleanup_in_finally()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[.test_cleanup_is_throttled_per_directory()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_send_image_file.py
+- [[.test_cleanup_removes_old_screenshots()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_send_image_file.py
+- [[.test_code_block_preserved()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[.test_code_block_response_skips_tts()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[.test_command_is_lowercased()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_platform_base.py
+- [[.test_command_mixed_case_with_at_botname()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_platform_base.py
+- [[.test_command_with_args()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_platform_base.py
+- [[.test_command_with_args()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_platform_base.py
+- [[.test_command_with_at_botname()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_platform_base.py
+- [[.test_command_with_at_botname_and_args()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_platform_base.py
+- [[.test_command_without_args()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_platform_base.py
+- [[.test_concurrent_buffer_access_safe()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[.test_config_from_env()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_api_server.py
+- [[.test_connect_imap_failure()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[.test_connect_smtp_failure()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[.test_connect_success()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[.test_connected_platforms_includes_signal()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_signal.py
+- [[.test_corrupt_line_skipped()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session.py
+- [[.test_counter_initialized_in_init()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[.test_counter_is_per_instance()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[.test_custom_config_from_extra()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_api_server.py
+- [[.test_custom_mode_uses_env_vars()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_platform_base.py
+- [[.test_custom_threshold_percentage()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session_hygiene.py
+- [[.test_daily_mode_expired()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_async_memory_flush.py
+- [[.test_date_formatting_preserved()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[.test_decode_header_encoded()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[.test_decode_header_plain()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[.test_deduplicates_fallback_ips()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_network.py
+- [[.test_deduplication_happens_at_transport_level()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_network.py
+- [[.test_default_config()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_api_server.py
+- [[.test_default_config_version_covers_env_var_versions()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_whatsapp_reply_prefix.py
+- [[.test_default_is_off()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_platform_base.py
+- [[.test_defaults()_3]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_config.py
+- [[.test_defaults_to_false()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_async_memory_flush.py
+- [[.test_deterministic()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_api_server.py
+- [[.test_device_id_config_takes_precedence_over_env()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_matrix.py
+- [[.test_device_id_from_config_extra()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_matrix.py
+- [[.test_device_id_from_env()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_matrix.py
+- [[.test_device_id_in_config_extra()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_matrix.py
+- [[.test_device_id_not_set_when_env_empty()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_matrix.py
+- [[.test_different_first_message()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_api_server.py
+- [[.test_different_system_prompt()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_api_server.py
+- [[.test_disabled_no_token()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_config.py
+- [[.test_disconnect_cancels_poll()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[.test_discord_group_includes_chat_id()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session.py
+- [[.test_discord_prompt()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session.py
+- [[.test_discord_prompt_with_channel_topic()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session.py
+- [[.test_discord_thread_sessions_shared_by_default()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session.py
+- [[.test_distinct_dm_chat_ids_get_distinct_session_keys()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session.py
+- [[.test_dm_thread_sessions_not_affected()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session.py
+- [[.test_dm_thread_shows_user_not_multi()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session.py
+- [[.test_dm_with_username()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session.py
+- [[.test_dm_without_thread_starts_empty()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session_dm_thread_seeding.py
+- [[.test_dm_without_username_falls_back_to_user_id()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session.py
+- [[.test_done_event_set_on_exception()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[.test_download_remote_media_blocks_unsafe_urls()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_weixin.py
+- [[.test_duplicate_sentences_deduped()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[.test_email_has_setup_vars()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[.test_email_in_adapter_factory()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[.test_email_in_allow_all_map()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[.test_email_in_allowed_users_map()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[.test_email_in_cron_platform_map()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[.test_email_in_gateway_toolset()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[.test_email_in_platform_enum()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[.test_email_in_platform_hints()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[.test_email_in_platform_map()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[.test_email_in_platforms_list()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[.test_email_in_session_discovery()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[.test_email_toolset_exists()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[.test_emoji_shortcodes_passthrough()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[.test_empty_after_strip_skips_tts()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[.test_empty_body()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[.test_empty_body_handled()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[.test_empty_history()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session_hygiene.py
+- [[.test_empty_platforms()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_config.py
+- [[.test_empty_relates_to()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_matrix.py
+- [[.test_empty_reply_prefix_bridged()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_whatsapp_reply_prefix.py
+- [[.test_empty_response_returns_default()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_update_streaming.py
+- [[.test_empty_string()_10]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[.test_empty_strings_skipped()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_network.py
+- [[.test_empty_text()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_platform_base.py
+- [[.test_entries_attribute_exists()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session.py
+- [[.test_env_example_has_email_vars()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[.test_env_overrides_create_sms_config()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_sms.py
+- [[.test_env_overrides_set_home_channel()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_sms.py
+- [[.test_equal_length_prefers_sqlite()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session.py
+- [[.test_escapes_control_characters()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[.test_escaping_is_idempotent()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[.test_everyone_mention_preserved()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[.test_existing_platform_configs_accept_home_channel_env_overrides()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_config.py
+- [[.test_existing_thread_session_preserved()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session_dm_thread_seeding.py
+- [[.test_extract_email_address_bare()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[.test_extract_email_address_uppercase()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[.test_extract_email_address_with_name()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[.test_extract_media_finds_audio_tag()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_signal.py
+- [[.test_extract_media_finds_image_tag()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_signal.py
+- [[.test_failed_platform_not_queued_for_nonretryable()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_platform_reconnect.py
+- [[.test_failed_platform_queued_on_connect_failure()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_platform_reconnect.py
+- [[.test_fallback_without_database()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session.py
+- [[.test_falls_back_on_client_error()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_media_download_retry.py
+- [[.test_falls_back_to_text_after_max_retries_on_5xx()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_media_download_retry.py
+- [[.test_feishu_in_adapter_factory()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu.py
+- [[.test_feishu_in_authorization_maps()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu.py
+- [[.test_feishu_in_platform_enum()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu.py
+- [[.test_feishu_toolset_exists()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu.py
+- [[.test_fetch_extracts_sender_name()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[.test_fetch_handles_imap_error()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[.test_fetch_no_unseen_messages()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[.test_fetch_skips_seen_uids()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[.test_file_path_not_detected_as_command()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_command_bypass_active_session.py
+- [[.test_filename_uses_uuid()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[.test_filenames_are_unique()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[.test_filters_invalid_ips_at_init()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_network.py
+- [[.test_first_session_ever_returns_false()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session.py
+- [[.test_from_dict_defaults_to_first()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_discord_reply_mode.py
+- [[.test_from_dict_defaults_to_first()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_reply_mode.py
+- [[.test_from_dict_loads_reply_to_mode()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_discord_reply_mode.py
+- [[.test_from_dict_loads_reply_to_mode()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_reply_mode.py
+- [[.test_from_dict_treats_null_values_as_defaults()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_config.py
+- [[.test_full_roundtrip()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_config.py
+- [[.test_full_roundtrip()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session.py
+- [[.test_full_roundtrip_with_chat_topic()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session.py
+- [[.test_gateway_flag_enables_gateway_prompt_for_stash()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_update_streaming.py
+- [[.test_gateway_flag_parsed()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_update_streaming.py
+- [[.test_gateway_secret_capture_message_points_to_local_setup()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_platform_base.py
+- [[.test_get_chat_info()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[.test_get_pending_message_consumes_and_clears()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_queue_consumption.py
+- [[.test_group_sessions_are_isolated_per_user_when_user_id_present()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session.py
+- [[.test_group_sessions_can_be_shared_when_isolation_disabled()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session.py
+- [[.test_group_shows_chat_name()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session.py
+- [[.test_group_thread_includes_thread_id()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session.py
+- [[.test_group_thread_sessions_are_shared_by_default()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session.py
+- [[.test_group_thread_sessions_can_be_isolated_per_user()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session.py
+- [[.test_group_thread_starts_empty()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session_dm_thread_seeding.py
+- [[.test_handles_missing_channel()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_send_image_file.py
+- [[.test_handles_small_and_non_positive_max_len()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_platform_base.py
+- [[.test_header_to_bold()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[.test_header_with_bold_content()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[.test_hermes_sms_in_gateway_includes()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_sms.py
+- [[.test_hermes_sms_toolset_exists()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_sms.py
+- [[.test_homebrew_fallback_is_conditional()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_discord_opus.py
+- [[.test_html_body_fallback()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[.test_idle_session_expired()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_async_memory_flush.py
+- [[.test_image_attachment_sets_photo_type()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[.test_image_blocks_private_redirect()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_media_download_retry.py
+- [[.test_image_markdown_stripped()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_matrix.py
+- [[.test_inline_code()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_matrix.py
+- [[.test_inline_code_preserved()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[.test_input_fn_yes_proceeds_with_restore()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_update_streaming.py
+- [[.test_invalid_platform_raises()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session.py
+- [[.test_invalid_quick_commands_in_config_yaml_are_ignored()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_config.py
+- [[.test_italic_asterisk_conversion()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[.test_italic_conversion()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_matrix.py
+- [[.test_italic_does_not_span_lines()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_format.py
+- [[.test_italic_underscore_preserved()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[.test_jpg_image_extracted()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_send_image_file.py
+- [[.test_jsonl_longer_than_sqlite_returns_jsonl()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session.py
+- [[.test_keepalive_interval_is_reasonable()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[.test_large_token_count_triggers()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session_hygiene.py
+- [[.test_legacy_entry_without_field_defaults_false()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_async_memory_flush.py
+- [[.test_link_conversion()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[.test_link_conversion_strips_markdown_angle_brackets()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[.test_link_with_angle_brackets_and_parens()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[.test_link_with_multiple_paren_pairs()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[.test_link_with_parentheses_in_url()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[.test_link_without_parens_still_works()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[.test_local_cli()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session.py
+- [[.test_local_cli_defaults()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session.py
+- [[.test_local_prompt_mentions_machine()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session.py
+- [[.test_long_buffer_flushed_on_timeout()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[.test_markdown_stripped_in_speech()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[.test_markdown_unordered_list_with_asterisk()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[.test_matrix_enum_exists()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_matrix.py
+- [[.test_matrix_in_platform_list()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_matrix.py
+- [[.test_mentioned_threads_cap()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack_approval_buttons.py
+- [[.test_mentioned_threads_populated_on_mention()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack_approval_buttons.py
+- [[.test_message_count_alone_does_not_trigger()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session_hygiene.py
+- [[.test_message_only_code_block()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[.test_minimal_roundtrip()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session.py
+- [[.test_minimum_message_guard()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session_hygiene.py
+- [[.test_missing_optional_fields()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session.py
+- [[.test_mixed_audio_and_image()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_send_image_file.py
+- [[.test_mixed_content()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[.test_mixed_raw_and_escaped_entities()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[.test_module_importable_without_mautrix()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_matrix.py
+- [[.test_multi_user_thread_prompt()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session.py
+- [[.test_multiline_blockquote()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[.test_multiline_mixed_formatting()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[.test_multipart_html_only()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[.test_multipart_prefers_plain()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[.test_multiple_images_stripped()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_matrix.py
+- [[.test_multiple_numbers()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_signal.py
+- [[.test_multiple_queues_last_one_wins()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_queue_consumption.py
+- [[.test_multiple_threads_are_independent()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session_dm_thread_seeding.py
+- [[.test_mxc_uses_client_v1_endpoint()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_matrix.py
+- [[.test_mxc_with_different_server()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_matrix.py
+- [[.test_natural_mode_range()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_platform_base.py
+- [[.test_nested_blockquote()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[.test_nested_bold_in_link()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[.test_new_command_detected()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_command_bypass_active_session.py
+- [[.test_no_api_key_display_only()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[.test_no_attachments()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[.test_no_callback_returns_approval_required()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_approve_deny_commands.py
+- [[.test_no_multiplier_means_same_threshold_for_estimated_and_actual()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session_hygiene.py
+- [[.test_no_sync_callback_invoked()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_async_memory_flush.py
+- [[.test_no_thread_context_uses_default_subject()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[.test_no_thread_for_edit()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_matrix.py
+- [[.test_no_thread_for_reply()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_matrix.py
+- [[.test_no_warn_when_under()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session_hygiene.py
+- [[.test_no_whatsapp_section_no_extra()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_whatsapp_reply_prefix.py
+- [[.test_non_mxc_url_passthrough()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_matrix.py
+- [[.test_non_prefix_gt_still_escaped()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[.test_non_retryable_403_raises_immediately()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_media_download_retry.py
+- [[.test_non_retryable_404_falls_back_immediately()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_media_download_retry.py
+- [[.test_non_retryable_4xx_raises_immediately()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_media_download_retry.py
+- [[.test_non_retryable_4xx_raises_immediately()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_media_download_retry.py
+- [[.test_non_thread_group_sessions_still_isolated_per_user()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session.py
+- [[.test_non_thread_group_shows_user()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session.py
+- [[.test_none_mode_never_expires()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_async_memory_flush.py
+- [[.test_none_passthrough()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[.test_none_sentinel_flushes_buffer()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[.test_none_system_prompt()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_api_server.py
+- [[.test_normalize_interactive_card_preserves_title_body_and_actions()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu.py
+- [[.test_normalize_merge_forward_preserves_summary_lines()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu.py
+- [[.test_normalize_share_chat_exposes_summary_and_metadata()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu.py
+- [[.test_not_a_command()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_platform_base.py
+- [[.test_not_a_command_returns_full_text()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_platform_base.py
+- [[.test_off_mode()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_platform_base.py
+- [[.test_on_packet_buffer_write_holds_lock()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[.test_opus_decode_error_logged()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_discord_opus.py
+- [[.test_overestimate_fires_early_but_safely()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session_hygiene.py
+- [[.test_own_number_detection()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_sms.py
+- [[.test_parallel_mixed_approve_deny()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_approve_deny_commands.py
+- [[.test_parallel_subagent_approvals()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_approve_deny_commands.py
+- [[.test_parent_transcript_unaffected_by_thread()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session_dm_thread_seeding.py
+- [[.test_parse_post_content_extracts_text_mentions_and_media_refs()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu.py
+- [[.test_parse_post_content_preserves_rich_text_semantics()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu.py
+- [[.test_parse_post_content_uses_fallback_when_invalid()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu.py
+- [[.test_parse_target_ref_accepts_weixin_ids()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_weixin.py
+- [[.test_pathological_session_detected()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session_hygiene.py
+- [[.test_pending_message_available_after_normal_completion()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_queue_consumption.py
+- [[.test_persists_through_save_load()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_async_memory_flush.py
+- [[.test_plain_text_body()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[.test_plain_text_returns_html()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_matrix.py
+- [[.test_plain_text_unchanged()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_matrix.py
+- [[.test_platform_hint_exists()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_bluebubbles.py
+- [[.test_platforms_dict_includes_api_server()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_api_server_toolset.py
+- [[.test_playback_timeout_constant_exists()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[.test_png_image_extracted()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_send_image_file.py
+- [[.test_pre_escaped_ampersand_not_double_escaped()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[.test_pre_escaped_gt_not_double_escaped()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[.test_pre_escaped_lt_not_double_escaped()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[.test_prefix()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_api_server.py
+- [[.test_preserves_existing_slack_entities()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[.test_prompt_file_content()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_update_streaming.py
+- [[.test_prompt_omits_channel_topic_when_none()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session.py
+- [[.test_proportional_to_content()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session_hygiene.py
+- [[.test_proportional_to_count()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session_hygiene.py
+- [[.test_prune_seen_clears_expired()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_mattermost.py
+- [[.test_queue_does_not_set_interrupt_event()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_queue_consumption.py
+- [[.test_queue_stores_message_in_pending()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_queue_consumption.py
+- [[.test_raises_after_max_retries()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_media_download_retry.py
+- [[.test_raises_after_max_retries()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_media_download_retry.py
+- [[.test_raises_after_max_retries_exhausted()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_media_download_retry.py
+- [[.test_raises_after_max_retries_exhausted()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_media_download_retry.py
+- [[.test_raw_guid_returned_as_is()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_bluebubbles.py
+- [[.test_raw_mixed_with_other_variables()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_webhook_adapter.py
+- [[.test_raw_resolves_to_full_json_payload()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_webhook_adapter.py
+- [[.test_raw_truncated_at_4000_chars()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_webhook_adapter.py
+- [[.test_reasoning_survives_rewrite()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session.py
+- [[.test_register_and_resolve_unblocks_entry()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_approve_deny_commands.py
+- [[.test_regular_markdown_preserved()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_matrix.py
+- [[.test_regular_message_sets_interrupt_event()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_queue_consumption.py
+- [[.test_regular_text()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_platform_base.py
+- [[.test_rejects_empty_data()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_media_download_retry.py
+- [[.test_rejects_html_content()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_media_download_retry.py
+- [[.test_rejects_html_response()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_media_download_retry.py
+- [[.test_rejects_plain_text()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_media_download_retry.py
+- [[.test_render_delivery_extra_templates()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_webhook_adapter.py
+- [[.test_render_prompt_dot_notation()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_webhook_adapter.py
+- [[.test_render_prompt_missing_key_preserved()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_webhook_adapter.py
+- [[.test_render_prompt_no_template_dumps_json()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_webhook_adapter.py
+- [[.test_reply_does_not_double_re()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[.test_reply_prefix_bridged_from_yaml()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_whatsapp_reply_prefix.py
+- [[.test_reply_prefix_default_none()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_whatsapp_reply_prefix.py
+- [[.test_reply_prefix_empty_string()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_whatsapp_reply_prefix.py
+- [[.test_reply_prefix_from_extra()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_whatsapp_reply_prefix.py
+- [[.test_reply_subject_not_duplicated()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[.test_reply_uses_re_prefix()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[.test_reset_alias_detected()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_command_bypass_active_session.py
+- [[.test_resolve_all_unblocks_multiple_entries()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_approve_deny_commands.py
+- [[.test_resolve_model_name_default_profile()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_api_server.py
+- [[.test_resolve_model_name_explicit()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_api_server.py
+- [[.test_resolve_model_name_named_profile()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_api_server.py
+- [[.test_resolve_returns_zero_when_no_pending()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_approve_deny_commands.py
+- [[.test_resolve_single_pops_oldest_fifo()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_approve_deny_commands.py
+- [[.test_retries_on_429_then_succeeds()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_media_download_retry.py
+- [[.test_retries_on_429_then_succeeds()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_media_download_retry.py
+- [[.test_retries_on_429_then_succeeds()_3]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_media_download_retry.py
+- [[.test_retries_on_429_then_succeeds()_2]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_media_download_retry.py
+- [[.test_retries_on_500_then_succeeds()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_media_download_retry.py
+- [[.test_retries_on_500_then_succeeds()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_media_download_retry.py
+- [[.test_retries_on_timeout_then_succeeds()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_media_download_retry.py
+- [[.test_retries_on_timeout_then_succeeds()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_media_download_retry.py
+- [[.test_retries_on_timeout_then_succeeds()_2]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_media_download_retry.py
+- [[.test_returns_enabled_with_token()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_config.py
+- [[.test_returns_error_when_file_missing()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_send_image_file.py
+- [[.test_returns_error_when_file_missing()_2]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_send_image_file.py
+- [[.test_returns_error_when_file_missing()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_send_image_file.py
+- [[.test_returns_error_when_not_connected()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_send_image_file.py
+- [[.test_returns_error_when_not_connected()_2]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_send_image_file.py
+- [[.test_returns_error_when_not_connected()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_send_image_file.py
+- [[.test_returns_true_when_aiohttp_available()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_api_server.py
+- [[.test_returns_true_when_aiohttp_available()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_webhook_adapter.py
+- [[.test_rewrite_replaces_jsonl()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session.py
+- [[.test_rewrite_with_empty_list()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session.py
+- [[.test_room_in_m_direct_is_dm()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_matrix.py
+- [[.test_roundtrip()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_config.py
+- [[.test_roundtrip_preserves_unauthorized_dm_behavior()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_config.py
+- [[.test_roundtrip_to_dict_from_dict()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_async_memory_flush.py
+- [[.test_safe_redirect_allowed()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_media_download_retry.py
+- [[.test_seen_cache_tracks_post_ids()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_mattermost.py
+- [[.test_self_message_filtered()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[.test_send_calls_smtp()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[.test_send_document_uploads_file_attachment()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_send_image_file.py
+- [[.test_send_document_with_attachment()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[.test_send_failure_returns_error()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[.test_send_image_includes_url()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[.test_send_to_platform_has_email_branch()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[.test_send_typing_is_noop()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[.test_send_video_uploads_file_attachment()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_send_image_file.py
+- [[.test_sends_local_image_as_attachment()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_send_image_file.py
+- [[.test_sends_local_image_as_photo()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_send_image_file.py
+- [[.test_sends_local_image_via_upload()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_send_image_file.py
+- [[.test_sentence_splitting()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[.test_session_entry_default()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session.py
+- [[.test_session_entry_from_old_data()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session.py
+- [[.test_session_entry_roundtrip()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session.py
+- [[.test_session_key_differs_from_chat_id_for_dm()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_interrupt_key_match.py
+- [[.test_session_key_differs_from_chat_id_for_group()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_interrupt_key_match.py
+- [[.test_session_source_alt_fields()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_signal.py
+- [[.test_session_source_roundtrip()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_signal.py
+- [[.test_short_number_not_matched()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_signal.py
+- [[.test_signal_enum_exists()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_signal.py
+- [[.test_signal_has_all_media_methods()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_signal.py
+- [[.test_signal_in_allowlist_maps()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_signal.py
+- [[.test_signal_in_platform_list()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_signal.py
+- [[.test_signal_in_platform_map()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_signal.py
+- [[.test_signal_not_loaded_without_both_vars()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_signal.py
+- [[.test_simple_command()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_platform_base.py
+- [[.test_single_line_italic_still_works()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_format.py
+- [[.test_slack_prompt_includes_platform_notes()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session.py
+- [[.test_slash_command()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_platform_base.py
+- [[.test_slash_only()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_platform_base.py
+- [[.test_slash_only_returns_empty()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_platform_base.py
+- [[.test_small_session_below_thresholds()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session_hygiene.py
+- [[.test_sms_in_connected_platforms()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_sms.py
+- [[.test_sms_in_cronjob_deliver_description()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_sms.py
+- [[.test_sms_in_scheduler_platform_map()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_sms.py
+- [[.test_sms_in_send_message_platform_map()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_sms.py
+- [[.test_sms_platform_enum_exists()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_sms.py
+- [[.test_sms_platform_hint_exists()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_sms.py
+- [[.test_source_built_correctly()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[.test_source_has_finally_remove()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[.test_source_has_wait_for_timeout()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[.test_source_uses_get_running_loop()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[.test_sqlite_empty_falls_back_to_jsonl()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session.py
+- [[.test_sqlite_longer_than_jsonl_returns_sqlite()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session.py
+- [[.test_sse_url_encodes_plus_in_account()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_signal.py
+- [[.test_sse_url_encoding_preserves_digits()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_signal.py
+- [[.test_stop_clears_under_lock()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[.test_stop_command_detected()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_command_bypass_active_session.py
+- [[.test_stop_does_not_deadlock_with_on_packet()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[.test_stop_event_aborts_early()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[.test_store_creates_distinct_group_sessions_per_user()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session.py
+- [[.test_store_delegates_to_build_session_key()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session.py
+- [[.test_store_shares_group_sessions_when_disabled_in_config()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session.py
+- [[.test_strikethrough()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[.test_strip_html_basic()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[.test_strip_html_br_tags()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[.test_strip_html_entities()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[.test_strips_query_fragment_and_userinfo()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_platform_base.py
+- [[.test_subject_included_in_text()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[.test_subteam_mention_preserved()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[.test_success_on_first_attempt()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_media_download_retry.py
+- [[.test_success_on_first_attempt()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_media_download_retry.py
+- [[.test_success_on_first_attempt()_3]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_media_download_retry.py
+- [[.test_success_on_first_attempt()_2]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_media_download_retry.py
+- [[.test_success_returns_bytes()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_media_download_retry.py
+- [[.test_sync_voice_mode_state_to_adapter_restores_off_chats()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[.test_telegram_dm_includes_chat_id()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session.py
+- [[.test_telegram_prompt_contains_platform_and_chat()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session.py
+- [[.test_think_blocks_stripped()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[.test_thread_context_stored_after_dispatch()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[.test_thread_id_appended()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session.py
+- [[.test_thread_id_forwarded()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_send_image_file.py
+- [[.test_thread_id_from_m_relates_to()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_matrix.py
+- [[.test_thread_session_starts_empty()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session_dm_thread_seeding.py
+- [[.test_thread_sessions_per_user_defaults_to_false()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_config.py
+- [[.test_thread_without_parent_session_starts_empty()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session_dm_thread_seeding.py
+- [[.test_threshold_below_context_for_128k_model()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session_hygiene.py
+- [[.test_threshold_below_context_for_200k_model()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session_hygiene.py
+- [[.test_threshold_scales_with_model()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session_hygiene.py
+- [[.test_timeout_returns_default()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_update_streaming.py
+- [[.test_title_is_known_command()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_title_command.py
+- [[.test_to_dict_from_dict()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_config.py
+- [[.test_to_dict_from_dict()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_config.py
+- [[.test_to_dict_includes_reply_to_mode()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_discord_reply_mode.py
+- [[.test_to_dict_includes_reply_to_mode()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_reply_mode.py
+- [[.test_truncates_long_values()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_platform_base.py
+- [[.test_uk_number()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_signal.py
+- [[.test_under_threshold_no_trigger()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session_hygiene.py
+- [[.test_unflushed_entry_survives_restart_as_unflushed()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_async_memory_flush.py
+- [[.test_unknown_chat_type_uses_name()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session.py
+- [[.test_unknown_command_not_detected()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_command_bypass_active_session.py
+- [[.test_unknown_room_not_in_cache()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_matrix.py
+- [[.test_unregister_signals_all_entries()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_approve_deny_commands.py
+- [[.test_update_is_known_command()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_update_command.py
+- [[.test_update_session_none_does_not_change()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session.py
+- [[.test_update_session_sets_last_prompt_tokens()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session.py
+- [[.test_update_session_zero_resets()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session.py
+- [[.test_url_with_query_string_and_ampersand()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[.test_us_number()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_signal.py
+- [[.test_uses_database_count_when_available()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session.py
+- [[.test_uses_find_library_first()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_discord_opus.py
+- [[.test_uses_input_fn_when_provided()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_update_streaming.py
+- [[.test_uses_proxy_env_for_primary_and_fallback_transports()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_network.py
+- [[.test_valid_transcript_unaffected()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session.py
+- [[.test_verbose_is_in_gateway_known_commands()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_verbose_command.py
+- [[.test_voice_in_help_output()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[.test_voice_is_known_command()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[.test_warn_threshold_below_context()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session_hygiene.py
+- [[.test_warn_when_still_large()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session_hygiene.py
+- [[.test_webp_image_extracted()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_send_image_file.py
+- [[.test_wecom_in_platform_enum()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_wecom.py
+- [[.test_whatsapp_dm_includes_chat_id()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session.py
+- [[.test_whatsapp_prompt()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session.py
+- [[.test_whatsapp_section_without_reply_prefix()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_whatsapp_reply_prefix.py
+- [[.test_writes_prompt_file_and_reads_response()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_update_streaming.py
+- [[.to_dict()_12]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/config.py
+- [[.to_dict()_8]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/config.py
+- [[.to_dict()_10]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/config.py
+- [[.to_dict()_9]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/config.py
+- [[.to_dict()_15]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/session.py
+- [[.to_dict()_13]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/session.py
+- [[.to_string()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/delivery.py
+- [[.txt file under 100KB should have its content injected into event.text.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_discord_document_handling.py
+- [[.txt over 100KB should be cached but NOT injected into event.text.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_discord_document_handling.py
+- [[.update_session()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/session.py
+- [[approve all resolves all pending approvals.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_approve_deny_commands.py
+- [[approve all session resolves all with session scope.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_approve_deny_commands.py
+- [[approve must bypass (deadlock prevention).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_command_bypass_active_session.py
+- [[approve with no pending approval returns helpful message.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_approve_deny_commands.py
+- [[background must bypass so it spawns a parallel task, not an interrupt.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_command_bypass_active_session.py
+- [[deny all denies all pending approvals.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_approve_deny_commands.py
+- [[deny must bypass (deadlock prevention).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_command_bypass_active_session.py
+- [[deny signals the oldest blocked agent thread with 'deny'.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_approve_deny_commands.py
+- [[deny with no pending approval returns helpful message.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_approve_deny_commands.py
+- [[new called twice should not crash.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/e2e/test_platform_commands.py
+- [[new must be dispatched directly, not queued.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_command_bypass_active_session.py
+- [[new must fire on_session_finalize with the OLD session id.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session_boundary_hooks.py
+- [[new must fire on_session_reset with the NEW session id.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session_boundary_hooks.py
+- [[new must only clear the override for the session that triggered it.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session_model_reset.py
+- [[new must remove the session-scoped model override for that session.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session_model_reset.py
+- [[new with no prior model override must not raise.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session_model_reset.py
+- [[new@MyHermesBot must bypass the guard.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_command_bypass_active_session.py
+- [[pathtofile' should not resolve as a command.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_command_bypass_active_session.py
+- [[reset (alias for new) must be dispatched directly.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_command_bypass_active_session.py
+- [[status must bypass so it returns a system response.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_command_bypass_active_session.py
+- [[stop must be dispatched directly, not queued.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_command_bypass_active_session.py
+- [[stop without an active session spawns a background task         (the Level 2 ha]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_command_bypass_active_session.py
+- [[stop@MyHermesBot must bypass the guard.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_command_bypass_active_session.py
+- [[200 on first attempt → file uploaded and post created.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_media_download_retry.py
+- [[400 should fail immediately with only 1 API call (regression guard).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_anthropic_error_handling.py
+- [[401 should trigger credential refresh and retry once.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_anthropic_error_handling.py
+- [[401 with failed credential refresh should be treated as non-retryable.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_anthropic_error_handling.py
+- [[404 is non-retryable ( 500, != 429); send() is called right away.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_media_download_retry.py
+- [[429 must retry max_retries times, then return a failed result.      The agent no]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_anthropic_error_handling.py
+- [[429 on first attempt is retried; 200 on second attempt succeeds.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_media_download_retry.py
+- [[429 on first attempt is retried; raw bytes returned on second.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_media_download_retry.py
+- [[429 should be retried with backoff. First call fails, second succeeds.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_anthropic_error_handling.py
+- [[500 should be retried with backoff. First call fails, second succeeds.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_anthropic_error_handling.py
+- [[529 should be retried with backoff. First call fails, second succeeds.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_anthropic_error_handling.py
+- [[5xx on first attempt is retried; 200 on second attempt succeeds.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_media_download_retry.py
+- [[!channel special mention passes through unchanged.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[!date... formatting token passes through unchanged.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[!everyone special mention passes through unchanged.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[!subteamID user group mention passes through unchanged.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[CHANNEL_ID channel link passes through unchanged.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[think...think content is not spoken.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[' lines without a reply_to context should be preserved.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_matrix.py
+- [[@_all bypasses mention gating but NOT the allowlist policy.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu.py
+- [[@mention is stripped from message text.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_mattermost.py
+- [[A .md file under 100KB should have its content injected.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[A .txt file over 100 KB should NOT have its content injected.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_documents.py
+- [[A .txt file over 100KB should be cached but NOT injected.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[A .txt file under 100KB should have its content injected into event text.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[A .zip file should be cached as a supported document._1]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_discord_document_handling.py
+- [[A .zip file should be cached as a supported document.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[A .zip upload should be cached as a supported document.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_documents.py
+- [[A 10-message session should not trigger compression.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session_hygiene.py
+- [[A 25MB .zip should be accepted now that Discord documents allow up to 32MB.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_discord_document_handling.py
+- [[A 403 is not retried; it raises immediately.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_media_download_retry.py
+- [[A 404 (non-retryable) is raised immediately without any retry.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_media_download_retry.py
+- [[A 404 (non-retryable) is raised immediately without any retry._1]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_media_download_retry.py
+- [[A 429 response on the first attempt is retried; second attempt succeeds.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_media_download_retry.py
+- [[A 429 response on the first attempt is retried; second attempt succeeds._1]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_media_download_retry.py
+- [[A 500 response on the first attempt is retried; second attempt succeeds.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_media_download_retry.py
+- [[A PDF attachment should be downloaded, cached, and set as DOCUMENT type.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[A PDF attachment should be downloaded, cached, typed as DOCUMENT.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_discord_document_handling.py
+- [[A channel that is NOT a discord.Thread or discord.DMChannel.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_discord_slash_commands.py
+- [[A chunk near the 4096-char limit should trigger longer delay.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_text_batching.py
+- [[A chunk near the 4096-char limit should trigger longer delay._1]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_text_batching.py
+- [[A claimed pending file from a crashed notifier is still deliverable.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_update_command.py
+- [[A clean 200 response caches the audio and returns a path.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_media_download_retry.py
+- [[A clean 200 response caches the image and returns a path.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_media_download_retry.py
+- [[A different thread_id in the same group should resolve its own skill.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_dm_topics.py
+- [[A document attachment should produce 'applicationpdf', not 'document'.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_mattermost.py
+- [[A document over 20MB should be skipped.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[A document over 32MB should be skipped — media_urls stays empty.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_discord_document_handling.py
+- [[A genuinely unknown foobar should return user-facing guidance, not     silently]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_unknown_command.py
+- [[A local file is sent via bot.send_document and returns success.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_documents.py
+- [[A message like 'pathtofile' must not bypass the guard.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_command_bypass_active_session.py
+- [[A real built-in like status must NOT hit the unknown-command guard.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_unknown_command.py
+- [[A realistic agent response with multiple formatting types.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_matrix.py
+- [[A redirect to a public IP is allowed through.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_media_download_retry.py
+- [[A room listed in m.direct should be detected as DM.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_matrix.py
+- [[A single 409 should trigger a retry, not an immediate fatal error.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_conflict.py
+- [[A single delivery target.          Represents where a message should be sent]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/delivery.py
+- [[A timeout on the first attempt is retried; second attempt succeeds.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_media_download_retry.py
+- [[A timeout on the first attempt is retried; second attempt succeeds._1]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_media_download_retry.py
+- [[AAAA records (type 28) and CNAME (type 5) should be skipped.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_network.py
+- [[ANSI escape codes are removed from output.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_update_command.py
+- [[API errors during reaction should not propagate.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_reactions.py
+- [[API server resolves toolsets from config like all other platforms.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_api_server_toolset.py
+- [[APIServerAdapter]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/api_server.py
+- [[Abstract base class for cloud browser providers.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/browser_providers/base.py
+- [[Adapter send() delivers notification to fake server REST endpoint.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/integration/test_ha_integration.py
+- [[Adapter should ignore messages from its own number.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_sms.py
+- [[Adapter whose connect() result can be controlled.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_platform_reconnect.py
+- [[Adapter with a mock bot attached.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_documents.py
+- [[Add CORS headers for explicitly allowed origins; handle OPTIONS preflight.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/api_server.py
+- [[Add PCM data to buffer. 48kHz stereo 16-bit = 192000 bytessec.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[Add a persistent ACK emoji reaction to signal the message was received.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[Add a thread to the participation set and persist.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[Add a thread to the participation set and persist._1]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/matrix.py
+- [[Add an emoji reaction to a Discord message.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[Add an emoji reaction to a message. Returns True on success.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/slack.py
+- [[Add an in-progress reaction for normal Discord message events.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[Add an in-progress reaction when message processing begins.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/telegram.py
+- [[Add eyes reaction when the agent starts processing a message.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/matrix.py
+- [[Add security headers to all responses (including errors).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/api_server.py
+- [[After new, status should report the fresh session.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/e2e/test_platform_commands.py
+- [[After MAX_NETWORK_RETRIES attempts, the adapter should set a fatal error     rat]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_network_reconnect.py
+- [[After TTL expires, the same delivery ID is accepted again.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_webhook_adapter.py
+- [[After agent finishes without interrupt, pending message should         still be]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_queue_consumption.py
+- [[After clearing thread_id, subsequent chunks should also use None.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_thread_fallback.py
+- [[After dispatching a message, thread context should be stored.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[After exhausting retries, the conflict should become fatal.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_conflict.py
+- [[After flushing, internal state should be clean.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_text_batching.py
+- [[After max attempts, platform should be removed from retry queue.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_platform_reconnect.py
+- [[After passing the 'not running' guard, the sentinel must be     written into _ru]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session_race_guard.py
+- [[After sending a 'too many requests' rejection, rate limit is recorded     so sub]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_unauthorized_dm_behavior.py
+- [[After the 60-second window passes, requests are allowed again.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_webhook_adapter.py
+- [[Agent already called text_to_speech tool runner skips.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[Agent exception returns 500.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_api_server.py
+- [[Agent fell back to a different model than the override.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_model_switch_persistence.py
+- [[Agent that emits a tool call with a very long preview string.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_run_progress_topics.py
+- [[All marker files are cleaned up when update finishes.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_update_streaming.py
+- [[Allow non-browser clients and explicitly configured browser origins.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/api_server.py
+- [[Allowed origins receive explicit CORS headers.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_api_server.py
+- [[Already-escaped &amp; must not become &amp;amp;.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[Already-escaped &gt; in plain text must not become &amp;gt;.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[Already-escaped &lt; must not become &amp;lt;.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[Already-seen UIDs should not be fetched again.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[Ampersand in URL query string must not be escaped.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[An HTML sign-in page from Slack is rejected, not cached as image.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_media_download_retry.py
+- [[An audio attachment should produce 'audioogg', not 'audio'.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_mattermost.py
+- [[An entry without memory_flushed stays False after reload.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_async_memory_flush.py
+- [[An image attachment should produce 'imagepng', not 'image'.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_mattermost.py
+- [[An internal event should skip _is_user_authorized entirely.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_internal_event_bypass_pairing.py
+- [[An internal event with no user_id must not generate a pairing code.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_internal_event_bypass_pairing.py
+- [[Angle-bracket URL with parens (CommonMark syntax).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[Anthropic 'prompt is too long' error should trigger context compression, not imm]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_anthropic_error_handling.py
+- [[Append a message to a session's transcript (SQLite + legacy JSONL).          Arg]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/session.py
+- [[Apply Feishu-specific burst protection before entering the base adapter.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[Apply Telegram group trigger rules.          DMs remain unrestricted. Groupsupe]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/telegram.py
+- [[Approve some, deny others in a parallel batch.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_approve_deny_commands.py
+- [[Array input with rolecontent objects.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_api_server.py
+- [[Asking for 'My Project' when 'My Project 2' exists gets the latest.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_resume_command.py
+- [[Asterisk list items must not trigger italic conversion.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[Async function raises on 401 when token is wrong.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/integration/test_ha_integration.py
+- [[Async function raises on 500 response.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/integration/test_ha_integration.py
+- [[Audio MIME routes to cache_audio_from_bytes.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_bluebubbles.py
+- [[Audio buffered before SPEAKING → SPEAKING maps → next check returns it.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[Audio reception SSRC mapping, DAVE passthrough, buffer lifecycle.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[Auto-created threads should be tracked for future mention-free replies.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_discord_free_response.py
+- [[Auto-disconnect after VOICE_TIMEOUT seconds of inactivity.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[Auto-join rooms when invited.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/matrix.py
+- [[Auto-mapped SSRC stays mapped for subsequent checks.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[Auto-thread should not create threads inside existing threads.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_discord_slash_commands.py
+- [[Auto-threading should be enabled by default (DISCORD_AUTO_THREAD defaults to 'tr]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_discord_free_response.py
+- [[BB might return 201 Created — must still succeed.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_bluebubbles.py
+- [[Background task that actually processes the message.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[Base adapter auto-TTS must clean up generated audio file.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[Base class for platform adapters.          Subclasses implement platform-specifi]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[BasePlatformAdapter_1]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[BasePlatformAdapter.extract_media should find MEDIA audio paths.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_signal.py
+- [[BasePlatformAdapter.extract_media should find MEDIA image paths.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_signal.py
+- [[Basic approve signals the oldest blocked agent thread.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_approve_deny_commands.py
+- [[Best-effort check for whether a Discord channel is a forum channel.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[Best-effort discovery of bot identity for precise group mention gating.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[Best-effort extraction of inbound media to local cache paths.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/wecom.py
+- [[Binary bytes that aren't valid UTF-8 in a .txt — content not injected but file s]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_documents.py
+- [[Blockquote '' markers must survive format → chunk → send pipeline.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[Blockquote containing bold text.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[Blockquote containing inline code.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[Blockquote lines interleaved with plain text.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[BlueBubbles iMessage platform adapter.  Uses the local BlueBubbles macOS server]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/bluebubbles.py
+- [[Bold inside link label — label is stashed before bold pass.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[Bold markers inside code blocks should not be converted.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_format.py
+- [[Bold+italic text is formatted as _text_ in edited messages.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[Bold+italic text is formatted as _text_ in sent messages.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[Bold+italic in a sentence.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[Bot's own SSRC → dropped (echo prevention).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[Bot's sent messages are tracked so thread replies work without @mention.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack_approval_buttons.py
+- [[Both bold italic and bold in the same message.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[Both marker and output files are deleted after notification.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_update_command.py
+- [[BrokenPipeError (another disconnect variant) also cancels the task.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_sse_agent_cancel.py
+- [[Browser preflight is rejected unless CORS is explicitly configured.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_api_server.py
+- [[Browser-originated requests are rejected unless explicitly allowed.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_api_server.py
+- [[Buffer Telegram media-group items so albums arrive as one logical event.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/telegram.py
+- [[Buffer a text event and reset the flush timer.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/matrix.py
+- [[Buffer a text event and reset the flush timer.          When Discord splits a lo]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[Buffer a text event and reset the flush timer.          When Telegram splits a l]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/telegram.py
+- [[Buffer a text event and reset the flush timer.          When WeCom splits a long]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/wecom.py
+- [[Buffer longer than long_flush_len is flushed on queue timeout.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[Buffer should not grow past _MAX_PENDING_EVENTS.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_matrix.py
+- [[Buffer with no user and very old timestamp is discarded.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[Bug fix file upload fallbacks lost thread context (metadata) when     calling s]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[Bug disconnect() left voice dicts populated after closing client.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[Build HTTP Basic auth header value for Twilio.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/sms.py
+- [[Build a MessageEvent for testing._2]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_background_command.py
+- [[Build a MessageEvent for testing._5]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_reasoning_command.py
+- [[Build a MessageEvent for testing._1]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_resume_command.py
+- [[Build a MessageEvent for testing._4]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_title_command.py
+- [[Build a MessageEvent for testing._3]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_update_command.py
+- [[Build a MessageEvent for testing._6]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_update_streaming.py
+- [[Build a MessageEvent for testing.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_verbose_command.py
+- [[Build a MessageEvent from a Discord slash command interaction.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[Build a MessageEvent from a Telegram message.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/telegram.py
+- [[Build a MessageEvent from bridge message data, downloading images to cache.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/whatsapp.py
+- [[Build a MessageEvent pointing at a thread and send it through handle_message.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[Build a PlatformConfig suitable for WebhookAdapter.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_webhook_adapter.py
+- [[Build a context-manager mock for an aiohttp response.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_media_download_retry.py
+- [[Build a deterministic session key from a message source.      This is the single]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/session.py
+- [[Build a fake transcript with n_messages userassistant pairs.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session_hygiene.py
+- [[Build a full session context from a source and config.          This is used to]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/session.py
+- [[Build a history that estimates to roughly target_tokens tokens.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session_hygiene.py
+- [[Build a lightweight mock aiohttp request for non-HTTP tests.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_webhook_adapter.py
+- [[Build a minimal APIServerAdapter with mocked internals.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_sse_agent_cancel.py
+- [[Build a minimal DiscordAdapter with HERMES_HOME pointed at tmp_path.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_discord_thread_persistence.py
+- [[Build a minimal DoH JSON response with A records.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_network.py
+- [[Build a minimal MattermostAdapter with mocked internals.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_media_download_retry.py
+- [[Build a minimal valid RTP packet for _on_packet.          We need RTP header (1]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[Build a mock Slack message event with file attachments.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[Build a mock Telegram Message with the given documentphoto.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_documents.py
+- [[Build a mock aiohttp request.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_sse_agent_cancel.py
+- [[Build a mock aiohttp session + response for async-with patterns.          aiohtt]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_homeassistant.py
+- [[Build a mock httpx response that looks like a redirect.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_media_download_retry.py
+- [[Build a properly-structured aiohttp mock chain.          session.post() returns]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_send_message_tool.py
+- [[Build a readable chat name for thread-like Discord channels, including forum con]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[Build a standardized error payload with redacted content.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/send_message_tool.py
+- [[Build a tiny mock httpx.AsyncClient.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_bluebubbles.py
+- [[Build an httpx.Response with a request attached (needed for raise_for_status).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_network.py
+- [[Build kwargs for ``commands.Bot()``  ``discord.Client()`` with proxy.      Retu]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[Build kwargs for standalone ``aiohttp.ClientSession`` with proxy.      Returns `]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[Build paginated model buttons. Returns (keyboard, page_info_text).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/telegram.py
+- [[Build the aiohttp Application from the adapter (without starting a full server).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_webhook_adapter.py
+- [[Build the aiohttp Application from the adapter.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_webhook_integration.py
+- [[Build the dynamic system prompt section that tells the agent about its context.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/session.py
+- [[Build the full output item array from the agent's messages.          Walks resu]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/api_server.py
+- [[Build the model dropdown for a specific provider.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[Build the provider dropdown menu.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[Bullet list items using  must NOT be merged into italic.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_format.py
+- [[CORS is disabled unless explicitly configured.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_api_server.py
+- [[Cache a thread_id - topic_name mapping discovered from an incoming message.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/telegram.py
+- [[Cache an inbound imagefilemedia reference to local storage.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/wecom.py
+- [[Cache entry for fetched thread context.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/slack.py
+- [[Cache should evict oldest entries when exceeding the size limit.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[Cache token lines should be omitted when zero.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_usage_command.py
+- [[Call real _should_send_voice_reply on a GatewayRunner instance.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[Call the async tool functions directly against the fake server.      Note we ca]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/integration/test_ha_integration.py
+- [[Called by dingtalk-stream in its thread when a message arrives.          Schedul]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/dingtalk.py
+- [[Calling verbose repeatedly cycles through all four modes.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_verbose_command.py
+- [[Cancel any in-flight background message-processing tasks.          Used during g]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[Cannot use both conversation and previous_response_id.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_api_server.py
+- [[Captions longer than 1024 chars are truncated.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_documents.py
+- [[Captures and decodes voice audio from a Discord voice channel.      Attaches to]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[Case-insensitive allowlist match with ```` support.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/wecom.py
+- [[Challenge requests must succeed even when no encrypt_key is set.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu.py
+- [[Channel Topic line should NOT appear when chat_topic is None.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session.py
+- [[Channel messages without a bot mention should be ignored.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[Channel topic should appear in the session context prompt.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session.py
+- [[Channels NOT in free-response list still require @mention.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_mattermost.py
+- [[Channels NOT in no_thread_channels still get auto-threading.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_discord_channel_controls.py
+- [[Channels in no_thread_channels should not auto-create threads.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_discord_channel_controls.py
+- [[Channels not in the ignored list process normally.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_discord_channel_controls.py
+- [[Chat ID not in group_topics config should fall through silently.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_dm_topics.py
+- [[Chat completions returns real token counts.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_api_server.py
+- [[Check INBOX for unseen messages and dispatch them.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/email.py
+- [[Check and record a message ID. Returns True if already seen.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/dingtalk.py
+- [[Check if API server dependencies are available.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/api_server.py
+- [[Check if DingTalk dependencies are available and configured.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/dingtalk.py
+- [[Check if Discord dependencies are available.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[Check if FeishuLark dependencies are available.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[Check if Home Assistant dependencies are available and configured.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/homeassistant.py
+- [[Check if SMS adapter dependencies are available.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/sms.py
+- [[Check if Signal is configured (has URL and account).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/signal.py
+- [[Check if Slack dependencies are available.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/slack.py
+- [[Check if Telegram dependencies are available.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/telegram.py
+- [[Check if WeCom runtime dependencies are available.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/wecom.py
+- [[Check if WhatsApp dependencies are available.          WhatsApp requires a Node.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/whatsapp.py
+- [[Check if a URL points to an animated GIF (vs a static image).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[Check if a room is a DM.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/matrix.py
+- [[Check if a session has expired based on its reset policy.                  Works]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/session.py
+- [[Check if a session should be reset based on policy.                  Returns the]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/session.py
+- [[Check if adapter is currently connected.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[Check if any sessions have ever been created (across all platforms).          Us]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/session.py
+- [[Check if email platform dependencies are available.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/email.py
+- [[Check if message reactions are enabled via configenv.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[Check if message reactions are enabled via configenv._1]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/telegram.py
+- [[Check if the bot is connected to a voice channel in this guild.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[Check if there's a pending interrupt for a session.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[Check if there's an active session for a thread.          Used to determine if t]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/slack.py
+- [[Check if this is a command message (e.g., new, reset).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[Check if user is in DISCORD_ALLOWED_USERS.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[Check if webhook adapter dependencies are available.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/webhook.py
+- [[Check whether any mention targets the configured or inferred bot identity.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[Choose the normalized inbound message type.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/wecom.py
+- [[Chunks near the 2000-char limit should trigger longer delay.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_text_batching.py
+- [[Chunks near the 4000-char limit should trigger longer delay.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_text_batching.py
+- [[Chunks near the 4000-char limit should trigger longer delay._1]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_text_batching.py
+- [[Cleans up pending file and returns error on Popen failure.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_update_command.py
+- [[Cleanup should not fail if directory doesn't exist.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_send_image_file.py
+- [[Cleanup should not fail on empty directory.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_send_image_file.py
+- [[Close WebSocket and session.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/homeassistant.py
+- [[Close the bridge log file handle if open.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/whatsapp.py
+- [[Close the database connection._1]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/api_server.py
+- [[Close the live websocketsession, if any.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/wecom.py
+- [[Code-only response results in empty speech text.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[Coerce config values into a trimmed string list.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/wecom.py
+- [[Coerce value to int with optional default and minimum constraint.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[Commands that must bypass the active-session guard.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_command_bypass_active_session.py
+- [[Common handler for simple slash commands that dispatch a command string.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[Compile optional regex wake-word patterns for group triggers.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/telegram.py
+- [[Comprehensive regex Markdown-to-HTML for Matrix.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/matrix.py
+- [[Compute X-Hub-Signature-256 for body using secret.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_webhook_adapter.py
+- [[Compute X-Hub-Signature-256 for body using secret._1]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_webhook_integration.py
+- [[Compute X-Webhook-Signature (plain HMAC-SHA256 hex) for body.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_webhook_adapter.py
+- [[Compute the external webhook URL for BlueBubbles registration.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/bluebubbles.py
+- [[Concrete adapter with abstract methods stubbed out.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_command_bypass_active_session.py
+- [[Configuration for a single messaging platform.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/config.py
+- [[Configured origins can complete browser preflight.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_api_server.py
+- [[Connect to DingTalk via Stream Mode.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/dingtalk.py
+- [[Connect to Discord and start receiving events.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[Connect to FeishuLark.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[Connect to HA WebSocket API and subscribe to events.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/homeassistant.py
+- [[Connect to Mattermost and start the WebSocket listener.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/mattermost.py
+- [[Connect to Slack via Socket Mode.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/slack.py
+- [[Connect to Telegram via polling or webhook.          By default, uses long polli]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/telegram.py
+- [[Connect to signal-cli daemon and start SSE listener.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/signal.py
+- [[Connect to the IMAP server and start polling for new messages.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/email.py
+- [[Connect to the Matrix homeserver and start syncing.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/matrix.py
+- [[Connect to the WeCom AI Bot gateway.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/wecom.py
+- [[Connect to the WebSocket and listen for events, reconnecting on failure.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/mattermost.py
+- [[Connect to the platform and start receiving messages.                  Returns T]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[ConnectTimeout is a connection error, not a delivery-ambiguous timeout.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_send_retry.py
+- [[ConnectTimeout is safe to retry — the connection was never established.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_send_retry.py
+- [[Content-Length  max_body_bytes returns 413.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_webhook_adapter.py
+- [[Continuously send typing indicator until cancelled.                  TelegramDi]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[Continuously sync with the homeserver.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/matrix.py
+- [[Contrast regular messages DO trigger interrupt.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_queue_consumption.py
+- [[Control characters are stripped and sanitized title is stored.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_title_command.py
+- [[Controls when sessions reset (lose context).          Modes     - daily Rese]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/config.py
+- [[Convert Markdown to Matrix-compatible HTML (org.matrix.custom.html).          Us]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/matrix.py
+- [[Convert PCM - WAV - STT - callback.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[Convert a fetched email into a MessageEvent and dispatch it.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/email.py
+- [[Convert a state_changed event into a human-readable description.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/homeassistant.py
+- [[Convert back to string format.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/delivery.py
+- [[Convert mxcservermedia_id to an HTTP download URL.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/matrix.py
+- [[Convert raw PCM to 16kHz mono WAV via ffmpeg.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[Convert standard markdown to Slack mrkdwn format.          Protected regions (co]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/slack.py
+- [[Convert standard markdown to Telegram MarkdownV2 format.          Protected regi]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/telegram.py
+- [[Counter is set in __init__, not as a class variable.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[Crash resilience — existing registration is reused, no POST needed.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_bluebubbles.py
+- [[Create a Discord thread from a slash command and start a session in it.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[Create a DiscordAdapter with mocked client and channel for send() tests.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_discord_reply_mode.py
+- [[Create a GatewayRunner with a fake config for the given mode.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_background_process_notifications.py
+- [[Create a GatewayRunner with mocked internals for e2e testing.      Skips __init_]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/e2e/conftest.py
+- [[Create a GatewayRunner with notifications set to 'all'.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_internal_event_bypass_pairing.py
+- [[Create a MatrixAdapter with mocked config._1]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_matrix.py
+- [[Create a MattermostAdapter with mocked config.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_mattermost.py
+- [[Create a SignalAdapter with sensible test defaults.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_signal.py
+- [[Create a SlackAdapter instance with mocked internals.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack_approval_buttons.py
+- [[Create a TelegramAdapter with mocked internals.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_approval_buttons.py
+- [[Create a TelegramAdapter with optional DMgroup topics config.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_dm_topics.py
+- [[Create a WebhookAdapter with sensible defaults for testing.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_webhook_adapter.py
+- [[Create a WebhookAdapter with the given routes.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_webhook_integration.py
+- [[Create a bare GatewayRunner with a mock session_store and optional session_db.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_resume_command.py
+- [[Create a bare GatewayRunner with a mock session_store and optional session_db._1]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_title_command.py
+- [[Create a bare GatewayRunner with minimal mocks.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_background_command.py
+- [[Create a bare GatewayRunner without calling __init__._2]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_reasoning_command.py
+- [[Create a bare GatewayRunner without calling __init__._1]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_update_command.py
+- [[Create a bare GatewayRunner without calling __init__._4]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_update_streaming.py
+- [[Create a bare GatewayRunner without calling __init__.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_verbose_command.py
+- [[Create a bare GatewayRunner without calling __init__._3]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[Create a forum topic in a private (DM) chat.          Uses Bot API 9.4's createF]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/telegram.py
+- [[Create a lightweight set of fake ``mautrix`` modules.      The adapter does ``fr]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_matrix.py
+- [[Create a minimal DiscordAdapter for testing text batching.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_text_batching.py
+- [[Create a minimal FeishuAdapter for testing adaptive delay.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_text_batching.py
+- [[Create a minimal GatewayRunner via object.__new__ to skip __init__.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_platform_reconnect.py
+- [[Create a minimal GatewayRunner with stubbed internals.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_model_switch_persistence.py
+- [[Create a minimal MatrixAdapter for testing text batching.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_text_batching.py
+- [[Create a minimal TelegramAdapter for testing adaptive delay.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_text_batching.py
+- [[Create a minimal TelegramAdapter for testing text batching.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_text_batching.py
+- [[Create a minimal WeComAdapter for testing text batching.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_text_batching.py
+- [[Create a minimal adapter for testing the active-session guard.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_command_bypass_active_session.py
+- [[Create a minimal adapter instance for testing staticinstance methods.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_platform_base.py
+- [[Create a mock Telegram Document object.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_documents.py
+- [[Create a mock Telegram File with download_as_bytearray.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_documents.py
+- [[Create a mock Telegram Message for _build_message_event tests.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_dm_topics.py
+- [[Create a mock session store with entries dict.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[Create a new Matrix room.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/matrix.py
+- [[Create a new chat by sending the first message to address.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/bluebubbles.py
+- [[Create a platform adapter wired to runner, with send methods mocked.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/e2e/conftest.py
+- [[Create a receiver that can process _on_packet with mocked NaCl + Opus.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[Create a thread from a user message for auto-threading.          Returns the cre]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[Create a thread in the current Discord channel.          Tries ``parent_channel.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[Create an AIAgent instance using the gateway's runtime config.          Uses _re]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/api_server.py
+- [[Create an AIAgent subclass that raises error_cls on API calls.      If recover_a]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_anthropic_error_handling.py
+- [[Create an EmailAdapter with mocked env vars.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[Create an adapter with a mock session store attached.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[Create an adapter with optional API key.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_api_server.py
+- [[Create an agent and run a conversation in a thread executor.          Returns ``]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/api_server.py
+- [[Create event with raw_message carrying guild info.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[Create the aiohttp app from the adapter (without starting the full server).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_api_server.py
+- [[Creating a thread session should not alter parent's transcript.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session_dm_thread_seeding.py
+- [[Custom threshold percentage from config should be respected.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session_hygiene.py
+- [[DAVE decrypt 'Unencrypted' error → use data as-is, don't drop.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[DAVE decrypt non-Unencrypted error → packet dropped.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[DELETE apijobs{id} returns 404 when job doesn't exist.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_api_server_jobs.py
+- [[DELETE apijobs{id} returns 501 when _CRON_AVAILABLE is False.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_api_server_jobs.py
+- [[DELETE apijobs{id} returns ok.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_api_server_jobs.py
+- [[DELETE apijobs{id} without API key returns 401.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_api_server_jobs.py
+- [[DELETE apijobs{job_id} — delete a cron job.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/api_server.py
+- [[DELETE v1responses{response_id} — delete a stored response.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/api_server.py
+- [[DELETE removes a stored response and returns confirmation.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_api_server.py
+- [[DISCORD_REACTIONS=0 should also disable reactions.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_discord_reactions.py
+- [[DISCORD_REPLY_TO_MODE creates PlatformConfig even without DISCORD_BOT_TOKEN.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_discord_reply_mode.py
+- [[DM context (no guild_id) returns error.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[DM messages should be processed without requiring a bot mention.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[DM thread sessions start empty regardless of platform.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session_dm_thread_seeding.py
+- [[DM threads are single-user and should show User, not multi-user note.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session.py
+- [[DM threads use their own keying logic and are not affected.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session.py
+- [[DMs (channel_type=D) always respond regardless of mention settings.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_mattermost.py
+- [[DMs should never be affected by ignored_channels.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_discord_channel_controls.py
+- [[Daily mode should expire sessions from before today's reset hour.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_async_memory_flush.py
+- [[Debounce rapid Feishu text bursts into a single MessageEvent.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[Decode an RFC 2047 encoded email header into a plain string.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/email.py
+- [[Default behavior require @mention in server channels.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_discord_free_response.py
+- [[Default profile falls back to 'hermes-agent'.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_api_server.py
+- [[Default messages without @mention in channels are skipped.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_mattermost.py
+- [[Delete cached documents older than max_age_hours.      Returns the number of f]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[Delete cached images older than max_age_hours.      Returns the number of file]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[Deliver content to a messaging platform.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/delivery.py
+- [[Deliver content to all specified targets.                  Args             con]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/delivery.py
+- [[Deliver the agent's response to the configured destination.          chat_id is]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/webhook.py
+- [[Delivery routing for cron job outputs and agent responses.  Routes messages to t]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/delivery.py
+- [[DeliveryTarget]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/delivery.py
+- [[Derive a stable session ID from the conversation's first user message.      Open]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/api_server.py
+- [[Derive the advertised model name for v1models.          Priority         1. E]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/api_server.py
+- [[Describe a Telegram sticker via vision analysis, with caching.          For stat]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/telegram.py
+- [[Describes where a message originated from.          This information is used to]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/session.py
+- [[Detect bare local file paths in response text for native media delivery.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[Detects .update_prompt.json and sends it to the user.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_update_streaming.py
+- [[Determine if this message chunk should thread to the original message.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/telegram.py
+- [[Deterministic 12-char hex hash of an identifier.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/session.py
+- [[Different DM chats must not collapse into one shared session.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session.py
+- [[Different SSRCs → separate buffers.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[Different conversation names have independent histories.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_api_server.py
+- [[Different first messages produce different session_ids.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_api_server.py
+- [[Different models should have different compression thresholds.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session_hygiene.py
+- [[Different post IDs should both be processed.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_mattermost.py
+- [[Digits and country codes should pass through URL encoding unchanged.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_signal.py
+- [[DingTalk chatbot adapter using Stream Mode.      The dingtalk-stream SDK maintai]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/dingtalk.py
+- [[DingTalk does not support typing indicators.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/dingtalk.py
+- [[DingTalk platform adapter using Stream Mode.  Uses dingtalk-stream SDK for real-]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/dingtalk.py
+- [[Disable DoH auto-discovery so connect() uses the plain builder chain.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_conflict.py
+- [[Disable DoH auto-discovery so connect() uses the plain builder chain._1]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_network_reconnect.py
+- [[Disconnect from DingTalk.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/dingtalk.py
+- [[Disconnect from Discord.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[Disconnect from FeishuLark.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[Disconnect from Home Assistant.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/homeassistant.py
+- [[Disconnect from Matrix.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/matrix.py
+- [[Disconnect from Mattermost.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/mattermost.py
+- [[Disconnect from Slack.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/slack.py
+- [[Disconnect from WeCom.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/wecom.py
+- [[Disconnect from the platform.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[Disconnect from the voice channel in a guild.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[Discord VC + voice input base adapter play_tts plays in VC,         so runner s]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[Discord VC + voice_only + voice base adapter handles.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[Discord adapter skips play_tts when bot is in a voice channel.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[Discord bot adapter.      Handles     - Receiving messages from servers and DMs]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[Discord threads are shared across participants by default.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session.py
+- [[DiscordAdapter]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[DiscordAdapter has _on_voice_disconnect callback attribute.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[Disk-backed ``context_token`` cache keyed by account + peer.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/weixin.py
+- [[Dispatch a single event through the agent pipeline with per-chat serialization]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[Dispatch the current text batch immediately.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[Dispatched event should have chat_type=thread and chat_id=thread_id.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_discord_slash_commands.py
+- [[DoH returns only the same blocked IP — seed list is the fallback.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_network.py
+- [[Does not crash if the platform adapter is not connected.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_update_command.py
+- [[Does nothing when no pending file exists.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_update_command.py
+- [[Domain filter is applied after fetching from server.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/integration/test_ha_integration.py
+- [[Dot-notation {pull_request.title} resolves nested keys.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_webhook_adapter.py
+- [[Download a Slack file and return raw bytes, with retry.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/slack.py
+- [[Download a Slack file using the bot token for auth, with retry.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/slack.py
+- [[Download a URL and upload it as a file attachment.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/mattermost.py
+- [[Download a remote image then send it through the native Feishu image flow.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[Download an attachment from BlueBubbles and cache it locally.          Returns t]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/bluebubbles.py
+- [[Download an image URL and upload it to Matrix.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/matrix.py
+- [[Download an image and upload it as a file attachment.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/mattermost.py
+- [[Download an image from a URL and save it to the local cache.      Retries on tra]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[Download image URL to cache, send natively via bridge.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/whatsapp.py
+- [[Drop delivery_info entries older than the idempotency TTL.          Mirrors the]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/webhook.py
+- [[Duplicate topic error should return None gracefully.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_dm_topics.py
+- [[During gateway shutdown, sentinel entries in _running_agents     should be skipp]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session_race_guard.py
+- [[E2E verify that sequential streaming edits all go through format_message.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[EMAIL_ALLOWED_USERS should be in platform_env_map.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[EMAIL_ALLOW_ALL_USERS should be in platform_allow_all_map.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[Each  list item should remain as a separate line, not become italic.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_format.py
+- [[Each VoiceReceiver instance has its own debug counter.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[Each background task gets a unique task ID.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_background_command.py
+- [[Each thread from the same parent starts empty and stays independent.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session_dm_thread_seeding.py
+- [[Edge cases — threads always start empty regardless of context.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session_dm_thread_seeding.py
+- [[Edit a previously sent Discord message.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[Edit a previously sent Feishu textpost message.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[Edit a previously sent Slack message.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/slack.py
+- [[Edit a previously sent Telegram message.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/telegram.py
+- [[Edit a previously sent message via the WhatsApp bridge.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/whatsapp.py
+- [[Edit a previously sent message. Optional — platforms that don't         support]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[Edit an existing message (via m.replace).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/matrix.py
+- [[Edit an existing post.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/mattermost.py
+- [[Email adapter creation branch should exist.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[Email gateway adapter using IMAP (receive) and SMTP (send).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/email.py
+- [[Email has no typing indicator — no-op.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/email.py
+- [[Email platform adapter for the Hermes gateway.  Allows users to interact with He]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/email.py
+- [[Email with image attachment should set message type to PHOTO.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[Email with no body should dispatch '(empty email)'.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[Emoji shortcodes like smile pass through unchanged.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[Empty DISCORD_IGNORED_CHANNELS means nothing is ignored.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_discord_channel_controls.py
+- [[Empty content should return success without calling the API.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_mattermost.py
+- [[Empty dm_topics config should be a no-op.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_dm_topics.py
+- [[Empty m.relates_to should not set thread_id.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_matrix.py
+- [[Empty response file returns default.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_update_streaming.py
+- [[Empty response no TTS.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[Empty string is not None — it should overwrite the config value.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_model_switch_persistence.py
+- [[Empty string reply_prefix disables the header.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_whatsapp_reply_prefix.py
+- [[Empty template → JSON dump fallback with eventroute context.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_webhook_adapter.py
+- [[Emptymalformed strings keep gating ON (explicit-false parser).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack_mention.py
+- [[Ensure _config_version covers all ENV_VARS_BY_VERSION keys.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_whatsapp_reply_prefix.py
+- [[Ensure adapter interrupt methods are queried with session_key, not chat_id.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_interrupt_key_match.py
+- [[Ensure model picker callbacks still route correctly.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_approval_buttons.py
+- [[Ensure update prompt callbacks still work.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_approval_buttons.py
+- [[Entire message is a fenced code block — no conversion.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[Entry in the session store.          Maps a session key to its current session I]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/session.py
+- [[Env var should take precedence over config.yaml for reactions.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_reactions.py
+- [[Env vars should take precedence over config.yaml values.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_discord_channel_controls.py
+- [[Error response no TTS regardless of voice_mode.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[Errors like ReadTimeout are not connection issues — don't retry.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_network.py
+- [[Escape Telegram MarkdownV2 special characters with a preceding backslash.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/telegram.py
+- [[Establish WebSocket connection and authenticate.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/homeassistant.py
+- [[Even if _check_e2ee_deps passes, if OlmMachine raises, hard-fail.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_matrix.py
+- [[Events outside watch_domains are silently dropped.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/integration/test_ha_integration.py
+- [[Exceeding the rate limit returns 429.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_webhook_adapter.py
+- [[Exception during join is caught and reported.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[Exception during processing is caught, no crash.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[ExecApprovalView]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[Expected cancellation should not replace the in-progress reaction.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_reactions.py
+- [[Expired session with no tokens → reset_had_activity=False.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session_reset_notify.py
+- [[Expired session with tokens → reset_had_activity=True.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session_reset_notify.py
+- [[Explicit model_name in config overrides profile name.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_api_server.py
+- [[Extract MEDIApath tags and audio_as_voice directives from response text.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[Extract Slack Assistant thread identity data from an event payload.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/slack.py
+- [[Extract attachment metadata and cache files locally.      When skip_attachments]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/email.py
+- [[Extract bare email address from 'Name addr' format.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/email.py
+- [[Extract command name if this is a command message.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[Extract image URLs from markdown and HTML image tags in a response.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[Extract plain text and quoted text from a callback payload.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/wecom.py
+- [[Extract plain text from a DingTalk chatbot message.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/dingtalk.py
+- [[Extract text and cached media from a normalized Feishu message.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[Extract the plain-text body from a potentially multipart email.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/email.py
+- [[Factory to create DiscordAdapter with custom reply_to_mode.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_discord_reply_mode.py
+- [[Factory to create TelegramAdapter with custom reply_to_mode.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_reply_mode.py
+- [[Fail all outstanding request futures.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/wecom.py
+- [[Failed join returns permissions error.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[Failed processing should set thumbs-down reaction.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_reactions.py
+- [[Fake agent that records init kwargs for assertions.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_reasoning_command.py
+- [[FakeAgent_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_run_progress_topics.py
+- [[FakeBadRequest]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_thread_fallback.py
+- [[FakeNetworkError]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_thread_fallback.py
+- [[FakeRetryAfter]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_thread_fallback.py
+- [[FakeThread_2]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_discord_document_handling.py
+- [[FakeTimedOut]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_thread_fallback.py
+- [[FakeTransport]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_network.py
+- [[FakeTree]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_discord_reactions.py
+- [[Falls back to legacy notification when adapter can't be resolved.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_update_streaming.py
+- [[Falls back to start_new_session=True when setsid is not available.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_update_command.py
+- [[Falls back to sys.executable -m hermes_cli.main when hermes not on PATH.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_update_command.py
+- [[Feishu bot API does not expose a typing indicator.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[Feishu has no native GIF bubble; degrade to a downloadable file.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[Feishu text messages are plain text by default.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[FeishuLark bot adapter.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[FeishuLark platform adapter.  Supports - WebSocket long connection and Webhook]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[FeishuAdapterSettings]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[FeishuBatchState]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[FeishuGroupRule]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[FeishuPostMediaRef]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[FeishuPostParseResult]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[Fetch an attachment via JSON-RPC and cache it. Returns (path, ext).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/signal.py
+- [[Fetch new (unseen) messages from IMAP. Runs in executor thread.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/email.py
+- [[Fetch recent messages from a room.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/matrix.py
+- [[Fetch recent thread messages to provide context when the bot is         mentione]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/slack.py
+- [[Fetch the reacted-to message; if it was sent by this bot, emit a synthetic text]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[Fetch the sender's display name from the Feishu contact API with a 10-minute cac]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[Files are cleaned up even if notification fails.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_update_command.py
+- [[Fire-and-forget read receipt with error logging.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/matrix.py
+- [[First request with a conversation name works (new conversation).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_api_server.py
+- [[First session ever should return False (only current session in DB).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session.py
+- [[Flush a pending text batch after the quiet period.          Uses a longer delay]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[Force SSE reconnection by closing the current response.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/signal.py
+- [[Force reset a session, creating a new session ID.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/session.py
+- [[Format a message for this platform.                  Override in subclasses to h]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[Format message for Discord.          Discord uses its own markdown variant.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[Formatting already-formatted text produces the same result.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[Forum-style threads need a distinct session key within one group.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session.py
+- [[Full WS handshake succeeds auth_required - auth - auth_ok - subscribe - ACK]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/integration/test_ha_integration.py
+- [[Full context for a session, used for dynamic system prompt injection.          T]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/session.py
+- [[Fully migrated session SQLite has more (JSONL stopped growing).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session.py
+- [[Functional tests for the streaming TTS pipeline.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[GET apijobs returns 501 when _CRON_AVAILABLE is False.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_api_server_jobs.py
+- [[GET apijobs returns job list.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_api_server_jobs.py
+- [[GET apijobs with correct API key succeeds.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_api_server_jobs.py
+- [[GET apijobs without API key returns 401 when key is set.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_api_server_jobs.py
+- [[GET apijobs without flag passes include_disabled=False.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_api_server_jobs.py
+- [[GET apijobs — list all cron jobs.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/api_server.py
+- [[GET apijobs{id} returns 404 when job doesn't exist.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_api_server_jobs.py
+- [[GET apijobs{id} returns 501 when _CRON_AVAILABLE is False.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_api_server_jobs.py
+- [[GET apijobs{id} returns job.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_api_server_jobs.py
+- [[GET apijobs{id} with non-hex id returns 400.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_api_server_jobs.py
+- [[GET apijobs{id} without API key returns 401 when key is set.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_api_server_jobs.py
+- [[GET apijobs{job_id} — get a single cron job.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/api_server.py
+- [[GET apijobsinclude_disabled=true passes the flag.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_api_server_jobs.py
+- [[GET health returns 200 with status=ok.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_webhook_adapter.py
+- [[GET health — simple health check.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/api_server.py
+- [[GET health — simple health check._1]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/webhook.py
+- [[GET v1health should return the same response as health.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_api_server.py
+- [[GET v1models — return hermes-agent as an available model.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/api_server.py
+- [[GET v1responses{response_id} — retrieve a stored response.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/api_server.py
+- [[GET v1runs{run_id}events — SSE stream of structured agent lifecycle events.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/api_server.py
+- [[GET returns a previously stored response.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_api_server.py
+- [[Gate send_message on gateway running (always available on messaging platforms).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/send_message_tool.py
+- [[Gateway STT config tests — honor stt.enabled false from config.yaml.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_stt_config.py
+- [[Gateway adapter for Matrix (any homeserver).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/matrix.py
+- [[Gateway adapter for Mattermost (self-hosted or cloud).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/mattermost.py
+- [[Gateway should NOT exit if some adapters are still connected.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_platform_reconnect.py
+- [[Gateway should exit with failure when all platforms fail with retryable errors.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_platform_reconnect.py
+- [[Gateway should shut down when no adapters remain and nothing is queued.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_platform_reconnect.py
+- [[Gateway stop() must fire on_session_finalize for each active agent.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session_boundary_hooks.py
+- [[GatewayConfig]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/config.py
+- [[GatewayRunner]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/run.py
+- [[Generate a session key from a source.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/session.py
+- [[Generic error should return None with warning.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_dm_topics.py
+- [[Generic webhook platform adapter.  Runs an aiohttp HTTP server that receives web]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/webhook.py
+- [[Generic webhook receiver that triggers agent runs from HTTP POSTs.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/webhook.py
+- [[Get a user's display name in a room, falling back to user_id.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/matrix.py
+- [[Get an existing session or create a new one.          Evaluates reset policy to]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/session.py
+- [[Get and clear any pending message for a session.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[Get information about a Discord channel.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[Get information about a Slack channel.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/slack.py
+- [[Get information about a Telegram chat.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/telegram.py
+- [[Get information about a WhatsApp chat.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/whatsapp.py
+- [[Get information about a chatchannel.                  Returns dict with at leas]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[Get information about a chatcontact.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/signal.py
+- [[Get the appropriate reset policy for a session.                  Priority platf]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/config.py
+- [[Get the arguments after a command.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[Get the home channel for a platform.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/config.py
+- [[Get the latest response_id for a conversation name.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/api_server.py
+- [[Get the path to a session's legacy transcript file.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/session.py
+- [[Get the session key that build_session_key produces for an event.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_resume_command.py
+- [[GitLab plain-token match via X-Gitlab-Token.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_webhook_adapter.py
+- [[Gracefully handles a malformed pending JSON file.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_update_command.py
+- [[Greater-than in mid-line is still escaped.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[Group topic with skill config should set auto_skill on the event.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_dm_topics.py
+- [[Group topic without a skill key should have auto_skill=None but set chat_topic.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_dm_topics.py
+- [[Groupchannel keys include chat_type and chat_id.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session.py
+- [[Groupchannel threads should also start empty.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session_dm_thread_seeding.py
+- [[Guess file extension from magic bytes.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/signal.py
+- [[Handle hermes slash command.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/slack.py
+- [[Handle Slack Assistant lifecycle events that carry userthread identity.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/slack.py
+- [[Handle an approval button click from Block Kit.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/slack.py
+- [[Handle an incoming Slack message event.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/slack.py
+- [[Handle bot being added to a group chat.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[Handle bot being removed from a group chat.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[Handle cross-channel send_message tool calls.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/send_message_tool.py
+- [[Handle encrypted events that could not be auto-decrypted.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/matrix.py
+- [[Handle incoming Discord messages.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[Handle incoming command messages.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/telegram.py
+- [[Handle incoming locationvenue pin messages.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/telegram.py
+- [[Handle incoming media messages, downloading images to local cache.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/telegram.py
+- [[Handle incoming reaction events.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/matrix.py
+- [[Handle incoming room message events (text, media).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/matrix.py
+- [[Handle incoming text messages.          Telegram clients split long messages int]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/telegram.py
+- [[Handle inline keyboard button clicks.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/telegram.py
+- [[Handle model picker inline keyboard callbacks (mpmmmbmxmg).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/telegram.py
+- [[Handle view timeout -- disable buttons and mark as expired.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[Hash a sender ID to ``user_12hex``.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/session.py
+- [[Hash the numeric portion of a chat ID, preserving platform prefix.      ``telegr]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/session.py
+- [[Helper to build a SessionSource for this platform.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[Helper run _send_media_via_adapter with a real running event loop.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cron/test_scheduler.py
+- [[High token count should trigger compression when exceeding model threshold.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session_hygiene.py
+- [[Home Assistant WebSocket adapter.      Subscribes to ``state_changed`` events an]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/homeassistant.py
+- [[Home Assistant platform adapter.  Connects to the HA WebSocket API for real-time]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/homeassistant.py
+- [[Home channel env vars should apply even when the platform was already     config]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_config.py
+- [[HomeChannel]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/config.py
+- [[Homebrew paths must only be tried when find_library returns None.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_discord_opus.py
+- [[Hook called when background processing begins.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[Hook called when background processing completes.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[Human-readable description of the source.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/session.py
+- [[Human-readable name for this adapter.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[Hygiene threshold must always be below model context.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session_hygiene.py
+- [[HygieneCaptureAdapter]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session_hygiene.py
+- [[IMAP connection failure returns False.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[IMAP errors should be caught and return empty list.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[IMAP logout() must be called even when returning early (no unseen).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[IMAP logout() must be called even when uid fetch raises.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[If stop arrives while the sentinel is set (agent still starting),     it should]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session_race_guard.py
+- [[If SessionDB raises, history falls back to empty and request still succeeds.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_api_server.py
+- [[If Telegram API raises, falls back to base class text message.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_documents.py
+- [[If _create_adapter returns None, remove from queue (missing deps).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_platform_reconnect.py
+- [[If _handle_message_with_agent raises, the sentinel must still     be cleaned up]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session_race_guard.py
+- [[If _handle_message_with_agent returns normally, the sentinel     must be removed]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session_race_guard.py
+- [[If agent already finished before disconnect, don't try to cancel.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_sse_agent_cancel.py
+- [[If bot is None, returns not connected error.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_documents.py
+- [[If both send_message() and quit() fail, close() is the fallback.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[If caching fails (download returns None), voice message should still be delivere]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_matrix_voice.py
+- [[If compressed result is still above 95% of context, should warn.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session_hygiene.py
+- [[If compressed result is under 95% of context, no warning.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session_hygiene.py
+- [[If document download fails, handler should not crash.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[If error switches from network to formatting mid-retry, fall through to plain-te]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_send_retry.py
+- [[If get_file() raises, the handler logs the error without crashing.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_documents.py
+- [[If join fails with exception, callback is cleaned up.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[If join returns False, callback is cleaned up.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[If leave_voice_channel raises, voice_mode is still cleaned up.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[If no instructions provided, carry forward from previous response.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_api_server.py
+- [[If no session store is attached, thread replies without mention should be ignore]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[If rough estimate is 50% inflated, hygiene fires at ~57% actual usage.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session_hygiene.py
+- [[If send() returns failure, the pipeline should not raise.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/e2e/test_platform_commands.py
+- [[If store=false, conversation mapping is not updated.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_api_server.py
+- [[If subject already has Re, don't add another.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[If system DNS fails, nothing gets excluded — all DoH IPs kept.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_network.py
+- [[If target already contains ';' it's a raw GUID — return unchanged.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_bluebubbles.py
+- [[If the HTTP download raises, the handler should not crash.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_discord_document_handling.py
+- [[If the notice itself throws, _send_with_retry should not raise.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_send_retry.py
+- [[If the sticky IP stops working, the transport retries others.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_network.py
+- [[If there is no previous user message, return early with a message.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_retry_response.py
+- [[If user queue's multiple times, last message overwrites.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_queue_consumption.py
+- [[Ignore read-receipt events that Hermes does not act on.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[Ignored channels take priority — even @mentions are dropped.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_discord_channel_controls.py
+- [[Image MIME routes to cache_image_from_bytes.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_bluebubbles.py
+- [[Image attachments should still go through the image path, not document.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[Image attachments should still go through the image path, not the document path.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_discord_document_handling.py
+- [[In-memory idempotency cache with TTL and basic LRU semantics.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/api_server.py
+- [[Incoming message from a platform.          Normalized representation that all ad]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[Increment the anomaly counter for remote_ip and emit a WARNING every threshold h]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[Initialize the delivery router.                  Args             config Gatew]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/delivery.py
+- [[Inject fake telegram modules so the adapter can import from them.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_thread_fallback.py
+- [[Install a lightweight discord mock when discord.py isn't available.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[Install a mock discord module when discord.py isn't available.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_discord_channel_controls.py
+- [[Install a mock discord module when discord.py isn't available._3]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_discord_document_handling.py
+- [[Install a mock discord module when discord.py isn't available._2]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_discord_free_response.py
+- [[Install a mock discord module when discord.py isn't available._1]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_discord_reply_mode.py
+- [[Install mock discord module so DiscordAdapter can be imported.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_send_image_file.py
+- [[Install mock discord modules so DiscordAdapter can be imported.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/e2e/conftest.py
+- [[Install mock slack modules so SlackAdapter can be imported._1]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/e2e/conftest.py
+- [[Install mock slack modules so SlackAdapter can be imported.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[Install mock slack_bolt module so SlackAdapter can be imported.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_send_image_file.py
+- [[Install mock telegram modules so TelegramAdapter can be imported._2]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/e2e/conftest.py
+- [[Install mock telegram modules so TelegramAdapter can be imported.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_send_image_file.py
+- [[Install mock telegram modules so TelegramAdapter can be imported._1]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_documents.py
+- [[Integration tests for the generic webhook platform adapter.  These tests exercis]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_webhook_integration.py
+- [[Interactive YesNo buttons for ``hermes update`` prompts.          Clicking a bu]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[Interactive button view for exec approval of dangerous commands.          Shows]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[Interactive select-menu view for model switching.          Two-step drill-down]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[Internal events (name starting with _) are not streamed.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_api_server.py
+- [[Invalid JSON in data.post should be silently ignored.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_mattermost.py
+- [[Invalid mode behaves like 'first' - only first chunk threads.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_reply_mode.py
+- [[Invalid mode behaves like 'first' — only first chunk gets reference.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_discord_reply_mode.py
+- [[Invalid modes are stored but _should_thread_reply handles them.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_reply_mode.py
+- [[Invalid modes are stored but send() handles them gracefully.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_discord_reply_mode.py
+- [[Invite a user to a room.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/matrix.py
+- [[Join a Discord voice channel. Returns True on success.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[Keep only the most recent UIDs to prevent unbounded memory growth.          IMAP]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/email.py
+- [[Kill any process listening on the given TCP port.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/whatsapp.py
+- [[Known SSRC + DAVE decrypt success → audio buffered.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[Lazily initialise and return the shared SessionDB instance.          Sessions ar]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/api_server.py
+- [[Leading zeros are ambiguous (octal) so ipaddress rejects them.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_network.py
+- [[Leave from DM returns not in voice channel.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[Leave when not connected — no crash.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[Leave when not in VC returns appropriate message.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[Legacy session JSONL has full history, SQLite has only recent turn.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session.py
+- [[List all sessions, optionally filtered by activity.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/session.py
+- [[List must preserve keyword arguments without injecting ``self``.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_api_server_jobs.py
+- [[Listen for SSE events from signal-cli daemon.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/signal.py
+- [[Listen loop sends silence frame via send_packet after interval.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[Load all messages from a session's transcript.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/session.py
+- [[Load cached assistant-thread metadata that matches the current event.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/slack.py
+- [[Load or create configured DM topics for specified chats.          Reads config.e]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/telegram.py
+- [[Load persisted account credentials.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/weixin.py
+- [[Load persisted thread IDs from disk.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[Load persisted thread IDs from disk._1]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/matrix.py
+- [[Load sessions index from disk if not already loaded.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/session.py
+- [[Load sessions index from disk. Must be called with self._lock held.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/session.py
+- [[Loadsave tolerate missing directories.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_discord_thread_persistence.py
+- [[Long prompts are truncated to 60 chars in the confirmation message.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_background_command.py
+- [[LongPreviewAgent]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_run_progress_topics.py
+- [[Look up DM topic config by chat_id and thread_id.          Returns the topic con]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/telegram.py
+- [[Look up auto-skill bindings for a Discord channelforum thread.          Config]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[Loopback with no key should pass the guard.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_api_server_bind_guard.py
+- [[MATRIX_DEVICE_ID should be passed to mautrix Client even with password login.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_matrix.py
+- [[MATRIX_DEVICE_ID should be plumbed through gateway config.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_matrix.py
+- [[MATRIX_DEVICE_ID should be used for stable device identity.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_matrix.py
+- [[MATRIX_ENCRYPTION=true should fail if python-olm is not installed.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_matrix.py
+- [[MATRIX_ENCRYPTION=true should pass if E2EE deps are available.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_matrix.py
+- [[MATTERMOST_REQUIRE_MENTION=false respond to all channel messages.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_mattermost.py
+- [[MATTERMOST_TOKEN set but MATTERMOST_URL missing should still load.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_mattermost.py
+- [[Main event loop with automatic reconnection.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/homeassistant.py
+- [[Main gateway configuration.          Manages all platform connections, session p]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/config.py
+- [[Manages session storage and retrieval.          Uses SQLite (via SessionDB) for]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/session.py
+- [[Many formatting elements should not cause placeholder collisions.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_format.py
+- [[Map a conversation name to its latest response_id.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/api_server.py
+- [[Map file extension to MIME type.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/signal.py
+- [[Markdown formatting is removed before displayspeech.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[Markdown image with non-image extension should not be extracted.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_platform_base.py
+- [[Markdown-only content should not trigger TTS call.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[Matching event type passes through.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_webhook_adapter.py
+- [[Matrix gateway adapter.  Connects to any Matrix homeserver (self-hosted or matri]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/matrix.py
+- [[Mattermost gateway adapter.  Connects to a self-hosted (or cloud) Mattermost ins]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/mattermost.py
+- [[Mattermost uses standard Markdown — mostly pass through.          Strip image ma]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/mattermost.py
+- [[Merge a new caption into existing text, avoiding duplicates.          Uses line-]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[Merge photo events into a pending batch and schedule flush.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/telegram.py
+- [[Message count alone should NOT trigger — only token count matters.          The]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session_hygiene.py
+- [[Message edits should be ignored.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[Message source should include resolved user name.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[MessageEvent]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[MessageType]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[Messages from bots should be ignored.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[Messages from different chats should be separate batches.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_text_batching.py
+- [[Messages from the agent's own address should be skipped.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[Messages from the bot's own user_id should be ignored.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_mattermost.py
+- [[Messages in a thread the bot has participated in should not require @mention.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_discord_free_response.py
+- [[Messages in a thread the bot hasn't participated in should still require @mentio]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_discord_free_response.py
+- [[Messages in free-response channels don't need @mention.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_mattermost.py
+- [[Messages in ignored channels are silently dropped.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_discord_channel_controls.py
+- [[Messages over MAX_MESSAGE_LENGTH should be split.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[Messages pass through normally when no prompt is pending.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_update_streaming.py
+- [[Minimal adapter for interrupt tests.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_interrupt_key_match.py
+- [[Minimal adapter stub for testing.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session_race_guard.py
+- [[Missing PyNaCldavey should return a user-actionable install hint.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[Missing config should return error.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[Missing file returns error without calling Telegram API.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_documents.py
+- [[Mix of persisted and new topics should work correctly.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_dm_topics.py
+- [[Mock httpx.AsyncClient for DoH queries.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_network.py
+- [[Mock the telegram package if it's not installed.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_reply_mode.py
+- [[Monitor SSE connection health and force reconnect if stale.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/signal.py
+- [[Multi-line blockquote preserves  on each line.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[Multi-line message with headers, bold, links, code, and blockquotes.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[Multiple  characters for nested quotes.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[Multiple channel IDs are parsed correctly from CSV.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_discord_channel_controls.py
+- [[Multiple no_thread channel IDs parsed from CSV.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_discord_channel_controls.py
+- [[Multiple orphaned registrations for same URL — all get removed.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_bluebubbles.py
+- [[Multiple threads can block concurrently and be resolved independently.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_approve_deny_commands.py
+- [[Naive HTML tag stripper for fallback text extraction.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/email.py
+- [[Named profile uses the profile name as model name.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_api_server.py
+- [[Native Hermes adapter for Weixin personal accounts.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/weixin.py
+- [[Neither source has data — returns empty list.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session.py
+- [[New DM thread session should NOT inherit parent's transcript.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session_dm_thread_seeding.py
+- [[New output is sent to the adapter periodically.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_update_streaming.py
+- [[New sessions should have last_prompt_tokens=0.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session.py
+- [[No DAVE session → decode directly.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[No Discord adapter — early return, no crash.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[No SQLite rows — falls back to JSONL (original behavior preserved).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session.py
+- [[No allowed_user_ids → sole non-bot member inferred.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[No bot instance should return None.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_dm_topics.py
+- [[No client → returns None gracefully.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_bluebubbles.py
+- [[No dm_topics in config at all should be a no-op.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_dm_topics.py
+- [[No events list → accept any event type.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_webhook_adapter.py
+- [[No existing webhook → POST creates one.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_bluebubbles.py
+- [[No file_name but valid mime_type should resolve to extension.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_documents.py
+- [[No group_topics config at all should be fine — no skill, no topic.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_dm_topics.py
+- [[No running or cached agent → rough estimate from transcript.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_usage_command.py
+- [[No synchronous callback should block during auto-reset.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_async_memory_flush.py
+- [[No text channel mapped for guild — early return.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[No typing indicator for Home Assistant.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/homeassistant.py
+- [[No unseen messages returns empty list.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[Non-'posted' events should be ignored.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_mattermost.py
+- [[Non-WhatsApp DMs should also include chat_id to separate users.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session.py
+- [[Non-existent entity raises an aiohttp error (404).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/integration/test_ha_integration.py
+- [[Non-image links should be preserved.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_mattermost.py
+- [[Non-imageaudio MIME routes to cache_document_from_bytes.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_bluebubbles.py
+- [[Non-loopback with a key should pass the guard.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_api_server_bind_guard.py
+- [[Non-matching event type returns 200 with status=ignored.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_webhook_adapter.py
+- [[Non-mxc URLs should be returned unchanged.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_matrix.py
+- [[Non-retryable errors should not be in the retry queue.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_platform_reconnect.py
+- [[Non-retryable errors should remove the platform from the retry queue.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_platform_reconnect.py
+- [[Non-retryable runtime errors should not be queued for reconnection.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_platform_reconnect.py
+- [[Non-thread BadRequest errors should NOT be retried — they fail immediately.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_thread_fallback.py
+- [[Non-zero exit code sends failure message.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_update_streaming.py
+- [[Non-zero exit codes produce a failure notification with captured output.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_update_command.py
+- [[None sentinel causes remaining buffer to be spoken.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[None system prompt doesn't crash.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_api_server.py
+- [[Normal URL without parens is unaffected by regex change.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[Normal leave also clears the voice input callback.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[Normal sends without thread_id should work as before.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_thread_fallback.py
+- [[Normal single-line italic must still convert correctly.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_format.py
+- [[Normalize Feishu inbound events into MessageEvent.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[Normalize allowlist entries such as ``wecomuserfoo``.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/wecom.py
+- [[Normalize configured CORS origins into a stable tuple.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/api_server.py
+- [[Not used — HTTP requestresponse cycle handles delivery directly.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/api_server.py
+- [[Old session data without last_prompt_tokens should default to 0.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session.py
+- [[Old sessions.json entries missing memory_flushed should default to False.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_async_memory_flush.py
+- [[Old-style _pending_approvals without blocking event reports expired.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_approve_deny_commands.py
+- [[On normal stream completion, agent task should NOT be cancelled.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_sse_agent_cancel.py
+- [[One-shot send helper for ``send_message`` and cron delivery.      This bypasses]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/weixin.py
+- [[Only  at line start is a blockquote; mid-line  should be escaped.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_format.py
+- [[Only bot in channel — no one to map to.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[Only files matching browser_screenshot_.png should be cleaned.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_send_image_file.py
+- [[Only merge text events when replythread context is identical.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[Open and authenticate a websocket connection.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/wecom.py
+- [[OpenAI-compatible API server platform adapter.  Exposes an HTTP server with endp]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/api_server.py
+- [[OpenAI-compatible HTTP API server adapter.      Runs an aiohttp web server that]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/api_server.py
+- [[OpenAI-style error envelope.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/api_server.py
+- [[Opus decode failure must log the error, not silently return.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_discord_opus.py
+- [[Opus loading must try ctypes.util.find_library first, with platform fallback.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_discord_opus.py
+- [[Output longer than 3500 chars is truncated.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_update_command.py
+- [[Override with None api_keybase_url should preserve config defaults.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_model_switch_persistence.py
+- [[PATCH apijobs{id} updates with whitelisted fields.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_api_server_jobs.py
+- [[PATCH apijobs{id} with only unknown fields returns 400.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_api_server_jobs.py
+- [[PATCH apijobs{id} — only allowed fields pass through.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_api_server_jobs.py
+- [[PATCH apijobs{job_id} — update a cron job.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/api_server.py
+- [[PENDING sentinel in _running_agents should fall through to cache.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_usage_command.py
+- [[PLAYBACK_TIMEOUT constant is defined on DiscordAdapter.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[POST apijobs returns 501 when _CRON_AVAILABLE is False.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_api_server_jobs.py
+- [[POST apijobs with name  200 chars returns 400.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_api_server_jobs.py
+- [[POST apijobs with prompt  5000 chars returns 400.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_api_server_jobs.py
+- [[POST apijobs with repeat=0 returns 400.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_api_server_jobs.py
+- [[POST apijobs with valid body returns created job.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_api_server_jobs.py
+- [[POST apijobs without API key returns 401 when key is set.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_api_server_jobs.py
+- [[POST apijobs without name returns 400.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_api_server_jobs.py
+- [[POST apijobs without schedule returns 400.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_api_server_jobs.py
+- [[POST apijobs — create a new cron job.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/api_server.py
+- [[POST apijobs{id}pause returns 501 when _CRON_AVAILABLE is False.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_api_server_jobs.py
+- [[POST apijobs{id}pause returns updated job.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_api_server_jobs.py
+- [[POST apijobs{id}resume returns 501 when _CRON_AVAILABLE is False.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_api_server_jobs.py
+- [[POST apijobs{id}resume returns updated job.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_api_server_jobs.py
+- [[POST apijobs{id}run returns 501 when _CRON_AVAILABLE is False.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_api_server_jobs.py
+- [[POST apijobs{id}run returns triggered job.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_api_server_jobs.py
+- [[POST apijobs{job_id}pause — pause a cron job.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/api_server.py
+- [[POST apijobs{job_id}resume — resume a paused cron job.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/api_server.py
+- [[POST apijobs{job_id}run — trigger immediate execution.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/api_server.py
+- [[POST apiv4{path} with JSON body.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/mattermost.py
+- [[POST v1chatcompletions — OpenAI Chat Completions format.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/api_server.py
+- [[POST v1responses — OpenAI Responses API format.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/api_server.py
+- [[POST v1runs — start an agent run, return run_id immediately.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/api_server.py
+- [[POST webhooks{route_name} — receive and process a webhook event.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/webhook.py
+- [[POST to an unknown route returns 404.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_webhook_adapter.py
+- [[POST with a realistic GitHub PR payload should         1. Return 202 Accepted]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_webhook_integration.py
+- [[PUT apiv4{path} with JSON body.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/mattermost.py
+- [[Parse a delivery target string.                  Formats         - origin → b]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/delivery.py
+- [[Parse a tool target into chat_idthread_id and whether it is explicit.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/send_message_tool.py
+- [[Parse the __HERMES_CWD_{session}__ marker from stdout output.          Updates s]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/environments/base.py
+- [[Pass-through — Matrix supports standard Markdown natively.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/matrix.py
+- [[Path to the persisted thread participation set.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[Path to the persisted thread participation set._1]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/matrix.py
+- [[Pause must not inject ``self`` into the cron helper call.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_api_server_jobs.py
+- [[Pause typing indicator for a chat (e.g. during approval waits).          Thread-]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[Per-group policy gate for non-DM traffic.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[Per-group policy rule for controlling which users may interact with the bot.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[Periodically check for completed utterances and process them.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[Periodically clean up run streams that were never consumed.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/api_server.py
+- [[Persist account credentials for later reuse.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/weixin.py
+- [[Persist the current thread set to disk (best-effort).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[Persist the current thread set to disk (best-effort)._1]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/matrix.py
+- [[Persistent timeouts raise after all 3 attempts are exhausted.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_media_download_retry.py
+- [[Photo follow-ups should queue behind the active run instead of interrupting it.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_interrupt_key_match.py
+- [[Plain text should still be returned (possibly with br or p).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_matrix.py
+- [[Plain text while agent is running must be queued as pending.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_command_bypass_active_session.py
+- [[Platform]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/config.py
+- [[Platform without join_voice_channel returns unsupported message.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[PlatformConfig]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/config.py
+- [[Play an audio file in the connected voice channel.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[Play auto-TTS audio for voice replies.          Override in subclasses for invis]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[Play auto-TTS audio.          When the bot is in a voice channel for this chat's]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[Plugin hook errors must not prevent new from completing.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session_boundary_hooks.py
+- [[Point document cache to tmp_path so tests don't touch ~.hermes.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[Point document cache to tmp_path so tests don't touch ~.hermes._1]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_documents.py
+- [[Point document cache to tmp_path so tests never write to ~.hermes.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_discord_document_handling.py
+- [[Poll IMAP for new messages at regular intervals.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/email.py
+- [[Poll the bridge for incoming messages.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/whatsapp.py
+- [[Post agent response as a GitHub PRissue comment via ``gh`` CLI.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/webhook.py
+- [[Post with root_id should have thread_id set.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_mattermost.py
+- [[Posts are tracked in _seen_posts dict.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_mattermost.py
+- [[Posts with a 'type' field (system messages) should be ignored.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_mattermost.py
+- [[Pre-escaped &amp; in sent messages must not become &amp;amp;.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[Pre-escaped entities in edited messages must not get double-escaped.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[Pre-inject a mock Opus decoder for the given SSRC.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[Previous userassistant messages become conversation_history.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_api_server.py
+- [[Primary path fails → try fallback IPs → stick to whichever works.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_network.py
+- [[Prime the session store so assistant threads get stable user scoping.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/slack.py
+- [[Process a media message event (image, audio, video, file).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/matrix.py
+- [[Process a single WebSocket event.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/mattermost.py
+- [[Process a state_changed event from Home Assistant.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/homeassistant.py
+- [[Process a text message event.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/matrix.py
+- [[Process an inbound WeCom message callback event.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/wecom.py
+- [[Process an incoming DingTalk chatbot message.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/dingtalk.py
+- [[Process an incoming message.                  This method returns quickly by spa]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[Process an incoming signal-cli envelope.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/signal.py
+- [[Processing complete should not react when reactions are disabled.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_reactions.py
+- [[Processing start should add eyes reaction when enabled.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_reactions.py
+- [[Processing start should not react when reactions are disabled.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_reactions.py
+- [[ProcessingOutcome]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[Progress messages for a channel @mention should go into the reply thread.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[Progress messages for a top-level DM should go into the reply thread.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[Public interface for stopping typing — called by base adapter's         _keep_ty]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/signal.py
+- [[RPC getAttachment must use 'id', not 'attachmentId' (signal-cli requirement).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_signal.py
+- [[Raw & and pre-escaped &amp; coexist correctly.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[Re-read dm_topics from config.yaml and load any new thread_ids into cache.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/telegram.py
+- [[Re-validate each redirect target to prevent redirect-based SSRF.      Without th]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[Re subjects should not be prepended to body.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[Reactions should be added on receipt and swapped on completion.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[Read a local file and upload it.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/matrix.py
+- [[Read events from WebSocket until disconnected.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/homeassistant.py
+- [[Read the macOS system HTTP(S) proxy via ``scutil --proxy``.      Returns an ``ht]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[Read websocket events forever, reconnecting on errors.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/wecom.py
+- [[Read websocket frames until the connection closes.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/wecom.py
+- [[ReadTimeout is NOT retried because the request may have reached         the serv]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_send_retry.py
+- [[Real transient network errors (not BadRequest) should still be retried.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_thread_fallback.py
+- [[Reconnect polling after a transient network interruption.          Triggered by]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/telegram.py
+- [[Record outbound message timestamp for echo-back filtering.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/signal.py
+- [[Records calls and raises  returns based on a host→action mapping.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_network.py
+- [[Redact (delete) a message or event from a room.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/matrix.py
+- [[Redact a phone number for logging +15551234567 - +1554567.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/signal.py
+- [[Redact a phone number for logging +15551234567 - +15554567.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/sms.py
+- [[Redact phone numbers and emails from log output.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/bluebubbles.py
+- [[Redact secrets from error text before surfacing it to usersmodels.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/send_message_tool.py
+- [[Refresh the DM room cache from m.direct account data.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/matrix.py
+- [[Register Discord slash commands on the command tree.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[Register this webhook URL with the BlueBubbles server.          BlueBubbles requ]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/bluebubbles.py
+- [[Regression test retry must return the agent response, not None.  Before the fi]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_retry_response.py
+- [[Regression tests for retry replacement semantics.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_retry_replacement.py
+- [[Regression tests for gateway model support of config.yaml custom_providers.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_model_command_custom_providers.py
+- [[Regression tests slash commands must bypass the base adapter's active-session g]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_command_bypass_active_session.py
+- [[Regression reset must access _entries, not _sessions.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session.py
+- [[Regression retry and undo must persist truncated history to disk.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session.py
+- [[Regression all session-key construction must go through build_session_key     s]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session.py
+- [[Regression continuation chunks must close reopened code blocks.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_platform_base.py
+- [[Regression corrupt JSONL lines (e.g. from mid-write crash) must be     skipped]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session.py
+- [[Regression load_transcript must return whichever source (SQLite or JSONL)     h]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session.py
+- [[Regression non-image markdown links must not be silently removed         when t]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_platform_base.py
+- [[Regular DM messages (no thread_id) should have auto_skill=None.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_dm_topics.py
+- [[Regular audio uploads (no MSC3245 field) should remain MessageType.AUDIO.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_matrix_voice.py
+- [[Regular audio uploads should keep HTTP URL (not cached locally).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_matrix_voice.py
+- [[Regular group messages (no thread) still show the user name.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session.py
+- [[Regular group messages (no thread_id) remain per-user by default.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session.py
+- [[Regular markdown (bold, italic, code) should be kept as-is.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_mattermost.py
+- [[Regular messages and unknown commands must be queued, not dispatched.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_command_bypass_active_session.py
+- [[Reject overly large request bodies early based on Content-Length.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/api_server.py
+- [[Reload agent-created subscriptions from disk if the file changed.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/webhook.py
+- [[Remember assistant thread identity data for later message events.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/slack.py
+- [[Remove a reaction by redacting its event.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/matrix.py
+- [[Remove a response from the store. Returns True if found and deleted.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/api_server.py
+- [[Remove an emoji reaction from a message. Returns True on success.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/slack.py
+- [[Remove bot mention from message body.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/matrix.py
+- [[Remove expired entries from the dedup cache.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/mattermost.py
+- [[Remove the bot's own emoji reaction from a Discord message.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[Render a prompt template with the webhook payload.          Supports dot-notatio]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/webhook.py
+- [[Render delivery_extra template values with payload data.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/webhook.py
+- [[Repeated sentences are spoken only once.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[Replace Signal mention placeholders (uFFFC) with readable @identifiers.      S]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/signal.py
+- [[Replace eyes with checkmark (success) or cross (failure).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/matrix.py
+- [[Replace the approval card with a resolved status card.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[Replace the entire transcript for a session with new messages.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/session.py
+- [[Reply subject should have Re prefix.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[Requests that don't need fallback behavior.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_network.py
+- [[Require an explicit @mention before group messages enter the agent.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[Reset all module-level approval state between tests.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_approve_deny_commands.py
+- [[Reset the anomaly counter for remote_ip after a successful request.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[Reset the auto-disconnect inactivity timer.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[Reset the debounce timer for a pending Feishu text batch.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[Resolve a Slack user ID to a display name, with caching.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/slack.py
+- [[Resolve an emailphone to a BlueBubbles chat GUID.          If target already]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/bluebubbles.py
+- [[Resolve non-numeric entries in DISCORD_ALLOWED_USERS to Discord user IDs.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[Resolve the approval via the gateway approval queue and update the embed.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[Resolve the correct thread_ts for a Slack API call.          Prefers metadata th]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/slack.py
+- [[Resolves a title and switches to that session.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_resume_command.py
+- [[ResponseStore]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/api_server.py
+- [[Responses API returns real token counts.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_api_server.py
+- [[Responses should include basic security headers.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_api_server.py
+- [[Result classification for message-processing lifecycle hooks.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[Result of sending a message.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[Resume should flush memories from the current session before switching.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_resume_command.py
+- [[Resume typing indicator for a chat after approval resolves.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[Retrieve a stored response by ID (updates access time for LRU).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/api_server.py
+- [[Retry Telegram Bot API requests via fallback IPs while preserving TLSSNI.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/telegram_network.py
+- [[Retry decrypting buffered encrypted events after new keys arrive.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/matrix.py
+- [[Retryable failures should remain in the queue with incremented attempts.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_platform_reconnect.py
+- [[Retryable runtime errors should add the platform to _failed_platforms.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_platform_reconnect.py
+- [[Retryable runtime fatal errors queue the platform for reconnection     instead o]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_runner_fatal_adapter.py
+- [[Return (creating if needed) the per-chat asyncio.Lock for serial message process]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[Return (mock_client, captured_kwargs dict) where captured_kwargs         will co]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_media_download_retry.py
+- [[Return CORS headers for an allowed browser origin.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/api_server.py
+- [[Return False when the composite rate_key has exceeded _FEISHU_WEBHOOK_RATE_LIMIT]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[Return True for transient network errors that warrant a reconnect attempt.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/telegram.py
+- [[Return True if data starts with a known image magic-byte sequence.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[Return True if host would expose the server beyond loopback.      Loopback add]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[Return True if mautrix E2EE dependencies (python-olm) are available.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/matrix.py
+- [[Return True if the Matrix adapter can be used.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/matrix.py
+- [[Return True if the Mattermost adapter can be used.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/mattermost.py
+- [[Return True if the bot is mentioned in the message.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/matrix.py
+- [[Return True if the error string indicates a readwrite timeout.          Timeout]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[Return True if the error string looks like a transient network failure.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[Return True if this card action token was already processed within the dedup win]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[Return True if this email is from an automatednoreply source.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/email.py
+- [[Return True if this event was already processed. Tracks the ID otherwise.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/matrix.py
+- [[Return True when runtime dependencies for Weixin are available.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/weixin.py
+- [[Return a URL string safe for logs (no queryfragmentuserinfo).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[Return a batching key for Telegram photosalbums.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/telegram.py
+- [[Return a fatal error message if the managed bridge child exited.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/whatsapp.py
+- [[Return a human-readable mirror summary when a message only contains media.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/send_message_tool.py
+- [[Return a human-readable voice channel context string.          Suitable for inje]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[Return a patch context manager that makes aiohttp return raw_bytes.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_discord_document_handling.py
+- [[Return a proxy URL from env vars, or macOS system proxy.      Check order]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[Return a random delay in seconds for human-like response pacing.          Reads]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[Return a stable cache key for Slack assistant thread metadata.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/slack.py
+- [[Return a tool_progress_callback that pushes structured events to the run's SSE q]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/api_server.py
+- [[Return an async mock for SignalAdapter._rpc that captures call params.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_signal.py
+- [[Return basic info about a DingTalk conversation.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/dingtalk.py
+- [[Return basic info about the API server.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/api_server.py
+- [[Return basic info about the HA event channel.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/homeassistant.py
+- [[Return basic info about the email chat.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/email.py
+- [[Return channel IDs where no @mention is required.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/slack.py
+- [[Return channel name and type.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/mattermost.py
+- [[Return error response if cron module isn't available.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/api_server.py
+- [[Return formatted list of available messaging targets.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/send_message_tool.py
+- [[Return list of (user_id, pcm_bytes) for completed utterances.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[Return list of BB webhook entries matching url.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/bluebubbles.py
+- [[Return list of platforms that are enabled and configured.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/config.py
+- [[Return minimal chat info.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/wecom.py
+- [[Return pre-canned sessions, then None once exhausted.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_background_process_notifications.py
+- [[Return pre-canned sessions, then None once exhausted._1]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_internal_event_bypass_pairing.py
+- [[Return real chat metadata from Feishu when available.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[Return room name and type (dmgroup).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/matrix.py
+- [[Return the audio cache directory, creating it if it doesn't exist.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[Return the channel topic, falling back to the parent forum's topic for forum thr]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[Return the cron scheduler's auto-delivery target for the current run, if any.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/send_message_tool.py
+- [[Return the current local time.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/session.py
+- [[Return the document cache directory, creating it if it doesn't exist.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[Return the image cache directory, creating it if it doesn't exist.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[Return the interaction channel, fetching it if the payload is partial.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[Return the next WebSocket message ID.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/homeassistant.py
+- [[Return the parent channel ID for a Discord thread-like channel, if present.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[Return the parent text channel when invoked from a thread.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[Return the session-scoped key used for Feishu text aggregation.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[Return the voice channel the user is currently in, or None.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[Return the workspace-specific WebClient for a channel.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/slack.py
+- [[Return validated fallback IPs from config (populated by _apply_env_overrides).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/telegram.py
+- [[Return voice channel awareness info for the given guild.          Returns None i]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[Return whether channel messages require an explicit bot mention.          Uses e]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/slack.py
+- [[Return whether group chats should require an explicit bot trigger.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/telegram.py
+- [[Returning to an existing thread session should not reset it.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session_dm_thread_seeding.py
+- [[Returns False and keeps marker files when the update has not exited yet.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_update_command.py
+- [[Returns a factory that creates FakeTransport instances.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_network.py
+- [[Returns an error when .git does not exist.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_update_command.py
+- [[Returns default when no response within timeout.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_update_streaming.py
+- [[Returns error for unknown session name.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_resume_command.py
+- [[Returns error when hermes is not on PATH and hermes_cli is not importable.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_update_command.py
+- [[Returns error when session database is not available.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_title_command.py
+- [[Returns error when session database is unavailable.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_resume_command.py
+- [[Returns friendly message when already on the requested session.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_resume_command.py
+- [[Route Feishu interactive card button clicks as synthetic COMMAND events.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[Route a message to the appropriate platform sender.      Long messages are autom]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/send_message_tool.py
+- [[Route inbound websocket payloads.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/wecom.py
+- [[Route response to another platform (telegram, discord, etc.).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/webhook.py
+- [[Route user reactions on bot messages as synthetic text events.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[Routes messages to appropriate destinations.          Handles the logic of resol]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/delivery.py
+- [[Run _run_agent through the gateway with the given agent class.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_anthropic_error_handling.py
+- [[Run a coroutine in a fresh event loop for sync-style tests.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_send_image_file.py
+- [[Run a lifecycle hook without letting failures break message flow.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[Run the blocking stream client with auto-reconnection.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/dingtalk.py
+- [[Run the interactive iLink QR login flow.      Returns a credential dict on succe]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/weixin.py
+- [[Run the official Lark WS client in its own thread-local event loop.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[Running background with a prompt returns confirmation and starts task.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_background_command.py
+- [[Running background with no prompt shows usage.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_background_command.py
+- [[Running background with only whitespace shows usage.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_background_command.py
+- [[Running bg with no prompt shows usage.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_background_command.py
+- [[SMS (Twilio) platform adapter.  Connects to the Twilio REST API for outbound SMS]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/sms.py
+- [[SMTP connection failure returns False.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[SMTP failure should return SendResult with error.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[SMTP failure should return error dict.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[SMTP quit() must be called even when send_message() raises.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[SQLite-backed LRU store for Responses API state.      Each stored response inclu]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/api_server.py
+- [[STT failure — callback not called.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[Same conversation (same first user message) produces the same session_id.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_api_server.py
+- [[Same inputs always produce the same session ID.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_api_server.py
+- [[Sanitize a URL for use in an href attribute.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/matrix.py
+- [[Save a newly created thread_id back into config.yaml so it persists across resta]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/telegram.py
+- [[Save content to local files.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/delivery.py
+- [[Save full cron output to disk and return the file path.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/delivery.py
+- [[Save raw audio bytes to the cache and return the absolute file path.      Args]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[Save raw document bytes to the cache and return the absolute file path.      The]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[Save raw image bytes to the cache and return the absolute file path.      Args]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[Save sessions index to disk (kept for session key - ID mapping).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/session.py
+- [[Saying 'yes' must not trigger approval. Only approve works.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_approve_deny_commands.py
+- [[Schedule Feishu card actions on the adapter loop and acknowledge immediately.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[Second request with same conversation name chains to first.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_api_server.py
+- [[Second request with same delivery ID returns 200 duplicate.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_webhook_adapter.py
+- [[Secret configured but no recognised signature header → reject.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_webhook_adapter.py
+- [[Security fix file_size=None must be rejected (not silently allowed).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_documents.py
+- [[Send Message Tool -- cross-channel messaging via platform APIs.  Sends a message]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/send_message_tool.py
+- [[Send a Block Kit approval prompt with interactive buttons.          The buttons]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/slack.py
+- [[Send a Feishu message.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[Send a JSON request and await the correlated response.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/wecom.py
+- [[Send a JSON-RPC 2.0 request to signal-cli daemon.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/signal.py
+- [[Send a buffered photo burstalbum as a single MessageEvent.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/telegram.py
+- [[Send a button-based exec approval prompt for a dangerous command.          The b]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[Send a documentfile as a downloadable attachment via bridge.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/whatsapp.py
+- [[Send a documentfile attachment to Feishu.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[Send a documentfile attachment to Slack.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/slack.py
+- [[Send a documentfile attachment.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/signal.py
+- [[Send a documentfile natively as a Telegram file attachment.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/telegram.py
+- [[Send a documentfile natively via the platform API.          Override in subclas]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[Send a file as an email attachment.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/email.py
+- [[Send a file attachment via BlueBubbles multipart upload.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/bluebubbles.py
+- [[Send a local file as a Discord attachment.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[Send a local image file as a native Signal attachment.          Called by the ga]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/signal.py
+- [[Send a local image file natively as a Discord file attachment.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[Send a local image file natively as a Telegram photo.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/telegram.py
+- [[Send a local image file natively via bridge.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/whatsapp.py
+- [[Send a local image file natively via the platform API.          Unlike send_imag]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[Send a local image file to Feishu.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[Send a local image file to Slack by uploading it.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/slack.py
+- [[Send a local video file natively as a Discord attachment.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[Send a markdown reply via DingTalk session webhook.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/dingtalk.py
+- [[Send a message (or multiple chunks) to a channel.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/mattermost.py
+- [[Send a message through the full e2e flow and return the send mock.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/e2e/conftest.py
+- [[Send a message to a Discord channel or thread.          When metadata contains a]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[Send a message to a Matrix room.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/matrix.py
+- [[Send a message to a Slack channel or DM.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/slack.py
+- [[Send a message to a Telegram chat.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/telegram.py
+- [[Send a message to a chat.                  Args             chat_id The chatc]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[Send a message to a platform target.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/send_message_tool.py
+- [[Send a message via the WhatsApp bridge.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/whatsapp.py
+- [[Send a message with automatic retry for transient network errors.          On pe]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[Send a notice message (bot-appropriate, non-alerting).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/matrix.py
+- [[Send a notification via HA REST API (persistent_notification.create).          U]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/homeassistant.py
+- [[Send a raw JSON frame over the active websocket.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/wecom.py
+- [[Send a read receipt (m.read) for an event.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/matrix.py
+- [[Send a reply frame correlated to an inbound callback req_id.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/wecom.py
+- [[Send a simple message (emote, notice) with optional HTML formatting.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/matrix.py
+- [[Send a single SMS via Twilio REST API.      Uses HTTP Basic auth (Account SID]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/send_message_tool.py
+- [[Send a single message via Discord REST API (no websocket client needed).      Ch]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/send_message_tool.py
+- [[Send a tapback reaction (requires Private API helper).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/bluebubbles.py
+- [[Send a typing indicator._1]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/matrix.py
+- [[Send a typing indicator.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/mattermost.py
+- [[Send a typing indicator._2]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/signal.py
+- [[Send a typing indicator.                  Override in subclasses if the platform]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[Send a video file as a Signal attachment.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/signal.py
+- [[Send a video file to Feishu.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[Send a video file to Slack.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/slack.py
+- [[Send a video natively as a Telegram video message.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/telegram.py
+- [[Send a video natively via bridge — plays inline in WhatsApp.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/whatsapp.py
+- [[Send a video natively via the platform API.          Override in subclasses to s]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[Send an animated GIF natively as a Telegram animation (auto-plays inline).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/telegram.py
+- [[Send an animated GIF natively via the platform API.                  Override in]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[Send an arbitrary file natively as a Discord attachment.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[Send an audio file as a Signal attachment.          Signal does not distinguish]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/signal.py
+- [[Send an audio file as a native voice message via the platform API.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[Send an audio file to Slack.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/slack.py
+- [[Send an email reply to the given address.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/email.py
+- [[Send an email via SMTP. Runs in executor thread.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/email.py
+- [[Send an email with a file attachment via SMTP.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/email.py
+- [[Send an emoji reaction to a message in a room.         Returns the reaction even]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/matrix.py
+- [[Send an emote message (me style action).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/matrix.py
+- [[Send an image URL as part of an email body.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/email.py
+- [[Send an image natively as a Discord file attachment.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[Send an image natively as a Telegram photo.                  Tries URL-based sen]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/telegram.py
+- [[Send an image natively via the platform API.                  Override in subcla]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[Send an image to Slack by uploading the URL as a file.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/slack.py
+- [[Send an image. Supports http(s) and file URLs.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/signal.py
+- [[Send an inline-keyboard approval prompt with interactive buttons.          The b]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/telegram.py
+- [[Send an inline-keyboard update prompt (Yes  No buttons).          Used by the g]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/telegram.py
+- [[Send an interactive button-based update prompt (Yes  No).          Used by the]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[Send an interactive card with approval buttons.          The buttons carry ``her]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[Send an interactive inline-keyboard model picker.          Two-step drill-down]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/telegram.py
+- [[Send an interactive select-menu model picker.          Two-step drill-down prov]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[Send any file as a Signal attachment via RPC.          Shared implementation for]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/signal.py
+- [[Send any media file via bridge send-media endpoint.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/whatsapp.py
+- [[Send audio as a Discord file attachment.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[Send audio as a native Telegram voice message or audio file.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/telegram.py
+- [[Send audio to Feishu as a file attachment plus optional caption.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[Send lightweight application-level pings.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/wecom.py
+- [[Send markdown to a WeCom chat via proactive ``aibot_send_msg``.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/wecom.py
+- [[Send typing indicator via bridge.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/whatsapp.py
+- [[Send typing indicator.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/telegram.py
+- [[Send via BlueBubbles iMessage server using the adapter's REST API.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/send_message_tool.py
+- [[Send via DingTalk robot webhook.      Note The gateway's DingTalk adapter uses]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/send_message_tool.py
+- [[Send via FeishuLark using the adapter's send pipeline.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/send_message_tool.py
+- [[Send via Home Assistant notify service.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/send_message_tool.py
+- [[Send via Matrix Client-Server API.      Converts markdown to HTML for rich rende]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/send_message_tool.py
+- [[Send via Mattermost REST API.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/send_message_tool.py
+- [[Send via SMTP (one-shot, no persistent connection needed).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/send_message_tool.py
+- [[Send via Slack Web API.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/send_message_tool.py
+- [[Send via Telegram Bot API (one-shot, no polling needed).      Applies markdown→M]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/send_message_tool.py
+- [[Send via WeCom using the adapter's WebSocket send pipeline.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/send_message_tool.py
+- [[Send via Weixin iLink using the native adapter helper.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/send_message_tool.py
+- [[Send via signal-cli JSON-RPC API.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/send_message_tool.py
+- [[Send via the local WhatsApp bridge HTTP API.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/send_message_tool.py
+- [[SendResult]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[SendResult.retryable=True should trigger retry even if error string doesn't matc]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_send_retry.py
+- [[Sender name should be extracted from 'Name addr' format.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[Sends a success message even if the output file is missing.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_update_command.py
+- [[Sends update output to the correct platform and chat.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_update_command.py
+- [[Sentences are split at boundaries and spoken individually.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[Server pushes event - adapter calls handle_message with correct MessageEvent.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/integration/test_ha_integration.py
+- [[Session key for a DM is namespaced and includes the DM chat_id.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_interrupt_key_match.py
+- [[Session key for a group chat includes prefix, unlike raw chat_id.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_interrupt_key_match.py
+- [[Session management for the gateway.  Handles - Session context tracking (where]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/session.py
+- [[Session source should have correct chat_id and user info.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[Session under threshold should not trigger, even with many messages.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session_hygiene.py
+- [[Session-scoped key for text message batching.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[Session-scoped key for text message batching._2]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/matrix.py
+- [[Session-scoped key for text message batching._1]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/telegram.py
+- [[Session-scoped key for text message batching._3]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/wecom.py
+- [[SessionEntry]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/session.py
+- [[SessionResetPolicy]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/config.py
+- [[SessionSource]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/session.py
+- [[SessionStore with a 60-minute idle reset policy.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_async_memory_flush.py
+- [[SessionStore with a mocked database.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session.py
+- [[SessionStore with both SQLite and JSONL active.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session.py
+- [[SessionStore with no SQLite, for fast unit tests.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session_dm_thread_seeding.py
+- [[SessionStore with no reset policy (mode=none).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_async_memory_flush.py
+- [[SessionStore._generate_session_key must produce the same result.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session.py
+- [[Sessions with active background processes should never expire.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_async_memory_flush.py
+- [[Sessions with fewer than 4 messages should never trigger.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session_hygiene.py
+- [[Set a single emoji reaction on a Telegram message.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/telegram.py
+- [[Set an optional handler for messages arriving during active sessions.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[Set the bot's presence status.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/matrix.py
+- [[Set the handler for incoming messages.                  The handler receives a M]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[Set the session store for checking active sessions.                  Used by ada]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[Set up a webhook adapter with a mocked gateway_runner and target adapter.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_webhook_adapter.py
+- [[Setting DISCORD_AUTO_THREAD=false keeps messages in the channel.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_discord_slash_commands.py
+- [[Setting TELEGRAM_REACTIONS=true enables reactions.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_reactions.py
+- [[Setting a title already used by another session returns error.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_title_command.py
+- [[Setting a title returns confirmation.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_title_command.py
+- [[Setting a title that exceeds max length returns error.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_title_command.py
+- [[Setting auto_thread to false skips thread creation.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_discord_free_response.py
+- [[Setting secret to _INSECURE_NO_AUTH bypasses signature check.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_webhook_adapter.py
+- [[Setting stop_event causes early exit.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[Shared fixtures for gateway e2e tests (Telegram, Discord).  These tests exercise]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/e2e/conftest.py
+- [[Shared inbound message handling for websocket and webhook transports.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[Shared mentionthreadDM gating for text and media handlers.          Returns (b]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/matrix.py
+- [[Shared setup for long-preview truncation tests.      Returns (adapter, result) a]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_run_progress_topics.py
+- [[Shared thread sessions show multi-user note instead of single user.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session.py
+- [[Short messages should be sent in one call.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[Short previews (under the cap) are not truncated.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_run_progress_topics.py
+- [[Short-lived typing ticket cache from ``getconfig``.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/weixin.py
+- [[Should cache a new topic mapping.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_dm_topics.py
+- [[Should extract localpart from @userserver format.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_matrix.py
+- [[Should fall back to len(_entries) when DB is not available.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session.py
+- [[Should find a topic added to config after startup (hot-reload).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_dm_topics.py
+- [[Should get display name from state_store.get_member().]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_matrix.py
+- [[Should handle None client gracefully.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_matrix.py
+- [[Should handle events without chat_id or message_id gracefully.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_reactions.py
+- [[Should not overwrite an existing cached topic.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_dm_topics.py
+- [[Should not overwrite an existing thread_id.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_dm_topics.py
+- [[Should return None for unknown thread_id.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_dm_topics.py
+- [[Should return None if no dm_topics config.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_dm_topics.py
+- [[Should return None if thread_id is None.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_dm_topics.py
+- [[Should return topic config when thread_id is in cache.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_dm_topics.py
+- [[Should use _matrixclientv1mediadownload not the deprecated path.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_matrix.py
+- [[Should write thread_id into the correct topic in config.yaml.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_dm_topics.py
+- [[Show a typingstatus indicator using assistant.threads.setStatus.          Displ]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/slack.py
+- [[Showing title when none is set returns usage hint.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_title_command.py
+- [[Showing title when one is set returns the title.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_title_command.py
+- [[Signal messenger adapter using signal-cli HTTP daemon.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/signal.py
+- [[Signal messenger platform adapter.  Connects to a signal-cli daemon running in H]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/signal.py
+- [[Signal must expose a public stop_typing() so base adapter's     _keep_typing fin]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_signal.py
+- [[Signal send() must return a timestamp-based message_id so the stream     consume]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_signal.py
+- [[Signal should be in the platform auth maps.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_signal.py
+- [[Signal should be in the send_message tool's platform map.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_signal.py
+- [[SignalAdapter must override all media send methods used by gateway.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_signal.py
+- [[Simulate an Anthropic messages.create() response object.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_anthropic_error_handling.py
+- [[Simulate concurrent buffer writes and reads under lock.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[Simulate real streaming text grows with each edit, all formatted.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[Simulate the mention gating logic from _handle_slack_message.      Returns True]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack_mention.py
+- [[Simulate the reply fallback stripping logic from _on_room_message.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_matrix.py
+- [[Simulates Anthropic 400 bad request error (non-retryable).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_anthropic_error_handling.py
+- [[Simulates Anthropic 401 unauthorized error.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_anthropic_error_handling.py
+- [[Simulates Anthropic 429 rate limit error.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_anthropic_error_handling.py
+- [[Simulates Anthropic 500 internal server error.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_anthropic_error_handling.py
+- [[Simulates Anthropic 529 overloaded error.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_anthropic_error_handling.py
+- [[Simulates Anthropic prompt-too-long error (triggers context compression).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_anthropic_error_handling.py
+- [[Simulates streaming multiple edits, each should be formatted.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[Single WebSocket session connect, authenticate, process events.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/mattermost.py
+- [[Single-line blockquote  marker is preserved.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[Skip redundant cron send_message calls when the scheduler will auto-deliver ther]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/send_message_tool.py
+- [[Slack Assistant lifecycle events should seed sessionuser context.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[Slack DM progress should keep event ts fallback threading.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_run_progress_topics.py
+- [[Slack bot adapter using Socket Mode.      Requires two tokens       - SLACK_BOT]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/slack.py
+- [[Slack platform adapter.  Uses slack-bolt (Python) with Socket Mode for - Receiv]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/slack.py
+- [[SlackAdapter]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/slack.py
+- [[Slash commands (help, status, etc.) return early from     _handle_message.  Th]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session_race_guard.py
+- [[Split a comma-separated string into a list, stripping whitespace.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/signal.py
+- [[Split a long message into chunks, preserving code block boundaries.          Whe]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[Split content into sequential Weixin messages.      Prefer one message per top-l]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/weixin.py
+- [[Split formatted content into chat-friendly delivery units.      Weixin can rende]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/weixin.py
+- [[Stale delivery_info entries are dropped on the next POST.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_webhook_adapter.py
+- [[Standard markdown should be preserved (Matrix supports it).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_matrix.py
+- [[Start a persistent typing indicator for a channel.          Discord's TYPING_STA]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[Start a typing indicator loop for a chat.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/signal.py
+- [[Start listening for voice packets.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[Start the WhatsApp bridge.                  This launches the Node.js bridge pro]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/whatsapp.py
+- [[Start the aiohttp web server.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/api_server.py
+- [[Stop SSE listener and clean up.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/signal.py
+- [[Stop a persistent typing indicator (if the platform uses one).          Override]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[Stop a typing indicator loop for a chat.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/signal.py
+- [[Stop listening and clean up.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[Stop polling and disconnect.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/email.py
+- [[Stop pollingwebhook, cancel pending album flushes, and disconnect.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/telegram.py
+- [[Stop the WhatsApp bridge and clean up any orphaned processes.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/whatsapp.py
+- [[Stop the aiohttp web server.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/api_server.py
+- [[Stop the persistent typing indicator for a channel.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[Store a response, evicting the oldest if at capacity.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/api_server.py
+- [[Store or merge a pending event for a session.      Photo burstsalbums often arr]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[Streaming OFF + text input + voice_mode=all runner generates TTS.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[Streaming OFF + text input + voice_mode=off no TTS.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[Streaming OFF + text input + voice_mode=voice_only no TTS for text.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[Streaming OFF + voice input runner skips — base adapter handles.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[Streaming ON + agent called TTS runner skips (dedup still works).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[Streaming ON + empty response no TTS.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[Streaming ON + text input runner handles TTS (same as before).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[Streaming ON + voice input runner handles TTS (base adapter has no text).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[Streaming ON + voice_mode=off no TTS regardless of streaming.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[Streaming update with blockquote — '' marker must survive.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[Streaming update with code block and bold — code must be preserved.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[String input is wrapped in a user message.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_api_server.py
+- [[String values in deliver_extra are rendered with payload data.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_webhook_adapter.py
+- [[Strip Feishu mention placeholders from inbound text.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[Strip MarkdownV2 escape backslashes to produce clean plain text.      Also remov]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/telegram.py
+- [[Strip common markdown formatting for iMessage plain-text delivery.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/bluebubbles.py
+- [[Strip common prefixes from a Discord user ID or username entry.      Users somet]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[Strip markdown — SMS renders it as literal characters.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/sms.py
+- [[Subject should be prepended to body for non-reply emails.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[Subscription-included providers show 'included' instead of dollar amount.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_usage_command.py
+- [[Successful IMAP + SMTP connection returns True.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[Successful download on first try returns a cached file path.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_media_download_retry.py
+- [[Successful download returns raw bytes.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_media_download_retry.py
+- [[Successful join sets voice_mode and returns confirmation.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[Successful leave disconnects and clears voice mode.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[Successful processing should set thumbs-up reaction.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_reactions.py
+- [[Successful voice input PCM-WAV-STT-callback.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[Supported messaging platforms.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/config.py
+- [[Swap the in-progress reaction for a final successfailure reaction.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[Swap the in-progress reaction for a final successfailure reaction.          Unl]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/telegram.py
+- [[Switch a session key to point at an existing session ID.          Used by ``res]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/session.py
+- [[Switching sessions clears any cached running agent.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_resume_command.py
+- [[Synthetic completion event must have internal=True.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_internal_event_bypass_pairing.py
+- [[System messages from the client are passed as ephemeral_system_prompt.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_api_server.py
+- [[TELEGRAM_REACTIONS=0 disables reactions.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_reactions.py
+- [[TELEGRAM_REACTIONS=1 enables reactions.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_reactions.py
+- [[TELEGRAM_REACTIONS=false disables reactions.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_reactions.py
+- [[TELEGRAM_REACTIONS=no disables reactions.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_reactions.py
+- [[TTS playback play_tts in VC, dedup, fallback.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[Telegram DM progress must not reuse event message id as thread metadata.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_run_progress_topics.py
+- [[Telegram appends @botname to commands. The bypass must still work.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_command_bypass_active_session.py
+- [[Telegram autocomplete sends reload_mcp for the reload-mcp built-in.     That m]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_unknown_command.py
+- [[Telegram bot adapter.          Handles     - Receiving messages from users and]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/telegram.py
+- [[Telegram captions have a 1024 char limit.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_send_image_file.py
+- [[Telegram flood control should back off and retry instead of failing fast.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_thread_fallback.py
+- [[Telegram may send foo_bar — same guard must trigger for underscored     command]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_unknown_command.py
+- [[Telegram platform adapter.  Uses python-telegram-bot library for - Receiving me]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/telegram.py
+- [[Telegram reactions should be disabled by default.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_reactions.py
+- [[TelegramAdapter]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/telegram.py
+- [[TelegramFallbackTransport]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/telegram_network.py
+- [[Temp files are removed even when send_voice raises.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[Test DiscordAdapter voice channel methods (join, leave, play, etc.).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[Test IMAP message fetching logic.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[Test IMAPSMTP connection lifecycle.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[Test VoiceReceiver silence detection, SSRC mapping, and lifecycle.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[Test _bot_message_ts and _mentioned_threads tracking.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack_approval_buttons.py
+- [[Test _handle_voice_channel_join, _handle_voice_channel_leave,     _handle_voice_]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[Test a successful chat completion with mocked agent.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_api_server.py
+- [[Test attachment extraction and caching.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[Test email body extraction from different message formats.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[Test email message dispatch logic.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[Test email parsing helper functions.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[Test email reply threading logic.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[Test email send methods.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[Test emoji reaction methods.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[Test markdown to Slack mrkdwn conversion.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[Test reply_broadcast config option.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[Test slash command routing.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[Test that MEDIA tags with image extensions are correctly extracted.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_send_image_file.py
+- [[Test that Matrix reply fallback lines (' ' prefix) are stripped.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_matrix.py
+- [[Test that WhatsAppAdapter reads reply_prefix from config.extra.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_whatsapp_reply_prefix.py
+- [[Test that _handle_adapter_fatal_error queues retryable disconnections.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_platform_reconnect.py
+- [[Test that _has_active_session_for_thread uses build_session_key.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack_approval_buttons.py
+- [[Test that long messages are split before sending.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[Test that responses can be chained via previous_response_id.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_api_server.py
+- [[Test that the threshold logic correctly identifies large sessions.      Threshol]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session_hygiene.py
+- [[Test that whatsapp.reply_prefix in config.yaml flows into PlatformConfig.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_whatsapp_reply_prefix.py
+- [[Test the _platform_reconnect_watcher background task.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_platform_reconnect.py
+- [[Test the approval button click handler.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack_approval_buttons.py
+- [[Test the approval callback handling in _handle_callback_query.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_approval_buttons.py
+- [[Test the async polling loop.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[Test the full blocking flow agent thread blocks → user approves → agent resumes]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_approve_deny_commands.py
+- [[Test the post-compression warning threshold (95% of context).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session_hygiene.py
+- [[Test the real _should_send_voice_reply method on GatewayRunner.      The gateway]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[Test the send_exec_approval method sends Block Kit buttons.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack_approval_buttons.py
+- [[Test the send_exec_approval method sends InlineKeyboard buttons.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_approval_buttons.py
+- [[Test the standalone _send_email function in send_message_tool.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[Test thread context fetching.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack_approval_buttons.py
+- [[Test thread reply processing without explicit bot mentions.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[Test typing indicator via assistant.threads.setStatus.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[Test user identity resolution.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[TestAdapterInit]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_api_server.py
+- [[TestAdapterInit_2]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_whatsapp_reply_prefix.py
+- [[TestApiServerPlatformConfig]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_api_server_toolset.py
+- [[TestAppMentionHandler]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[TestApproveCommand]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_approve_deny_commands.py
+- [[TestAssistantThreadLifecycle]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[TestAuthorizationMaps]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[TestAutoTtsEmptyTextGuard]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[TestAutoTtsTempFileCleanup]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[TestBackgroundInCLICommands]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_background_command.py
+- [[TestBareTextNoLongerApproves]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_approve_deny_commands.py
+- [[TestBasePlatformTopicSessions]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_base_topic_sessions.py
+- [[TestBlockingApprovalE2E]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_approve_deny_commands.py
+- [[TestBlockingGatewayApproval]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_approve_deny_commands.py
+- [[TestBlueBubblesGuidResolution]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_bluebubbles.py
+- [[TestBlueBubblesPlatformEnum]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_bluebubbles.py
+- [[TestBlueBubblesPromptHint]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_bluebubbles.py
+- [[TestBodySize]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_webhook_adapter.py
+- [[TestBuildSessionContextPrompt]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session.py
+- [[TestBypassWithBotnameSuffix]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_command_bypass_active_session.py
+- [[TestCacheAudioFromUrl]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_media_download_retry.py
+- [[TestCacheImageFromBytes]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_media_download_retry.py
+- [[TestCacheImageFromUrl]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_media_download_retry.py
+- [[TestCallbackDispatch]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_wecom.py
+- [[TestCallbackWiringOrder]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[TestChannelDirectory]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[TestChatCompletionsEndpoint]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_api_server.py
+- [[TestCheckRequirements]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_api_server.py
+- [[TestCheckRequirements_3]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[TestCheckRequirements_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_webhook_adapter.py
+- [[TestCmdUpdateGatewayMode]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_update_streaming.py
+- [[TestCommandBypassActiveSession]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_command_bypass_active_session.py
+- [[TestConfigEnvOverrides_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[TestConfigEnvOverrides]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu.py
+- [[TestConfigSerialization_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_discord_reply_mode.py
+- [[TestConfigSerialization]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_reply_mode.py
+- [[TestConfigVersionCoverage]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_whatsapp_reply_prefix.py
+- [[TestConfigYamlBridging]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_whatsapp_reply_prefix.py
+- [[TestConnectBindGuard]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_api_server_bind_guard.py
+- [[TestConnectDisconnect]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[TestConversationParameter]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_api_server.py
+- [[TestCooldown]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_homeassistant.py
+- [[TestCronDelivery]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[TestCrossPlatformDelivery]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_webhook_integration.py
+- [[TestDMThreadIsolation]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session_dm_thread_seeding.py
+- [[TestDMThreadIsolationCrossPlatform]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session_dm_thread_seeding.py
+- [[TestDMThreadIsolationEdgeCases]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session_dm_thread_seeding.py
+- [[TestDedupTTL]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu.py
+- [[TestDeleteResponse]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_api_server.py
+- [[TestDeliverCrossPlatformThreadId]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_webhook_adapter.py
+- [[TestDeliveryCleanup]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_webhook_adapter.py
+- [[TestDenyCommand]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_approve_deny_commands.py
+- [[TestDeriveChatSessionId]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_api_server.py
+- [[TestDisconnectVoiceCleanup]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[TestDiscordPlayTtsSkip]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[TestDiscordSendImageFile]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_send_image_file.py
+- [[TestDiscordTextBatching]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_text_batching.py
+- [[TestDiscoverFallbackIps]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_network.py
+- [[TestDispatchMessage]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[TestDocumentDownloadBlock]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_documents.py
+- [[TestDocumentTypeDetection]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_documents.py
+- [[TestEditMessage]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[TestEditMessageStreamingPipeline]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[TestEndpointAuth]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_api_server.py
+- [[TestEnvExample]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[TestEstimatedTokenThreshold]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session_hygiene.py
+- [[TestEventFilter]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_webhook_adapter.py
+- [[TestEventFilteringPipeline]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_homeassistant.py
+- [[TestExtractAttachments]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[TestExtractMediaImages]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_send_image_file.py
+- [[TestExtractTextBody]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[TestFallbackNoCallback]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_approve_deny_commands.py
+- [[TestFallbackPreservesThreadContext]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[TestFallbackTransport]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_network.py
+- [[TestFallbackTransportClose]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_network.py
+- [[TestFallbackTransportInit]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_network.py
+- [[TestFallbackTransportPassthrough]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_network.py
+- [[TestFeishuAdapterMessaging]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu.py
+- [[TestFeishuAdaptiveDelay]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_text_batching.py
+- [[TestFeishuMessageNormalization]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu.py
+- [[TestFeishuPostParsing]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu.py
+- [[TestFetchNewMessages]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[TestFormatMessage]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[TestGatewayConfigRoundtrip]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_config.py
+- [[TestGatewayIntegration]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu.py
+- [[TestGatewayPlanCommand]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_plan_command.py
+- [[TestGatewayPrompt]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_update_streaming.py
+- [[TestGatewaySetup]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[TestGetConnectedPlatforms]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_config.py
+- [[TestGetHumanDelay]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_platform_base.py
+- [[TestGetOrCreateSessionNoCallback]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_async_memory_flush.py
+- [[TestGetResponse]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_api_server.py
+- [[TestGitHubCommentDelivery]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_webhook_integration.py
+- [[TestGitHubPRWebhook]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_webhook_integration.py
+- [[TestGroupMentionAtAll]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu.py
+- [[TestHTTPHandling]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_webhook_adapter.py
+- [[TestHandleBackgroundCommand]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_background_command.py
+- [[TestHandleResumeCommand]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_resume_command.py
+- [[TestHandleTitleCommand]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_title_command.py
+- [[TestHandleUpdateCommand]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_update_command.py
+- [[TestHandleVoiceCommand]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[TestHasAnySessions]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session.py
+- [[TestHealthEndpoint]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_api_server.py
+- [[TestHelperFunctions]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[TestHomeChannelEnvOverrides]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_config.py
+- [[TestHomeChannelRoundtrip]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_config.py
+- [[TestIdempotency]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_webhook_adapter.py
+- [[TestImapConnectionCleanup]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[TestInboundMessages]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_wecom.py
+- [[TestIncomingDocumentHandling_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_discord_document_handling.py
+- [[TestIncomingDocumentHandling]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[TestInsecureNoAuth]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_webhook_adapter.py
+- [[TestInterruptKeyConsistency]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_interrupt_key_match.py
+- [[TestIsSessionExpired]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_async_memory_flush.py
+- [[TestItalicNewlineBug]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_format.py
+- [[TestLastPromptTokens]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session.py
+- [[TestLeaveExceptionHandling]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[TestLoadGatewayConfig]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_config.py
+- [[TestLoadTranscriptCorruptLines]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session.py
+- [[TestLoadTranscriptPreferLongerSource]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session.py
+- [[TestLocalCliFactory]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session.py
+- [[TestMatrixAccessTokenAuth]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_matrix.py
+- [[TestMatrixDeviceId]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_matrix.py
+- [[TestMatrixDeviceIdConfig]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_matrix.py
+- [[TestMatrixDisconnect]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_matrix.py
+- [[TestMatrixDisplayName]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_matrix.py
+- [[TestMatrixDmDetection]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_matrix.py
+- [[TestMatrixE2EEHardFail]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_matrix.py
+- [[TestMatrixEncryptedEventHandler]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_matrix.py
+- [[TestMatrixEncryptedSendFallback]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_matrix.py
+- [[TestMatrixFormatMessage]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_matrix.py
+- [[TestMatrixMarkdownToHtml]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_matrix.py
+- [[TestMatrixMegolmEventHandling]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_matrix.py
+- [[TestMatrixMessageTypes]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_matrix.py
+- [[TestMatrixModuleImport]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_matrix.py
+- [[TestMatrixMxcToHttp]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_matrix.py
+- [[TestMatrixPasswordLoginDeviceId]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_matrix.py
+- [[TestMatrixPlatformEnum]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_matrix.py
+- [[TestMatrixPresence]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_matrix.py
+- [[TestMatrixReactions]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_matrix.py
+- [[TestMatrixReadReceipts]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_matrix.py
+- [[TestMatrixRedaction]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_matrix.py
+- [[TestMatrixRequirements]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_matrix.py
+- [[TestMatrixRetryPendingDecryptions]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_matrix.py
+- [[TestMatrixRoomManagement]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_matrix.py
+- [[TestMatrixSyncLoop]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_matrix.py
+- [[TestMatrixTextBatching]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_text_batching.py
+- [[TestMatrixThreadDetection]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_matrix.py
+- [[TestMattermostDedup]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_mattermost.py
+- [[TestMattermostSendUrlAsFile]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_media_download_retry.py
+- [[TestMediaGroups]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_documents.py
+- [[TestMediaUpload]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_wecom.py
+- [[TestMemoryFlushedFlag]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_async_memory_flush.py
+- [[TestMessageEventGetCommand]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_platform_base.py
+- [[TestMessageEventGetCommandArgs]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_platform_base.py
+- [[TestMessageEventIsCommand]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_platform_base.py
+- [[TestMessageRouting]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[TestMessageSplitting]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[TestModelsEndpoint]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_api_server.py
+- [[TestMultipleSystemMessages]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_api_server.py
+- [[TestNoActiveSessionNormalDispatch]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_command_bypass_active_session.py
+- [[TestNonBypassStillQueued]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_command_bypass_active_session.py
+- [[TestNormalizeFallbackIps]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_network.py
+- [[TestOpusFindLibrary]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_discord_opus.py
+- [[TestPacketDebugCounterIsInstanceLevel]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[TestPendingCommandSafetyNet]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_command_bypass_active_session.py
+- [[TestPlatformConfigRoundtrip]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_config.py
+- [[TestPlatformEnum_2]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[TestPlatformEnum]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu.py
+- [[TestPlatformEnum_3]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_wecom.py
+- [[TestPlatformHints]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[TestPlatformReconnectWatcher]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_platform_reconnect.py
+- [[TestPlayInVoiceChannelUsesRunningLoop]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[TestPlaybackTimeout]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[TestPollLoop]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[TestProgressMessageThread]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[TestQueueConsumptionAfterCompletion]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_queue_consumption.py
+- [[TestQueueMessageStorage]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_queue_consumption.py
+- [[TestRateLimiting_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_webhook_adapter.py
+- [[TestRawTemplateToken]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_webhook_adapter.py
+- [[TestReactions]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[TestRenderDeliveryExtra]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_webhook_adapter.py
+- [[TestRenderPrompt]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_webhook_adapter.py
+- [[TestReplyBroadcast]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[TestResponsesEndpoint]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_api_server.py
+- [[TestRestoreStashWithInputFn]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_update_streaming.py
+- [[TestRewriteTranscriptPreservesReasoning]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session.py
+- [[TestRunBackgroundTask]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_background_command.py
+- [[TestRuntimeDisconnectQueuing]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_platform_reconnect.py
+- [[TestSSEAgentCancelOnDisconnect]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_sse_agent_cancel.py
+- [[TestSSRFRedirectGuard]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_media_download_retry.py
+- [[TestSafeUrlForLog]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_platform_base.py
+- [[TestScreenshotCleanup]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_send_image_file.py
+- [[TestSecretCaptureGuidance]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_platform_base.py
+- [[TestSend_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_wecom.py
+- [[TestSendDocument]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[TestSendDocument_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_documents.py
+- [[TestSendEmailStandalone]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[TestSendImageSSRFGuards]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[TestSendMessageToolRouting]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[TestSendMethod]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_api_server.py
+- [[TestSendMethods]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[TestSendTyping]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[TestSendUpdateNotification]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_update_command.py
+- [[TestSendViaRestApi]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_homeassistant.py
+- [[TestSendVideo]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[TestSendVideo_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_documents.py
+- [[TestSendVoiceReply]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[TestSendVoiceReplyCleanup]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[TestSendVoiceReplyFilename]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[TestSendWithReplyToMode_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_discord_reply_mode.py
+- [[TestSendWithReplyToMode]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_reply_mode.py
+- [[TestSendWithRetryExhausted]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_send_retry.py
+- [[TestSendWithRetryFallback]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_send_retry.py
+- [[TestSendWithRetryNetworkRetry]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_send_retry.py
+- [[TestSendWithRetrySuccess]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_send_retry.py
+- [[TestSenderNameResolution]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu.py
+- [[TestSessionHygieneThresholds]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session_hygiene.py
+- [[TestSessionHygieneWarnThreshold]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session_hygiene.py
+- [[TestSessionIdHeader]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_api_server.py
+- [[TestSessionIsolation]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_webhook_adapter.py
+- [[TestSessionResetPolicy]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_config.py
+- [[TestSessionSourceDescription]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session.py
+- [[TestSessionSourceRoundtrip]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session.py
+- [[TestSessionStoreEntriesAttribute]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session.py
+- [[TestSessionStoreRewriteTranscript]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session.py
+- [[TestSignalAttachmentFetch]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_signal.py
+- [[TestSignalAuthorization]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_signal.py
+- [[TestSignalConfigLoading]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_signal.py
+- [[TestSignalMediaExtraction]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_signal.py
+- [[TestSignalPhoneRedaction]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_signal.py
+- [[TestSignalPlatformEnum]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_signal.py
+- [[TestSignalSSEUrlEncoding]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_signal.py
+- [[TestSignalSendDocumentViaHelper]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_signal.py
+- [[TestSignalSendImageFile]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_signal.py
+- [[TestSignalSendMessage]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_signal.py
+- [[TestSignalSendReturnsMessageId]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_signal.py
+- [[TestSignalSendVideo]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_signal.py
+- [[TestSignalSendVoice]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_signal.py
+- [[TestSignalSessionSource]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_signal.py
+- [[TestSignalStopTyping]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_signal.py
+- [[TestSkillsInjection]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_webhook_integration.py
+- [[TestSlackApprovalAction]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack_approval_buttons.py
+- [[TestSlackDownloadSlackFile]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_media_download_retry.py
+- [[TestSlackDownloadSlackFileBytes]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_media_download_retry.py
+- [[TestSlackExecApproval]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack_approval_buttons.py
+- [[TestSlackSendImageFile]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_send_image_file.py
+- [[TestSlackThreadContext]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack_approval_buttons.py
+- [[TestSlashCommands_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[TestSmsConfigLoading]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_sms.py
+- [[TestSmsEchoPrevention]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_sms.py
+- [[TestSmsRequirements]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_sms.py
+- [[TestSmsToolset]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_sms.py
+- [[TestSmtpConnectionCleanup]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[TestStartupFailureQueuing]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_platform_reconnect.py
+- [[TestStopAcquiresLock]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[TestStreamTtsToSpeaker]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[TestTelegramAdaptiveDelay]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_text_batching.py
+- [[TestTelegramApprovalCallback]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_approval_buttons.py
+- [[TestTelegramExecApproval]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_approval_buttons.py
+- [[TestTelegramPhotoBatching]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_documents.py
+- [[TestTelegramSendImageFile]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_send_image_file.py
+- [[TestTextBatching]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_text_batching.py
+- [[TestThreadContext]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[TestThreadEngagement]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack_approval_buttons.py
+- [[TestThreadReplyHandling]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[TestTitleInHelp]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_title_command.py
+- [[TestTokenEstimation]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session_hygiene.py
+- [[TestToolCallsInOutput]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_api_server.py
+- [[TestToolRest]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/integration/test_ha_integration.py
+- [[TestToolset]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[TestTruncation]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_api_server.py
+- [[TestUDPKeepalive]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[TestUpdateCommandGatewayFlag]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_update_streaming.py
+- [[TestUpdateInHelp]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_update_command.py
+- [[TestUpdatePromptInterception]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_update_streaming.py
+- [[TestUsageCounting]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_api_server.py
+- [[TestUserNameResolution]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[TestVerboseCommand]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_verbose_command.py
+- [[TestVoiceInHelp]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[TestVoiceReceiverThreadSafety]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[TestVoiceTimeoutCleansRunnerState]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[TestWatchUpdateProgress]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_update_streaming.py
+- [[TestWeComConnect]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_wecom.py
+- [[TestWeComReplyMode]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_wecom.py
+- [[TestWeComTextBatching]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_text_batching.py
+- [[TestWeixinRemoteMediaSafety]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_weixin.py
+- [[TestWeixinSendMessageIntegration]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_weixin.py
+- [[TestWhatsAppDMSessionKeyConsistency]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session.py
+- [[Tests for approve and deny gateway commands.  Verifies that dangerous command]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_approve_deny_commands.py
+- [[Tests for background gateway slash command.  Tests the _handle_background_comma]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_background_command.py
+- [[Tests for queue message consumption after normal agent completion.  Verifies th]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_queue_consumption.py
+- [[Tests for resume gateway slash command.  Tests the _handle_resume_command handl]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_resume_command.py
+- [[Tests for title gateway slash command.  Tests the _handle_title_command handler]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_title_command.py
+- [[Tests for update gateway slash command.  Tests both the _handle_update_command]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_update_command.py
+- [[Tests for update live streaming, prompt forwarding, and gateway IPC.  Tests the]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_update_streaming.py
+- [[Tests for @_all (Feishu @everyone) group mention routing.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu.py
+- [[Tests for Anthropic error handling in the agent retry loop.  Covers all error pa]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_anthropic_error_handling.py
+- [[Tests for BasePlatformAdapter topic-aware session handling.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_base_topic_sessions.py
+- [[Tests for BasePlatformAdapter._send_with_retry and _is_retryable_error.  Verifie]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_send_retry.py
+- [[Tests for DISCORD_REPLY_TO_MODE environment variable override.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_discord_reply_mode.py
+- [[Tests for DM thread session isolation.  DM thread sessions must start empty — no]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session_dm_thread_seeding.py
+- [[Tests for Discord Opus codec loading — must use ctypes.util.find_library.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_discord_opus.py
+- [[Tests for Discord free-response defaults and mention gating.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_discord_free_response.py
+- [[Tests for Discord ignored_channels and no_thread_channels config.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_discord_channel_controls.py
+- [[Tests for Discord incoming documentfile attachment handling.  Covers the docume]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_discord_document_handling.py
+- [[Tests for Discord message reactions tied to processing lifecycle hooks.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_discord_reactions.py
+- [[Tests for Discord reply_to_mode functionality.  Covers the threading behavior co]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_discord_reply_mode.py
+- [[Tests for Discord thread participation persistence.  Verifies that _bot_particip]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_discord_thread_persistence.py
+- [[Tests for GatewayRunner._handle_background_command.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_background_command.py
+- [[Tests for GatewayRunner._handle_resume_command.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_resume_command.py
+- [[Tests for GatewayRunner._handle_title_command.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_title_command.py
+- [[Tests for GatewayRunner._handle_update_command.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_update_command.py
+- [[Tests for GatewayRunner._run_background_task (the actual execution).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_background_command.py
+- [[Tests for GatewayRunner._send_update_notification.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_update_command.py
+- [[Tests for HTML injection prevention in _markdown_to_html_fallback.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_matrix.py
+- [[Tests for Matrix platform adapter (mautrix-python backend).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_matrix.py
+- [[Tests for Mattermost platform adapter.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_mattermost.py
+- [[Tests for MattermostAdapter._send_url_as_file]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_media_download_retry.py
+- [[Tests for SMS (Twilio) platform integration.  Covers config loading, formattrun]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_sms.py
+- [[Tests for SSE client disconnect → agent task cancellation.  When a streaming v1]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_sse_agent_cancel.py
+- [[Tests for Signal messenger platform adapter.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_signal.py
+- [[Tests for Slack Block Kit approval buttons and thread context fetching.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack_approval_buttons.py
+- [[Tests for Slack mention gating (require_mention  free_response_channels).  Foll]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack_mention.py
+- [[Tests for Slack platform adapter.  Covers app_mention handler, send_document, s]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[Tests for SlackAdapter._download_slack_file]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_media_download_retry.py
+- [[Tests for SlackAdapter._download_slack_file_bytes]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_media_download_retry.py
+- [[Tests for TELEGRAM_REPLY_TO_MODE environment variable override.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_reply_mode.py
+- [[Tests for TTL-aware deduplication.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu.py
+- [[Tests for Telegram DM Private Chat Topics (Bot API 9.4).  Covers - _setup_dm_to]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_dm_topics.py
+- [[Tests for Telegram MarkdownV2 formatting in gatewayplatformstelegram.py.  Cove]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_format.py
+- [[Tests for Telegram document handling in gatewayplatformstelegram.py.  Covers]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_documents.py
+- [[Tests for Telegram inline keyboard approval buttons.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_approval_buttons.py
+- [[Tests for Telegram message reactions tied to processing lifecycle hooks.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_reactions.py
+- [[Tests for Telegram polling network error recovery.  Specifically tests the fix f]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_network_reconnect.py
+- [[Tests for Telegram reply_to_mode functionality.  Covers the threading behavior c]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_reply_mode.py
+- [[Tests for Telegram send() thread_id fallback.  When message_thread_id points to]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_thread_fallback.py
+- [[Tests for Telegram text message aggregation.  When a user sends a long message,]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_text_batching.py
+- [[Tests for TelegramAdapter.send_document() — sending files to users.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_documents.py
+- [[Tests for TelegramAdapter.send_video() — sending videos to users.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_documents.py
+- [[Tests for WebhookAdapter._render_prompt.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_webhook_adapter.py
+- [[Tests for WebhookAdapter._validate_signature.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_webhook_adapter.py
+- [[Tests for WhatsApp reply_prefix config.yaml support.  Covers - config.yaml what]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_whatsapp_reply_prefix.py
+- [[Tests for _gateway_prompt() function.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_update_streaming.py
+- [[Tests for _handle_verbose_command in the gateway.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_verbose_command.py
+- [[Tests for _register_webhook, _unregister_webhook, _find_registered_webhooks.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_bluebubbles.py
+- [[Tests for _resolve_sender_name_from_api.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu.py
+- [[Tests for _restore_stashed_changes with the input_fn parameter.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_update_streaming.py
+- [[Tests for _should_thread_reply method.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_reply_mode.py
+- [[Tests for _watch_update_progress() streaming output.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_update_streaming.py
+- [[Tests for cmd_update with --gateway flag.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_update_streaming.py
+- [[Tests for configurable background process notification modes.  The gateway proce]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_background_process_notifications.py
+- [[Tests for discover_fallback_ips() — DoH-based auto-discovery.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_network.py
+- [[Tests for event type filtering in _handle_webhook.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_webhook_adapter.py
+- [[Tests for gateway compress user-facing messaging.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_compress_command.py
+- [[Tests for gateway status behavior and token persistence.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_status_command.py
+- [[Tests for gateway verbose command (config-gated tool progress cycling).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_verbose_command.py
+- [[Tests for gateway yolo session scoping.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_yolo_command.py
+- [[Tests for gateway configuration management.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_config.py
+- [[Tests for gateway session hygiene — auto-compression of large sessions.  Verifie]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session_hygiene.py
+- [[Tests for gateway warning when an unrecognized command is dispatched.  Without]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_unknown_command.py
+- [[Tests for gateway.platforms.base.cache_audio_from_url]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_media_download_retry.py
+- [[Tests for gateway.platforms.base.cache_image_from_bytes]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_media_download_retry.py
+- [[Tests for gateway.platforms.base.cache_image_from_url]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_media_download_retry.py
+- [[Tests for gateway.platforms.telegram_network – fallback transport layer.  Backgr]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_network.py
+- [[Tests for gatewayplatformsbase.py — MessageEvent, media extraction, message tr]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_platform_base.py
+- [[Tests for get_voice_channel_info() and get_voice_channel_context().]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[Tests for has_any_sessions() fix (issue 351).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session.py
+- [[Tests for media download retry logic added in PR 2982.  Covers - gatewayplatf]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_media_download_retry.py
+- [[Tests for native Discord slash command fast-paths (thread creation & auto-thread]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_discord_slash_commands.py
+- [[Tests for new formatting capabilities in _markdown_to_html_fallback.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_matrix.py
+- [[Tests for pluginsmemoryhonchosession.py — HonchoSession and helpers.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_session.py
+- [[Tests for proactive memory flush on session expiry.  Verifies that 1. _is_sessi]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_async_memory_flush.py
+- [[Tests for reply_to_mode configuration loading._1]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_discord_reply_mode.py
+- [[Tests for reply_to_mode configuration loading.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_reply_mode.py
+- [[Tests for reply_to_mode serialization (shared with Telegram).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_discord_reply_mode.py
+- [[Tests for reply_to_mode serialization.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_reply_mode.py
+- [[Tests for send() method respecting reply_to_mode._1]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_discord_reply_mode.py
+- [[Tests for send() method respecting reply_to_mode.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_reply_mode.py
+- [[Tests for send_image_file() on Telegram, Discord, and Slack platforms, and MEDIA]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_send_image_file.py
+- [[Tests for session auto-reset notifications.  Verifies that - _should_reset() re]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session_reset_notify.py
+- [[Tests for text message batching across all gateway adapters.  When a user sends]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_text_batching.py
+- [[Tests for the fast CLI command and service-tier config handling.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_fast_command.py
+- [[Tests for the plan gateway slash command.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_plan_command.py
+- [[Tests for the voice command and auto voice reply in the gateway.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[Tests for the BlueBubbles iMessage gateway adapter.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_bluebubbles.py
+- [[Tests for the Email gateway platform adapter.  Covers 1. Platform enum exists w]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[Tests for the Feishu gateway integration.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu.py
+- [[Tests for the Home Assistant gateway adapter.  Tests real logic state change fo]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_homeassistant.py
+- [[Tests for the OpenAI-compatible API server gateway adapter.  Tests cover - Chat]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_api_server.py
+- [[Tests for the WeCom platform adapter.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_wecom.py
+- [[Tests for the Weixin platform adapter.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_weixin.py
+- [[Tests for the blocking approval mechanism in toolsapproval.py.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_approve_deny_commands.py
+- [[Tests for the combined reasoning command.  Covers both reasoning effort level m]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_reasoning_command.py
+- [[Tests for the delivery routing module.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_delivery.py
+- [[Tests for the gateway platform reconnection watcher.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_platform_reconnect.py
+- [[Tests for the last_prompt_tokens field — actual API token tracking.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session.py
+- [[Tests for the session race guard that prevents concurrent agent runs.  The senti]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session_race_guard.py
+- [[Tests for the {__raw__} special token in _render_prompt.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_webhook_adapter.py
+- [[Tests for thread_id passthrough in _deliver_cross_platform.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_webhook_adapter.py
+- [[Tests for topic-aware gateway progress updates.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_run_progress_topics.py
+- [[Tests for update prompt response interception in _handle_message.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_update_streaming.py
+- [[Tests for webhook signature verification, rate limiting, and body size limits.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu.py
+- [[Tests that new (and its reset alias) clears the session-scoped model override.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session_model_reset.py
+- [[Tests that gateway model switch persists across messages.  The gateway model c]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_model_switch_persistence.py
+- [[Tests that internal synthetic events (e.g. background process completion) bypass]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_internal_event_bypass_pairing.py
+- [[Tests that on_session_finalize and on_session_reset plugin hooks fire in the gat]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session_boundary_hooks.py
+- [[Tests verifying interrupt key consistency between adapter and gateway.  Regressi]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_interrupt_key_match.py
+- [[The  wildcard should work generically, not just for WhatsApp.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_unauthorized_dm_behavior.py
+- [[The + in E.164 phone numbers must be percent-encoded in the SSE query string.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_signal.py
+- [[The --gateway flag is accepted by the update subparser.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_update_streaming.py
+- [[The background command appears in autocomplete results.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_background_command.py
+- [[The background command is in the COMMANDS dict.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_background_command.py
+- [[The background command is in the Session category.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_background_command.py
+- [[The background command works for all platforms.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_background_command.py
+- [[The bg alias is in the COMMANDS dict.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_background_command.py
+- [[The help output includes background.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_background_command.py
+- [[The help output includes title.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_title_command.py
+- [[The help output includes update.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_update_command.py
+- [[The title command is in the _known_commands set.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_title_command.py
+- [[The title command works for Discord, Slack, and WhatsApp too.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_title_command.py
+- [[The update command is in the help text (proxy for _known_commands).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_update_command.py
+- [[The verbose command is recognized by the gateway dispatch.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_verbose_command.py
+- [[The voice command is in GATEWAY_KNOWN_COMMANDS.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[The IP from system DNS is the one that doesn't work — exclude it.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_network.py
+- [[The adapter stores _from_number for echo prevention.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_sms.py
+- [[The blank line between fallback and actual content should be stripped.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_matrix.py
+- [[The file_name parameter overrides the basename for display.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_documents.py
+- [[The gateway help text includes voice (generated from registry).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[The instructions field maps to ephemeral_system_prompt.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_api_server.py
+- [[The memory_flushed flag on SessionEntry prevents double-flushing.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_async_memory_flush.py
+- [[The method has cleanup in a finally block, not inside try.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[The method source code calls get_running_loop, not get_event_loop.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[The method uses asyncio.wait_for with timeout.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[The method uses uuid in the filename, not time-based.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[The reported pathological case 648 messages, ~299K tokens.          With a 200k]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session_hygiene.py
+- [[The safety net in gatewayrun.py _run_agent must discard command text     that l]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_command_bypass_active_session.py
+- [[The same post_id within the TTL window should be ignored.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_mattermost.py
+- [[The spawned update command includes --gateway and PYTHONUNBUFFERED.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_update_streaming.py
+- [[The success response is user-friendly.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_update_command.py
+- [[The whole point of queue — no interrupt signal.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_queue_consumption.py
+- [[The  delimiters must not be escaped as .]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_format.py
+- [[Thread ID not in config should fall through — no skill, no topic name.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_dm_topics.py
+- [[Thread IDs are saved to disk and reloaded on init.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_discord_thread_persistence.py
+- [[Thread replies with @mention should still strip the bot ID.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[Thread replies without mention should be ignored if no active session.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[Thread replies without mention should be processed if there's an active session.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[Thread session without a parent DM session should start empty.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session_dm_thread_seeding.py
+- [[Thread sessions must start empty — no parent transcript seeding.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session_dm_thread_seeding.py
+- [[Thread whose parent channel is ignored should also be ignored.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_discord_channel_controls.py
+- [[Threads default to shared sessions — user_id is NOT appended.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session.py
+- [[Threads tracked by one adapter instance are visible to the next.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_discord_thread_persistence.py
+- [[Three consecutive 500s exhaust retries; falls back to send() with URL text.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_media_download_retry.py
+- [[Three rapid messages should all merge.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_text_batching.py
+- [[TimedOut (subclass of NetworkError) should NOT be retried in send().      The re]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_thread_fallback.py
+- [[Timeout disconnect notifies runner to clean voice_mode.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[Timeout on every attempt eventually raises after 3 total tries.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_media_download_retry.py
+- [[Timeout on every attempt raises after all retries are consumed.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_media_download_retry.py
+- [[Timeout on every attempt raises after all retries are consumed._1]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_media_download_retry.py
+- [[Timeout on first attempt triggers retry; success on second.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_media_download_retry.py
+- [[Timeout works even without _on_voice_disconnect set.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[Title with only control chars returns empty error.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_title_command.py
+- [[Top-level DMs (no thread_id) should start empty as always.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session_dm_thread_seeding.py
+- [[Top-level channel messages should require mention even if session exists.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[Topics with thread_id in config should be loaded into cache, not created.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_dm_topics.py
+- [[Topics without skill binding should have auto_skill=None.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_dm_topics.py
+- [[Topics without thread_id should be created via API.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_dm_topics.py
+- [[Triple-star text converts to Slack bold+italic _text_.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[Try to infer user_id for an unmapped SSRC.          When the bot rejoins a voice]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[Twilio SMS - Hermes gateway adapter.      Each inbound phone number gets its o]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/sms.py
+- [[Two calls produce different filenames.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[Two commands from the same chat_id should both succeed.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/e2e/test_platform_commands.py
+- [[Two events on the same route produce different session keys.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_webhook_adapter.py
+- [[Two near-limit chunks should both be merged.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_text_batching.py
+- [[Two rapid messages from the same chat should be merged.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_text_batching.py
+- [[Two rapid messages from the same chat should be merged._1]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_text_batching.py
+- [[Two receivers have independent counters.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[Two text file attachments should both be injected into event.text in order.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_discord_document_handling.py
+- [[Types of incoming messages.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/base.py
+- [[TypingTicketCache]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/weixin.py
+- [[UDP keepalive prevents Discord from dropping the voice session.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[URL with multiple balanced paren pairs.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[Unauthorized DM should trigger pairing code, not a command response.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/e2e/test_platform_commands.py
+- [[Unauthorized user should NOT see the help command output.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/e2e/test_platform_commands.py
+- [[Unexpected download exceptions should also fall back to HTTP URL.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_matrix_voice.py
+- [[Unit tests for the generic webhook platform adapter.  Covers - HMAC signature v]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_webhook_adapter.py
+- [[Unknown commands must be queued, not dispatched.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_command_bypass_active_session.py
+- [[Unknown SSRC + DAVE → skip DAVE, attempt Opus decode (passthrough).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[Unknown SSRC, no members to infer — buffer cleared, not returned.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[Unknown rooms should not be in the DM cache.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_matrix.py
+- [[Unrecognised values keep gating ON (fail-closed).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack_mention.py
+- [[Unregister this webhook URL from the BlueBubbles server.          Removes all]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/bluebubbles.py
+- [[Update lightweight session metadata after an interaction.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/session.py
+- [[Update must pass positional arguments correctly without ``self``.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_api_server_jobs.py
+- [[UpdatePromptView]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[Upload a file and return its file ID, or None on failure.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/mattermost.py
+- [[Upload a local file and attach it to a post.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/mattermost.py
+- [[Upload a local file as a document._1]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/matrix.py
+- [[Upload a local file as a document.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/mattermost.py
+- [[Upload a local file to Slack.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/slack.py
+- [[Upload a local image file to Matrix.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/matrix.py
+- [[Upload a local image file.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/mattermost.py
+- [[Upload an audio file as a voice message (MSC3245 native voice).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/matrix.py
+- [[Upload an audio file.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/mattermost.py
+- [[Upload bytes to Matrix and send as a media message.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/matrix.py
+- [[User can override API server toolsets via platform_toolsets in config.yaml.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_api_server_toolset.py
+- [[User in channel but not in allowed list — not mapped.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[User not in any voice channel.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[Uses setsid when available.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_update_command.py
+- [[Valid X-Hub-Signature-256 is accepted.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_webhook_adapter.py
+- [[Valid X-Webhook-Signature (generic HMAC-SHA256 hex) is accepted.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_webhook_adapter.py
+- [[Valid request returns 202 Accepted.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_webhook_adapter.py
+- [[Validate Bearer token from Authorization header.          Returns None if auth i]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/api_server.py
+- [[Validate and extract job_id. Returns (job_id, error_response).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/api_server.py
+- [[Validate webhook signature (GitHub, GitLab, generic HMAC-SHA256).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/webhook.py
+- [[Verifies the prompt JSON structure.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_update_streaming.py
+- [[Verify .env.example has email config.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[Verify background is registered in the CLI command system.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_background_command.py
+- [[Verify queue stores messages correctly in adapter._pending_messages.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_queue_consumption.py
+- [[Verify title appears in help text and known commands.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_title_command.py
+- [[Verify update appears in help text and known commands set.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_update_command.py
+- [[Verify EMAIL is in the Platform enum.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[Verify Feishu webhook signature using timing-safe comparison.          Feishu si]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[Verify IMAP connections are closed even when fetch raises.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[Verify SMTP connections are closed even when send_message raises.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[Verify _apply_env_overrides wires SMS correctly.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_sms.py
+- [[Verify _apply_session_model_override replaces config defaults.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_model_switch_persistence.py
+- [[Verify _download_attachment routes to the correct cache helper.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_bluebubbles.py
+- [[Verify _mentioned_threads is bounded.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack_approval_buttons.py
+- [[Verify base adapter skips TTS when text is empty after markdown strip.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[Verify callback is wired BEFORE join, not after.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[Verify check_email_requirements function.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[Verify cron scheduler recognizes 'sms' as a valid platform.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_sms.py
+- [[Verify cronjob_tools mentions sms in deliver description.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_sms.py
+- [[Verify email config is loaded from environment variables.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[Verify email in channel directory session-based discovery.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[Verify email in cron scheduler platform_map.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[Verify email in gateway setup wizard.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[Verify email is in authorization maps in gatewayrun.py.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[Verify email platform hint is registered.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[Verify email routing in send_message_tool.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[Verify email toolset is registered.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[Verify fallback detection respects intentional model overrides.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_model_switch_persistence.py
+- [[Verify memory is bounded when many messages are sent.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack_approval_buttons.py
+- [[Verify rough token estimation works as expected for hygiene checks.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session_hygiene.py
+- [[Verify send_document gained size check and path-in-error via _send_attachment.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_signal.py
+- [[Verify send_message_tool recognizes 'sms'.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_sms.py
+- [[Verify state is cleaned up even when leave_voice_channel raises.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[Verify that VoiceReceiver buffer access is protected by lock.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[Verify that _fetch_attachment uses the correct RPC parameter name.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_signal.py
+- [[Verify that connect() refuses dangerous configurations.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_api_server_bind_guard.py
+- [[Verify that edit_message() applies mrkdwn formatting before sending.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[Verify that failed platforms are queued during startup.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_platform_reconnect.py
+- [[Verify that hygiene thresholds are always below the model's context     limit —]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session_hygiene.py
+- [[Verify that media_types contains actual MIME types (e.g. 'imagepng')     rather]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_mattermost.py
+- [[Verify that pending messages are consumed after normal completion.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_queue_consumption.py
+- [[Verify that phone numbers with + are URL-encoded in the SSE endpoint.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_signal.py
+- [[Verify that progress messages go to the correct thread.      Issue 2954 For Sl]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[Verify that the app_mention event handler is registered.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[Verify the fix uses build_session_key instead of manual key construction.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack_approval_buttons.py
+- [[Verify the full pipeline MEDIA tag → extract → send_image_filesend_voice.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_signal.py
+- [[Verify the gateway spawns hermes update --gateway.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_update_streaming.py
+- [[Verify the normal (non-internal) path still triggers pairing for unknown users.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_internal_event_bypass_pairing.py
+- [[Verify the user clicking is authorized.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[Verify thread isolation is consistent across all platforms.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session_dm_thread_seeding.py
+- [[Voice input creates synthetic event and calls handle_message.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[Voice input sends transcript message to text channel.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[Voice messages (with MSC3245 field) should be MessageType.VOICE.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_matrix_voice.py
+- [[Voice messages should have a local cached path in media_urls.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_matrix_voice.py
+- [[VoiceReceiver]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[WHATSAPP_ALLOWED_USERS= should act as allow-all wildcard.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_unauthorized_dm_behavior.py
+- [[Wait for the quiet period then dispatch the aggregated text.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/matrix.py
+- [[Wait for the quiet period then dispatch the aggregated text.          Uses a lon]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[Wait for the quiet period then dispatch the aggregated text.          Uses a lon_1]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/telegram.py
+- [[Wait for the quiet period then dispatch the aggregated text.          Uses a lon_2]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/wecom.py
+- [[Wait for the subscribe acknowledgement.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/wecom.py
+- [[Warn threshold (95%) must be below context length.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session_hygiene.py
+- [[Watcher should reconnect a failed platform when connect() succeeds.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_platform_reconnect.py
+- [[Watcher should skip platforms whose next_retry is in the future.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_platform_reconnect.py
+- [[WeCom (Enterprise WeChat) platform adapter.  Uses the WeCom AI Bot WebSocket gat]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/wecom.py
+- [[WeCom AI Bot adapter backed by a persistent WebSocket connection.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/wecom.py
+- [[WeCom does not expose typing indicators in this adapter.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/wecom.py
+- [[Weixin platform adapter.  Connects Hermes Agent to WeChat personal accounts via]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/weixin.py
+- [[WhatsApp adapter.          This implementation uses a simple HTTP bridge pattern]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/whatsapp.py
+- [[WhatsApp platform adapter.  WhatsApp integration is more complex than TelegramD]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/whatsapp.py
+- [[When stop arrives while a real agent is running, it must     1. Call interrupt]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session_race_guard.py
+- [[When stop hard-kills a running agent, any pending messages     queued during th]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session_race_guard.py
+- [[When API returns error, send should return failure.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_mattermost.py
+- [[When DISCORD_AUTO_THREAD=true, a new thread is created and the event routes ther]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_discord_slash_commands.py
+- [[When DISCORD_REACTIONS is unset, reactions should still work (default true).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_discord_reactions.py
+- [[When DISCORD_REACTIONS=false, no reactions should be added.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_discord_reactions.py
+- [[When MATRIX_DEVICE_ID is set, it should be used instead of whoami device_id.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_matrix.py
+- [[When X-Hermes-Session-Id is provided, history comes from SessionDB not request b]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_api_server.py
+- [[When X-Hermes-Session-Id is provided, it's passed to the agent and echoed in the]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_api_server.py
+- [[When _update_prompt_pending is set, the next message writes .update_response.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_update_streaming.py
+- [[When a fatal error is already set, the failed reconnect should NOT create     an]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_network_reconnect.py
+- [[When a flushed session auto-resets, a new session_id is created.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_async_memory_flush.py
+- [[When a message is given, _dispatch_thread_session should be called.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_discord_slash_commands.py
+- [[When a route has skills code-review, the adapter should         call build_sk]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_webhook_integration.py
+- [[When a user is already rate-limited, pairing messages are silently ignored.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_unauthorized_dm_behavior.py
+- [[When adapter.connect() returns False without fatal error, queue for retry.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_platform_reconnect.py
+- [[When agent is in both dicts, the running one wins.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_usage_command.py
+- [[When agent returns tool calls, they appear as function_call items.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_api_server.py
+- [[When agent_ref is not provided (None), the task is still cancelled         on di]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_sse_agent_cancel.py
+- [[When an agent is running, status must be dispatched immediately via     base.ha]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_status_command.py
+- [[When bot is @mentioned in a thread, that thread is tracked.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack_approval_buttons.py
+- [[When bot_uid is None (before auth_test), channel messages pass through.      Thi]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack_mention.py
+- [[When both have same count, SQLite wins (has richer fields like reasoning).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session.py
+- [[When config.yaml doesn't exist, command reports disabled.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_verbose_command.py
+- [[When deliver='github_comment', the adapter invokes         ``gh pr comment`` via]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_webhook_integration.py
+- [[When deliver='telegram', the response is routed to the         Telegram adapter]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_webhook_integration.py
+- [[When done event is never set, playback times out gracefully.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[When enabled, verbose cycles tool_progress mode.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_verbose_command.py
+- [[When input_fn is provided, it's called instead of input().]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_update_streaming.py
+- [[When input_fn returns 'y', stash apply is attempted.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_update_streaming.py
+- [[When mentioned in a channel, the bot mention should be stripped.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[When message_thread_id causes 'thread not found', retry without it.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_thread_fallback.py
+- [[When no adapter is available, the task returns without error.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_background_command.py
+- [[When no agent is running, messages spawn a background task normally.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_command_bypass_active_session.py
+- [[When no platforms are failed, watcher should just idle.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_platform_reconnect.py
+- [[When no specific media attr is set, message_type defaults to DOCUMENT.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_documents.py
+- [[When no thread_id is present, metadata is None.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_webhook_adapter.py
+- [[When provider credentials are missing, an error is sent.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_background_command.py
+- [[When reply_mode is 'off', reply_to should NOT set root_id.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_mattermost.py
+- [[When reply_mode is 'thread', reply_to should become root_id.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_mattermost.py
+- [[When response.write raises ConnectionResetError (client dropped),         the ag]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_sse_agent_cancel.py
+- [[When running under a named profile, v1models advertises the profile name.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_api_server.py
+- [[When start_polling() raises during a network error retry, the adapter must     s]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_network_reconnect.py
+- [[When start_polling() succeeds, _polling_network_error_count should reset to 0.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_network_reconnect.py
+- [[When store=false, the response is NOT stored.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_api_server.py
+- [[When the agent completes successfully, the result is sent.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_background_command.py
+- [[When the agent raises an exception, an error message is sent.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_background_command.py
+- [[When the bot processes a message in a thread, it tracks participation.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_discord_free_response.py
+- [[When the client disconnects, agent.interrupt() must be called         so the age]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_sse_agent_cancel.py
+- [[When the secret is emptyfalsy, the validator is never even called         by th]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_webhook_adapter.py
+- [[When thread_id is empty, metadata should be None (general topic).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_background_process_notifications.py
+- [[When tool_preview_length is 0 (default), allnew mode truncates to 40 chars.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_run_progress_topics.py
+- [[When tool_preview_length is explicitly set (e.g. 120), allnew mode uses that.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_run_progress_topics.py
+- [[When tool_progress is not in config, defaults to 'all' then cycles to verbose.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_verbose_command.py
+- [[When tool_progress_command is false, verbose returns an info message.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_verbose_command.py
+- [[When topic has a skill binding, auto_skill should be set on the event.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_dm_topics.py
+- [[While loop waiting for previous playback has a timeout.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[While the sentinel is set (agent setup in progress), a second     message for th]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session_race_guard.py
+- [[Whisper hallucination is filtered out.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[Wikipedia-style URL with balanced parens is not truncated.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[Wikipedia-style URL with parens survives edit pipeline.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[Wikipedia-style URL with parens survives send pipeline.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[Wire up fake DoH client and system DNS.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_network.py
+- [[Wire up the minimal mocks required to import SlackAdapter.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack_approval_buttons.py
+- [[Wire up the minimal mocks required to import TelegramAdapter.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_approval_buttons.py
+- [[With --gateway, stash restore uses _gateway_prompt instead of input().]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_update_streaming.py
+- [[With no arg and no titled sessions, shows instructions.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_resume_command.py
+- [[With no argument, lists recently titled sessions.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_resume_command.py
+- [[With truncation=auto, history over 100 messages is trimmed.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_api_server.py
+- [[With watch_all=True and no specific filters, all events pass through.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_homeassistant.py
+- [[Without DISCORD_AUTO_THREAD env var, auto-threading is enabled (default true).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_discord_slash_commands.py
+- [[Without ELEVENLABS_API_KEY, display callback still works.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[Without X-Hermes-Session-Id, a new session is created and returned in the header]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_api_server.py
+- [[Without a message, no session dispatch should occur.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_discord_slash_commands.py
+- [[Without a registered callback, the old approval_required path is used.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_approve_deny_commands.py
+- [[Without encryption, missing E2EE deps should not block startup.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_matrix.py
+- [[Without the 1.4x, estimated and actual token paths use the same threshold.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session_hygiene.py
+- [[Without thread context, subject should be 'Re Hermes Agent'.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[Without tool calls, output is just a message.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_api_server.py
+- [[Without truncation=auto, long history is passed as-is.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_api_server.py
+- [[Without watch_domains, watch_entities, or watch_all, events are dropped.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_homeassistant.py
+- [[Without whatsapp section, no reply_prefix is set.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_whatsapp_reply_prefix.py
+- [[Wrap a message in a mock Update.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_documents.py
+- [[Wrap the voice websocket hook to capture SPEAKING events (op 5).          VoiceC]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[Write real streaming SSE from agent's stream_delta_callback queue.          If t]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/api_server.py
+- [[Writes .update_pending.json with correct platform and chat info.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_update_command.py
+- [[Writes .update_prompt.json, reads .update_response, returns answer.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_update_streaming.py
+- [[Wrong X-Gitlab-Token is rejected.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_webhook_adapter.py
+- [[Wrong X-Hub-Signature-256 is rejected.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_webhook_adapter.py
+- [[_BadRequestError]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_anthropic_error_handling.py
+- [[_CapturingAgent_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_reasoning_command.py
+- [[_EventTypeStub]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/matrix.py
+- [[_FakeAdapter]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session_race_guard.py
+- [[_FakeAnthropicClient]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_anthropic_error_handling.py
+- [[_FakeRegistry_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_internal_event_bypass_pairing.py
+- [[_IdempotencyCache]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/api_server.py
+- [[_IncomingHandler]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/dingtalk.py
+- [[_MockContextTypes]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/telegram.py
+- [[_OverloadedError]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_anthropic_error_handling.py
+- [[_PaginationDirectionStub]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/matrix.py
+- [[_PendingAdapter]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_photo_interrupts.py
+- [[_PresenceStateStub]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/matrix.py
+- [[_PromptTooLongError]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_anthropic_error_handling.py
+- [[_RateLimitError]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_anthropic_error_handling.py
+- [[_RoomCreatePresetStub]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/matrix.py
+- [[_ServerError]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_anthropic_error_handling.py
+- [[_StubAdapter_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_command_bypass_active_session.py
+- [[_StubAdapter]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_queue_consumption.py
+- [[_ThreadContextCache]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/slack.py
+- [[_TrustStateStub]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/matrix.py
+- [[_UnauthorizedError_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_anthropic_error_handling.py
+- [[_anthropic_response()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_anthropic_error_handling.py
+- [[_async_call_service sends correct payload and server records it.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/integration/test_ha_integration.py
+- [[_async_get_state returns full entity details.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/integration/test_ha_integration.py
+- [[_async_list_entities returns all entities from the fake server.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/integration/test_ha_integration.py
+- [[_build_runner()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_internal_event_bypass_pairing.py
+- [[_check_e2ee_deps()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/matrix.py
+- [[_check_inbox should fetch and dispatch new messages.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[_clean_discord_id()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/discord.py
+- [[_cleanup_old_screenshots should remove files older than max_age_hours.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_send_image_file.py
+- [[_clear_approval_state()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_approve_deny_commands.py
+- [[_clear_session_env should restore contextvars to their pre-handler values.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session_env.py
+- [[_config_version must be = the highest ENV_VARS_BY_VERSION key.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_whatsapp_reply_prefix.py
+- [[_decode_header_value()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/email.py
+- [[_derive_chat_session_id()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/api_server.py
+- [[_dm_source()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session_dm_thread_seeding.py
+- [[_ensure_discord_mock()_6]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_send_image_file.py
+- [[_ensure_slack_mock()_3]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_media_download_retry.py
+- [[_ensure_slack_mock()_2]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_send_image_file.py
+- [[_ensure_telegram_mock()_3]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_send_image_file.py
+- [[_escape_mdv2()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/telegram.py
+- [[_extract_attachments()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/email.py
+- [[_extract_email_address()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/email.py
+- [[_extract_output_items()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/api_server.py
+- [[_extract_text()_3]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/dingtalk.py
+- [[_extract_text_body()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/email.py
+- [[_fake_build_anthropic_client()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_anthropic_error_handling.py
+- [[_group_source()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session_dm_thread_seeding.py
+- [[_handle_retry_command must return the inner handler response, not None.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_retry_response.py
+- [[_handle_voice_channel_join wires callback before calling join.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[_handle_voice_timeout_cleanup removes voice_mode for chat.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[_inject_fake_telegram()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_thread_fallback.py
+- [[_is_automated_sender()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/email.py
+- [[_is_session_expired should detect expiry from entry alone.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_async_memory_flush.py
+- [[_load_participated_threads()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/matrix.py
+- [[_looks_like_network_error()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/telegram.py
+- [[_looks_like_polling_conflict()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/telegram.py
+- [[_make_adapter()_18]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[_make_adapter()_14]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_sse_agent_cancel.py
+- [[_make_adapter()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_thread_fallback.py
+- [[_make_agent_cls()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_anthropic_error_handling.py
+- [[_make_aiohttp_resp()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_media_download_retry.py
+- [[_make_history()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session_hygiene.py
+- [[_make_http_status_error()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_media_download_retry.py
+- [[_make_large_history_tokens()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session_hygiene.py
+- [[_make_mm_adapter()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_media_download_retry.py
+- [[_make_request()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_sse_agent_cancel.py
+- [[_make_request_fingerprint()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/api_server.py
+- [[_make_runner()_25]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_photo_interrupts.py
+- [[_make_slack_adapter()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_media_download_retry.py
+- [[_make_timeout_error()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_media_download_retry.py
+- [[_markdown_to_html_fallback()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/matrix.py
+- [[_mock_agent()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_session.py
+- [[_normalize does not dedup; TelegramFallbackTransport.__init__ does.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_network.py
+- [[_now()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/session.py
+- [[_on_encrypted_event should buffer undecrypted events for retry.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_matrix.py
+- [[_on_packet must hold lock when writing to buffers.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[_openai_error()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/api_server.py
+- [[_parse_cors_origins()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/api_server.py
+- [[_patch_agent_bootstrap()_2]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_anthropic_error_handling.py
+- [[_prune_seen should remove entries older than _SEEN_TTL.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_mattermost.py
+- [[_refresh_dm_cache should populate _dm_rooms from m.direct data.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_matrix.py
+- [[_resolve_hermes_bin falls back to sys.executable argv when which fails.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_update_command.py
+- [[_resolve_hermes_bin returns None when both strategies fail.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_update_command.py
+- [[_resolve_hermes_bin returns argv parts from shutil.which when available.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_update_command.py
+- [[_resolve_model_name()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/api_server.py
+- [[_run()_2]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_send_image_file.py
+- [[_run_with_agent()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_anthropic_error_handling.py
+- [[_sanitize_link_url()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/matrix.py
+- [[_send_email should use verified STARTTLS when sending.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[_send_reaction should call send_message_event with m.reaction.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_matrix.py
+- [[_send_voice_reply must clean up temp files even on exception.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[_send_voice_reply uses uuid for unique filenames.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[_set_reaction should call bot.set_message_reaction with correct args.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_reactions.py
+- [[_set_reaction should return False when bot is not available.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_reactions.py
+- [[_set_session_env should handle None chat_name and thread_id gracefully.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session_env.py
+- [[_set_session_env should populate contextvars, not os.environ.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session_env.py
+- [[_strip_html()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/email.py
+- [[_strip_mdv2()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/telegram.py
+- [[_sync_loop should call crypto.share_keys() after each sync.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_matrix.py
+- [[_thread_state_path()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/matrix.py
+- [[_voice_timeout_handler calls _on_voice_disconnect with chat_id.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[_watcher_dict_with_notify()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_internal_event_bypass_pairing.py
+- [[_webhook_url property normalises local hosts to 'localhost'.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_bluebubbles.py
+- [[`code` should produce code tags.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_matrix.py
+- [[adapter()_7]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_send_image_file.py
+- [[aiohttp.ClientError on every attempt falls back to send() with URL.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_media_download_retry.py
+- [[all + text input only runner fires (base auto-TTS only for voice).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[all + voice input base auto-TTS handles it, runner skips.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[api_server.py]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/api_server.py
+- [[base.py must check speech_text is non-empty before calling TTS.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[body_limit_middleware()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/api_server.py
+- [[build_session_key()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/session.py
+- [[cache_audio_from_url rejects a redirect to a private IP.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_media_download_retry.py
+- [[cache_image_from_url  cache_audio_from_url must reject redirects     that land]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_media_download_retry.py
+- [[cache_image_from_url rejects a redirect to a private IP.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_media_download_retry.py
+- [[channel_type 'D' should map to 'dm'.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_mattermost.py
+- [[chat_id as string in config should match integer chat.id via str() coercion.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_dm_topics.py
+- [[chat_topic should survive to_dictfrom_dict roundtrip.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session.py
+- [[check_all_command_guards blocks until resolve_gateway_approval is called.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_approve_deny_commands.py
+- [[check_all_command_guards returns BLOCKED on timeout.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_approve_deny_commands.py
+- [[check_all_command_guards returns BLOCKED when denied.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_approve_deny_commands.py
+- [[check_api_server_requirements()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/api_server.py
+- [[check_dingtalk_requirements()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/dingtalk.py
+- [[check_email_requirements()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/email.py
+- [[check_matrix_requirements()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/matrix.py
+- [[check_mattermost_requirements()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/mattermost.py
+- [[check_silence must hold lock while iterating buffers.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[check_slack_requirements()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/slack.py
+- [[check_telegram_requirements()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/telegram.py
+- [[connect() must refuse to start when E2EE is requested but deps are missing.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_matrix.py
+- [[connect() returns False when the server rejects auth.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/integration/test_ha_integration.py
+- [[connect() should call whoami, set user_iddevice_id, set up crypto.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_matrix.py
+- [[connect() should register message + assistant lifecycle handlers.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[connect() starts the HTTP listener and marks adapter as connected.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_webhook_adapter.py
+- [[cors_middleware()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/api_server.py
+- [[create_room should call client.create_room() returning RoomID string.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_matrix.py
+- [[dingtalk-stream ChatbotHandler that forwards messages to the adapter.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/dingtalk.py
+- [[dingtalk.py]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/dingtalk.py
+- [[disconnect() cancels listener and closes WebSocket.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/integration/test_ha_integration.py
+- [[disconnect() should cancel the polling task.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[disconnect() should close client.api.session.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_matrix.py
+- [[disconnect() should handle None client gracefully.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_matrix.py
+- [[disconnect() should not raise if session close fails.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_matrix.py
+- [[disconnect() stops the server and marks adapter disconnected.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_webhook_adapter.py
+- [[discord.auto_thread in config.yaml should be bridged to DISCORD_AUTO_THREAD env]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_discord_slash_commands.py
+- [[edit_message converts bold to Slack bold.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[edit_message converts markdown links to Slack format.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[edit_message escapes &   in plain text.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[edit_message preserves blockquote  markers.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[edit_message returns failure when adapter is not connected.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[email.py]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/email.py
+- [[find_library must be the primary lookup strategy.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_discord_opus.py
+- [[from_dict should handle numeric chat_id (common from Telegram).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session.py
+- [[gateway()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_retry_response.py
+- [[gateway.platforms.matrix must be importable even when mautrix is         not ins]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_matrix.py
+- [[gatewayconfig.py bridges discord.ignored_channels to env var.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_discord_channel_controls.py
+- [[gatewayconfig.py bridges discord.no_thread_channels to env var.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_discord_channel_controls.py
+- [[gatewayconfig.py bridges telegram.reactions to TELEGRAM_REACTIONS env var.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_reactions.py
+- [[gatewayplatformsapi_server.py — _write_sse_chat_completion()]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_sse_agent_cancel.py
+- [[get_chat_info should return email address as chat info.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[get_or_create_session should NOT call a sync flush callback.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_async_memory_flush.py
+- [[get_pending_message returns the event only with session_key.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_interrupt_key_match.py
+- [[get_session_env returns default when neither contextvar nor env is set.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session_env.py
+- [[get_session_env should fall back to os.environ when contextvar is unset.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session_env.py
+- [[handle_message stores pending messages under session_key, not chat_id.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_interrupt_key_match.py
+- [[has_any_sessions should use database session_count, not len(_entries).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session.py
+- [[has_pending_interrupt returns True only when queried with session_key.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_interrupt_key_match.py
+- [[idle_store()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_async_memory_flush.py
+- [[invite_user should call client.invite_user().]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_matrix.py
+- [[isinstance(ch, discord.Thread) → True.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_discord_slash_commands.py
+- [[last_prompt_tokens should survive serializationdeserialization.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session.py
+- [[m.in_reply_to without m.thread should not set thread_id.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_matrix.py
+- [[m.relates_to with rel_type=m.thread should extract the event_id.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_matrix.py
+- [[m.replace relation should not set thread_id.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_matrix.py
+- [[matrix.py]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/matrix.py
+- [[mattermost.py]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/mattermost.py
+- [[memory_flushed=True must survive a saveload cycle (simulates restart).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_async_memory_flush.py
+- [[message_thread_id from deliver_extra is mapped to thread_id in metadata.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_webhook_adapter.py
+- [[metadata thread_id is forwarded as message_thread_id (required for Telegram foru]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_send_image_file.py
+- [[metadata thread_id is forwarded as message_thread_id (required for Telegram foru_1]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_documents.py
+- [[metadata thread_id is forwarded as message_thread_id (required for Telegram foru_2]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_documents.py
+- [[mxc from a different server should still use our homeserver.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_matrix.py
+- [[mxcservermedia_id should become an authenticated HTTP URL.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_matrix.py
+- [[no_reset_store()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_async_memory_flush.py
+- [[no_thread_channels is a no-op when auto_thread is globally disabled.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_discord_channel_controls.py
+- [[on_processing_complete should skip redaction if no eyes reaction was tracked.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_matrix.py
+- [[on_processing_start should send eyes reaction.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_matrix.py
+- [[on_session_finalize must fire before on_session_reset.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session_boundary_hooks.py
+- [[play_in_voice_channel must time out instead of blocking forever.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[play_in_voice_channel must use asyncio.get_running_loop().]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[play_tts call is wrapped in tryfinally with os.remove.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[play_tts calls play_in_voice_channel when bot is in VC.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[play_tts doesn't match if chat_id is for a different channel.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[play_tts sends as file attachment when bot is not in VC.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[posted' events should extract message from double-encoded post JSON.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_mattermost.py
+- [[rAlready-escaped backslashes should not be quadruple-escaped.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_format.py
+- [[rBackslashes in fenced code blocks must be escaped for MarkdownV2.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_format.py
+- [[rBackslashes in inline code must be escaped for MarkdownV2.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_format.py
+- [[rBackticks inside fenced code blocks must be escaped for MarkdownV2.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_format.py
+- [[rItalic regex ``(+)`` matched across newlines, corrupting content.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_format.py
+- [[redact_message should call client.redact().]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_matrix.py
+- [[reply_to parameter is forwarded as reply_to_message_id.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_documents.py
+- [[resolve_command must recognize stop so the safety net can         discard it.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_command_bypass_active_session.py
+- [[resolve_gateway_approval signals the entry's event.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_approve_deny_commands.py
+- [[resolve_gateway_approval with resolve_all=True signals all entries.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_approve_deny_commands.py
+- [[resolve_gateway_approval without resolve_all resolves oldest first.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_approve_deny_commands.py
+- [[rewrite_transcript must not drop reasoning fields from SQLite.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session.py
+- [[security_headers_middleware()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/api_server.py
+- [[send() must NOT pop delivery_info.          Interim status messages (fallback no]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_webhook_adapter.py
+- [[send() must use REST API, not the WS connection (race condition fix).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_homeassistant.py
+- [[send() returns failure when token is wrong.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/integration/test_ha_integration.py
+- [[send() should POST to apiv4posts with channel_id and message.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_mattermost.py
+- [[send() should retry with crypto.share_keys() on E2EE errors.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_matrix.py
+- [[send() should use SMTP to deliver email.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[send() uses REST API (not WebSocket) to avoid race conditions.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_homeassistant.py
+- [[send_document error message should include the file path.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_signal.py
+- [[send_document should now reject files over 100MB (was previously missing).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_signal.py
+- [[send_document should send email with file attachment.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[send_document should upload a native Discord attachment.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_send_image_file.py
+- [[send_emote should call send_message_event with m.emote.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_matrix.py
+- [[send_image should download the URL, upload via apiv4files, then post.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_mattermost.py
+- [[send_image should include image URL in email body.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[send_image should reject redirects that land on privateinternal hosts.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_slack.py
+- [[send_image_file should call bot.send_photo with the opened file.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_send_image_file.py
+- [[send_image_file should call files_upload_v2 with the local path.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_send_image_file.py
+- [[send_image_file should create discord.File and send to channel.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_send_image_file.py
+- [[send_image_file should fail gracefully for nonexistent files.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_signal.py
+- [[send_image_file should reject files over 100MB.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_signal.py
+- [[send_image_file should return error for nonexistent file.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_send_image_file.py
+- [[send_image_file should return error when RPC returns None.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_signal.py
+- [[send_image_file should return error when bot is None.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_send_image_file.py
+- [[send_image_file should route group chats via groupId.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_signal.py
+- [[send_image_file should send image as attachment via signal-cli RPC.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_signal.py
+- [[send_notice should call send_message_event with m.notice.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_matrix.py
+- [[send_read_receipt should call client.set_read_markers.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_matrix.py
+- [[send_typing should do nothing for email.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[send_video should fail for nonexistent video.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_signal.py
+- [[send_video should reject files over 100MB.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_signal.py
+- [[send_video should return error when RPC returns None.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_signal.py
+- [[send_video should send video as attachment via signal-cli RPC.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_signal.py
+- [[send_video should upload a native Discord attachment.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_send_image_file.py
+- [[send_voice should fail for nonexistent audio.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_signal.py
+- [[send_voice should include org.matrix.msc3245.voice in message content.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_matrix_voice.py
+- [[send_voice should reject files over 100MB.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_signal.py
+- [[send_voice should return error when RPC returns None.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_signal.py
+- [[send_voice should route group chats correctly.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_signal.py
+- [[send_voice should send audio as attachment via signal-cli RPC.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_signal.py
+- [[slack.py]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/slack.py
+- [[stop() acquires _lock before clearing buffers.          Verify by holding the lo]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[stop() during _on_packet should not deadlock.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[stop() must acquire _lock before clearing buffersstate.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[store()_2]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session_dm_thread_seeding.py
+- [[store()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session.py
+- [[store_with_db()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session.py
+- [[store_with_mock_db()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session.py
+- [[stream=true returns SSE format with the full response.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_api_server.py
+- [[stream_delta_callback(None) mid-stream (tool calls) must NOT kill the SSE stream]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_api_server.py
+- [[telegram.py]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/telegram.py
+- [[test_400_bad_request_is_non_retryable()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_anthropic_error_handling.py
+- [[test_401_credential_refresh_recovers()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_anthropic_error_handling.py
+- [[test_401_refresh_fails_is_non_retryable()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_anthropic_error_handling.py
+- [[test_429_exhausts_all_retries_before_raising()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_anthropic_error_handling.py
+- [[test_429_rate_limit_is_retried_and_recovers()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_anthropic_error_handling.py
+- [[test_500_server_error_is_retried_and_recovers()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_anthropic_error_handling.py
+- [[test_529_overloaded_is_retried_and_recovers()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_anthropic_error_handling.py
+- [[test_anthropic_error_handling.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_anthropic_error_handling.py
+- [[test_async_memory_flush.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_async_memory_flush.py
+- [[test_clear_session_env_restores_previous_state()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session_env.py
+- [[test_config.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_config.py
+- [[test_discord_opus.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_discord_opus.py
+- [[test_document_attachment()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[test_email.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[test_email_config_loaded_from_env()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[test_email_home_channel_loaded()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[test_email_in_connected_platforms()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[test_email_not_loaded_without_env()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[test_get_session_env_default_when_nothing_set()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session_env.py
+- [[test_get_session_env_falls_back_to_os_environ()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session_env.py
+- [[test_handle_message_does_not_priority_interrupt_photo_followup()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_photo_interrupts.py
+- [[test_image_attachment()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[test_imap_logout_called_on_early_return()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[test_imap_logout_called_on_uid_fetch_failure()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[test_internal_event_bypass_pairing.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_internal_event_bypass_pairing.py
+- [[test_internal_event_bypasses_authorization()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_internal_event_bypass_pairing.py
+- [[test_internal_event_does_not_trigger_pairing()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_internal_event_bypass_pairing.py
+- [[test_media_download_retry.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_media_download_retry.py
+- [[test_non_internal_event_without_user_triggers_pairing()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_internal_event_bypass_pairing.py
+- [[test_notify_on_complete_sets_internal_flag()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_internal_event_bypass_pairing.py
+- [[test_platform_base.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_platform_base.py
+- [[test_prompt_too_long_triggers_compression()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_anthropic_error_handling.py
+- [[test_queue_consumption.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_queue_consumption.py
+- [[test_requirements_empty_env()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[test_requirements_met()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[test_requirements_not_met()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[test_retry_no_previous_message()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_retry_response.py
+- [[test_retry_response.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_retry_response.py
+- [[test_retry_returns_response_not_none()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_retry_response.py
+- [[test_send_does_not_retry_timeout()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_thread_fallback.py
+- [[test_send_email_tool_failure()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[test_send_email_tool_not_configured()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[test_send_email_tool_success()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[test_send_image_file.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_send_image_file.py
+- [[test_send_raises_on_other_bad_request()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_thread_fallback.py
+- [[test_send_retries_network_errors_normally()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_thread_fallback.py
+- [[test_send_retries_retry_after_errors()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_thread_fallback.py
+- [[test_send_retries_without_thread_on_thread_not_found()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_thread_fallback.py
+- [[test_send_without_thread_id_unaffected()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_thread_fallback.py
+- [[test_session.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_session.py
+- [[test_session_dm_thread_seeding.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session_dm_thread_seeding.py
+- [[test_session_env.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session_env.py
+- [[test_session_hygiene.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session_hygiene.py
+- [[test_session_hygiene_messages_stay_in_originating_topic()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session_hygiene.py
+- [[test_set_session_env_handles_missing_optional_fields()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session_env.py
+- [[test_set_session_env_sets_contextvars()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session_env.py
+- [[test_sms.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_sms.py
+- [[test_smtp_close_called_when_quit_also_fails()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[test_smtp_quit_called_on_send_message_failure()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_email.py
+- [[test_sse_agent_cancel.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_sse_agent_cancel.py
+- [[test_telegram_photo_interrupts.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_photo_interrupts.py
+- [[test_telegram_thread_fallback.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_thread_fallback.py
+- [[test_thread_fallback_only_fires_once()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_telegram_thread_fallback.py
+- [[test_thread_starts_empty_across_platforms()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session_dm_thread_seeding.py
+- [[test_whatsapp_reply_prefix.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_whatsapp_reply_prefix.py
+- [[thread_id from deliver_extra is passed as metadata to adapter.send().]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_webhook_adapter.py
+- [[thread_id from watcher dict is forwarded as metadata to adapter.send().]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_background_process_notifications.py
+- [[thread_sessions_per_user=True restores per-user isolation in threads.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session.py
+- [[to_dictfrom_dict must preserve memory_flushed.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_async_memory_flush.py
+- [[tool_progress_callback fires → progress appears as custom SSE event, not in delt]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_api_server.py
+- [[tts_done_event is set even when an exception occurs.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[unregister_gateway_notify signals all waiting entries to prevent hangs.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_approve_deny_commands.py
+- [[update_session should store the actual prompt token count.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session.py
+- [[update_session with default (None) should not change last_prompt_tokens.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session.py
+- [[update_session with last_prompt_tokens=0 should reset the field.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_session.py
+- [[voice_only + text input neither fires.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[voice_only + voice input base auto-TTS handles it, runner skips.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_voice_command.py
+- [[whatsapp section present but without reply_prefix key.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_whatsapp_reply_prefix.py
+- [[whatsapp.reply_prefix in config.yaml sets PlatformConfig.extra.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_whatsapp_reply_prefix.py
+- [[{__raw__} can be mixed with regular template variables.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_webhook_adapter.py
+- [[{__raw__} in a template dumps the entire payload as JSON.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_webhook_adapter.py
+- [[{__raw__} output is truncated at 4000 characters for large payloads.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_webhook_adapter.py
+- [[{nonexistent} is left as-is when key doesn't exist in payload.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_webhook_adapter.py
+
+## Live Query (requires Dataview plugin)
+
+```dataview
+TABLE source_file, type FROM #community/Community_0
+SORT file.name ASC
+```
+
+## Connections to other communities
+- 2637 edges to [[_COMMUNITY_Community 1]]
+- 176 edges to [[_COMMUNITY_Community 12]]
+- 134 edges to [[_COMMUNITY_Community 26]]
+- 77 edges to [[_COMMUNITY_Community 43]]
+- 55 edges to [[_COMMUNITY_Community 36]]
+- 50 edges to [[_COMMUNITY_Community 4]]
+- 47 edges to [[_COMMUNITY_Community 59]]
+- 45 edges to [[_COMMUNITY_Community 95]]
+- 42 edges to [[_COMMUNITY_Community 147]]
+- 41 edges to [[_COMMUNITY_Community 3]]
+- 40 edges to [[_COMMUNITY_Community 47]]
+- 39 edges to [[_COMMUNITY_Community 78]]
+- 38 edges to [[_COMMUNITY_Community 105]]
+- 36 edges to [[_COMMUNITY_Community 89]]
+- 34 edges to [[_COMMUNITY_Community 63]]
+- 33 edges to [[_COMMUNITY_Community 56]]
+- 31 edges to [[_COMMUNITY_Community 106]]
+- 31 edges to [[_COMMUNITY_Community 64]]
+- 30 edges to [[_COMMUNITY_Community 2]]
+- 30 edges to [[_COMMUNITY_Community 169]]
+- 27 edges to [[_COMMUNITY_Community 128]]
+- 27 edges to [[_COMMUNITY_Community 197]]
+- 26 edges to [[_COMMUNITY_Community 98]]
+- 24 edges to [[_COMMUNITY_Community 54]]
+- 23 edges to [[_COMMUNITY_Community 153]]
+- 22 edges to [[_COMMUNITY_Community 185]]
+- 22 edges to [[_COMMUNITY_Community 215]]
+- 22 edges to [[_COMMUNITY_Community 84]]
+- 21 edges to [[_COMMUNITY_Community 85]]
+- 21 edges to [[_COMMUNITY_Community 250]]
+- 20 edges to [[_COMMUNITY_Community 217]]
+- 19 edges to [[_COMMUNITY_Community 235]]
+- 19 edges to [[_COMMUNITY_Community 298]]
+- 19 edges to [[_COMMUNITY_Community 60]]
+- 18 edges to [[_COMMUNITY_Community 15]]
+- 18 edges to [[_COMMUNITY_Community 194]]
+- 18 edges to [[_COMMUNITY_Community 114]]
+- 17 edges to [[_COMMUNITY_Community 195]]
+- 16 edges to [[_COMMUNITY_Community 17]]
+- 16 edges to [[_COMMUNITY_Community 13]]
+- 16 edges to [[_COMMUNITY_Community 181]]
+- 16 edges to [[_COMMUNITY_Community 272]]
+- 15 edges to [[_COMMUNITY_Community 223]]
+- 15 edges to [[_COMMUNITY_Community 260]]
+- 15 edges to [[_COMMUNITY_Community 236]]
+- 14 edges to [[_COMMUNITY_Community 180]]
+- 14 edges to [[_COMMUNITY_Community 244]]
+- 13 edges to [[_COMMUNITY_Community 126]]
+- 12 edges to [[_COMMUNITY_Community 328]]
+- 12 edges to [[_COMMUNITY_Community 313]]
+- 12 edges to [[_COMMUNITY_Community 139]]
+- 11 edges to [[_COMMUNITY_Community 286]]
+- 11 edges to [[_COMMUNITY_Community 287]]
+- 11 edges to [[_COMMUNITY_Community 271]]
+- 11 edges to [[_COMMUNITY_Community 231]]
+- 10 edges to [[_COMMUNITY_Community 280]]
+- 9 edges to [[_COMMUNITY_Community 20]]
+- 9 edges to [[_COMMUNITY_Community 242]]
+- 9 edges to [[_COMMUNITY_Community 262]]
+- 9 edges to [[_COMMUNITY_Community 273]]
+- 9 edges to [[_COMMUNITY_Community 340]]
+- 9 edges to [[_COMMUNITY_Community 203]]
+- 9 edges to [[_COMMUNITY_Community 22]]
+- 8 edges to [[_COMMUNITY_Community 321]]
+- 8 edges to [[_COMMUNITY_Community 349]]
+- 8 edges to [[_COMMUNITY_Community 350]]
+- 8 edges to [[_COMMUNITY_Community 381]]
+- 7 edges to [[_COMMUNITY_Community 5]]
+- 7 edges to [[_COMMUNITY_Community 312]]
+- 7 edges to [[_COMMUNITY_Community 351]]
+- 7 edges to [[_COMMUNITY_Community 353]]
+- 6 edges to [[_COMMUNITY_Community 24]]
+- 6 edges to [[_COMMUNITY_Community 14]]
+- 6 edges to [[_COMMUNITY_Community 261]]
+- 6 edges to [[_COMMUNITY_Community 337]]
+- 6 edges to [[_COMMUNITY_Community 243]]
+- 6 edges to [[_COMMUNITY_Community 288]]
+- 6 edges to [[_COMMUNITY_Community 187]]
+- 6 edges to [[_COMMUNITY_Community 379]]
+- 5 edges to [[_COMMUNITY_Community 179]]
+- 5 edges to [[_COMMUNITY_Community 297]]
+- 5 edges to [[_COMMUNITY_Community 314]]
+- 5 edges to [[_COMMUNITY_Community 315]]
+- 5 edges to [[_COMMUNITY_Community 378]]
+- 5 edges to [[_COMMUNITY_Community 316]]
+- 4 edges to [[_COMMUNITY_Community 393]]
+- 4 edges to [[_COMMUNITY_Community 374]]
+- 4 edges to [[_COMMUNITY_Community 92]]
+- 4 edges to [[_COMMUNITY_Community 329]]
+- 4 edges to [[_COMMUNITY_Community 331]]
+- 3 edges to [[_COMMUNITY_Community 9]]
+- 3 edges to [[_COMMUNITY_Community 362]]
+- 3 edges to [[_COMMUNITY_Community 376]]
+- 3 edges to [[_COMMUNITY_Community 338]]
+- 3 edges to [[_COMMUNITY_Community 292]]
+- 2 edges to [[_COMMUNITY_Community 405]]
+- 2 edges to [[_COMMUNITY_Community 339]]
+- 2 edges to [[_COMMUNITY_Community 380]]
+- 1 edge to [[_COMMUNITY_Community 29]]
+- 1 edge to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 451]]
+- 1 edge to [[_COMMUNITY_Community 432]]
+- 1 edge to [[_COMMUNITY_Community 452]]
+- 1 edge to [[_COMMUNITY_Community 433]]
+- 1 edge to [[_COMMUNITY_Community 418]]
+- 1 edge to [[_COMMUNITY_Community 402]]
+- 1 edge to [[_COMMUNITY_Community 372]]
+- 1 edge to [[_COMMUNITY_Community 221]]
+- 1 edge to [[_COMMUNITY_Community 323]]
+- 1 edge to [[_COMMUNITY_Community 390]]
+- 1 edge to [[_COMMUNITY_Community 422]]
+- 1 edge to [[_COMMUNITY_Community 423]]
+- 1 edge to [[_COMMUNITY_Community 394]]
+- 1 edge to [[_COMMUNITY_Community 456]]
+- 1 edge to [[_COMMUNITY_Community 437]]
+
+## Top bridge nodes
+- [[PlatformConfig]] - degree 2281, connects to 46 communities
+- [[Platform]] - degree 2644, connects to 43 communities
+- [[GatewayConfig]] - degree 921, connects to 22 communities
+- [[BasePlatformAdapter_1]] - degree 1138, connects to 20 communities
+- [[MessageEvent]] - degree 1498, connects to 17 communities

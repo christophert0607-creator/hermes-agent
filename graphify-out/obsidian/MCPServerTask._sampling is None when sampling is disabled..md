@@ -1,0 +1,20 @@
+---
+source_file: "/home/tsukii0607/.hermes/hermes-agent/tests/tools/test_mcp_tool.py"
+type: "rationale"
+community: "Community 7"
+location: "L2375"
+tags:
+  - graphify/rationale
+  - graphify/INFERRED
+  - community/Community_7
+---
+
+# MCPServerTask._sampling is None when sampling is disabled.
+
+## Connections
+- [[.test_sampling_handler_none_when_disabled()]] - `rationale_for` [EXTRACTED]
+- [[MCPServerTask]] - `uses` [INFERRED]
+- [[SamplingHandler]] - `uses` [INFERRED]
+- [[ToolRegistry]] - `uses` [INFERRED]
+
+#graphify/rationale #graphify/INFERRED #community/Community_7

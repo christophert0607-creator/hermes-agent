@@ -1,0 +1,1784 @@
+---
+type: community
+cohesion: 0.00
+members: 1732
+---
+
+# Community 2
+
+**Cohesion:** 0.00 - loosely connected
+**Members:** 1732 nodes
+
+## Members
+- [[NOTE Plugin context from pre_llm_call hooks is injected into the]] - rationale - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[NOTE _turns_since_memory and _iters_since_skill are NOT reset here.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[TODO Nous Portal will add transparent proxy support — re-enable]] - rationale - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[.__enter__()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/display.py
+- [[.__exit__()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/display.py
+- [[.__getattr__()]] - code - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[.__init__()_193]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/checkpoint_manager.py
+- [[.__init__()_17]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/context_compressor.py
+- [[.__init__()_34]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/copilot_acp_client.py
+- [[.__init__()_35]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/copilot_acp_client.py
+- [[.__init__()_36]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/copilot_acp_client.py
+- [[.__init__()_21]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/display.py
+- [[.__init__()_16]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/memory_manager.py
+- [[.__init__()_210]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/memory_tool.py
+- [[.__init__()_4]] - code - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[.__init__()_3]] - code - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[.__init__()_2]] - code - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[.__init__()_20]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/subdirectory_hints.py
+- [[.__init__()_126]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_new_session.py
+- [[.__init__()_125]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_new_session.py
+- [[.__init__()_63]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[.__init__()_117]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_read_loop_detection.py
+- [[.__init__()_118]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_read_loop_detection.py
+- [[.__init__()_209]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/todo_tool.py
+- [[._add_path_candidate()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/subdirectory_hints.py
+- [[._align_boundary_backward()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/context_compressor.py
+- [[._align_boundary_forward()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/context_compressor.py
+- [[._animate()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/display.py
+- [[._anthropic_messages_create()]] - code - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[._anthropic_preserve_dots()]] - code - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[._apply_client_headers_for_base_url()]] - code - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[._apply_persist_user_message_override()]] - code - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[._build()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/test_ctx_halving_fix.py
+- [[._build_api_kwargs()]] - code - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[._build_assistant_message()]] - code - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[._build_system_prompt()]] - code - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[._capture_rate_limits()]] - code - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[._char_count()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/memory_tool.py
+- [[._char_limit()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/memory_tool.py
+- [[._chat_messages_to_responses_input()]] - code - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[._clean_error_message()]] - code - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[._cleanup_dead_connections()]] - code - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[._cleanup_task_resources()]] - code - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[._client_log_context()]] - code - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[._close_openai_client()]] - code - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[._close_request_openai_client()]] - code - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[._compress_context()]] - code - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[._compute_summary_budget()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/context_compressor.py
+- [[._convert_to_trajectory_format()]] - code - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[._create_chat_completion()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/copilot_acp_client.py
+- [[._create_openai_client()]] - code - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[._create_request_openai_client()]] - code - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[._derive_responses_function_call_id()]] - code - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[._describe_image_for_anthropic_fallback()]] - code - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[._dump_api_request_debug()]] - code - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[._emit_context_pressure()]] - code - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[._emit_status()]] - code - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[._ensure_primary_openai_client()]] - code - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[._entries_for()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/memory_tool.py
+- [[._execute_tool_calls()]] - code - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[._execute_tool_calls_concurrent()]] - code - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[._execute_tool_calls_sequential()]] - code - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[._extract_directories()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/subdirectory_hints.py
+- [[._extract_paths_from_command()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/subdirectory_hints.py
+- [[._extract_reasoning()]] - code - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[._extract_responses_message_text()]] - code - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[._extract_responses_reasoning_text()]] - code - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[._find_tail_cut_by_tokens()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/context_compressor.py
+- [[._fire_reasoning_delta()]] - code - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[._fire_stream_delta()]] - code - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[._fire_tool_gen_started()]] - code - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[._flush_messages_to_session_db()]] - code - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[._format_tools_for_system_message()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[._generate_summary()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/context_compressor.py
+- [[._get_budget_warning()]] - code - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[._get_messages_up_to_last_assistant()]] - code - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[._github_models_reasoning_extra_body()]] - code - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[._handle_max_iterations()]] - code - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[._handle_server_message()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/copilot_acp_client.py
+- [[._has_content_after_think_block()]] - code - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[._has_stream_consumers()]] - code - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[._hydrate_todo_store()]] - code - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[._interruptible_api_call()]] - code - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[._interruptible_streaming_api_call()]] - code - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[._invalidate_system_prompt()]] - code - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[._invoke_tool()]] - code - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[._is_direct_openai_url()]] - code - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[._is_openrouter_url()]] - code - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[._is_patch_stdout_proxy()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/display.py
+- [[._is_qwen_portal()]] - code - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[._is_valid_subdir()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/subdirectory_hints.py
+- [[._load_hints_for_directory()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/subdirectory_hints.py
+- [[._looks_like_codex_intermediate_ack()]] - code - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[._make_agent()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/test_ctx_halving_fix.py
+- [[._make_agent()_2]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[._make_agent_with_compressor()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/test_ctx_halving_fix.py
+- [[._make_codex_response()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[._make_messages()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_context_compressor.py
+- [[._max_tokens_param()]] - code - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[._normalize_codex_response()]] - code - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[._openai_client_lock()]] - code - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[._parse()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/test_ctx_halving_fix.py
+- [[._persist_session()]] - code - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[._preflight_codex_api_kwargs()]] - code - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[._prepare_anthropic_messages_for_api()]] - code - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[._preprocess_anthropic_content()]] - code - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[._prune()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/checkpoint_manager.py
+- [[._prune_old_tool_results()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/context_compressor.py
+- [[._qwen_prepare_chat_messages_inplace()]] - code - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[._recover_with_credential_pool()]] - code - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[._reload_target()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/memory_tool.py
+- [[._render_block()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/memory_tool.py
+- [[._repair_tool_call()]] - code - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[._replace_primary_openai_client()]] - code - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[._responses_tools()]] - code - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[._restore_primary_runtime()]] - code - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[._run_codex_create_stream_fallback()]] - code - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[._run_codex_stream()]] - code - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[._run_prompt()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/copilot_acp_client.py
+- [[._safe_print()]] - code - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[._sanitize_tool_pairs()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/context_compressor.py
+- [[._save_session_log()]] - code - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[._save_trajectory()]] - code - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[._serialize_for_summary()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/context_compressor.py
+- [[._set_entries()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/memory_tool.py
+- [[._setup_agent()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[._setup_agent()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[._should_emit_quiet_tool_messages()]] - code - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[._should_sanitize_tool_calls()]] - code - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[._should_start_quiet_spinner()]] - code - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[._simulate_thinking_callback()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_subagent_progress.py
+- [[._spawn_background_review()]] - code - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[._strip_think_blocks()]] - code - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[._success_response()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/memory_tool.py
+- [[._supports_reasoning_extra_body()]] - code - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[._swap_credential()]] - code - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[._take()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/checkpoint_manager.py
+- [[._touch_activity()]] - code - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[._try_activate_fallback()]] - code - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[._try_recover_primary_transport()]] - code - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[._try_refresh_anthropic_client_credentials()]] - code - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[._try_refresh_codex_client_credentials()]] - code - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[._try_refresh_nous_client_credentials()]] - code - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[._usage_summary_for_api_request_hook()]] - code - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[._vprint()]] - code - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[._write()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/display.py
+- [[.add()_3]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/memory_tool.py
+- [[.add_provider()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/memory_manager.py
+- [[.build_system_prompt()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/memory_manager.py
+- [[.chat()]] - code - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[.check_tool_call()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/subdirectory_hints.py
+- [[.clear_interrupt()]] - code - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[.close()_4]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/copilot_acp_client.py
+- [[.close()]] - code - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[.compress()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/context_compressor.py
+- [[.consume()]] - code - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[.create()_4]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/copilot_acp_client.py
+- [[.diff()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/checkpoint_manager.py
+- [[.ensure_checkpoint()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/checkpoint_manager.py
+- [[.fileno()]] - code - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[.flush()]] - code - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[.flush_memories()]] - code - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[.format_for_injection()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/todo_tool.py
+- [[.format_for_system_prompt()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/memory_tool.py
+- [[.get_activity_summary()]] - code - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[.get_all_tool_names()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/memory_manager.py
+- [[.get_all_tool_schemas()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/memory_manager.py
+- [[.get_provider()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/memory_manager.py
+- [[.get_rate_limit_state()]] - code - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[.get_working_dir_for_path()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/checkpoint_manager.py
+- [[.handle_tool_call()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/memory_manager.py
+- [[.has_items()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/todo_tool.py
+- [[.has_tool()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/memory_manager.py
+- [[.initialize_all()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/memory_manager.py
+- [[.interrupt()]] - code - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[.isatty()]] - code - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[.list_checkpoints()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/checkpoint_manager.py
+- [[.load_from_disk()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/memory_tool.py
+- [[.new_turn()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/checkpoint_manager.py
+- [[.on_delegation()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/memory_manager.py
+- [[.on_memory_write()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/memory_manager.py
+- [[.on_pre_compress()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/memory_manager.py
+- [[.on_session_end()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/memory_manager.py
+- [[.on_session_reset()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/context_compressor.py
+- [[.on_turn_start()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/memory_manager.py
+- [[.prefetch_all()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/memory_manager.py
+- [[.print_above()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/display.py
+- [[.queue_prefetch_all()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/memory_manager.py
+- [[.read()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/todo_tool.py
+- [[.refund()]] - code - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[.remove()_2]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/memory_tool.py
+- [[.replace()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/memory_tool.py
+- [[.reset_session_state()]] - code - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[.reset_session_state()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_new_session.py
+- [[.resolve_session_name()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/client.py
+- [[.restore()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/checkpoint_manager.py
+- [[.run_conversation()]] - code - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[.save_to_disk()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/memory_tool.py
+- [[.setUp()_18]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_interrupt_subagent.py
+- [[.setUp()_10]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_read_loop_detection.py
+- [[.setUp()_8]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_read_loop_detection.py
+- [[.setUp()_9]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_read_loop_detection.py
+- [[.setUp()_7]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_read_loop_detection.py
+- [[.setUp()_11]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_read_loop_detection.py
+- [[.setUp()_3]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_real_interrupt_subagent.py
+- [[.should_compress()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/context_compressor.py
+- [[.shutdown_all()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/memory_manager.py
+- [[.shutdown_memory_provider()]] - code - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[.start()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/display.py
+- [[.stop()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/display.py
+- [[.switch_model()]] - code - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[.sync_all()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/memory_manager.py
+- [[.tearDown()_17]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_interrupt_subagent.py
+- [[.tearDown()_10]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_read_loop_detection.py
+- [[.tearDown()_8]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_read_loop_detection.py
+- [[.tearDown()_9]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_read_loop_detection.py
+- [[.tearDown()_7]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_read_loop_detection.py
+- [[.tearDown()_11]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_read_loop_detection.py
+- [[.tearDown()_3]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_real_interrupt_subagent.py
+- [[.test_200_with_error_body()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[.test_400_context_length()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[.test_400_descriptive_format_error()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[.test_400_flat_body_descriptive_not_context_overflow()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[.test_400_flat_body_generic_large_session_still_context_overflow()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[.test_400_generic_large_session()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[.test_400_generic_small_session_is_format_error()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[.test_400_prompt_too_long()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[.test_400_too_many_tokens()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[.test_400_with_billing_text()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[.test_400_with_rate_limit_text()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[.test_401_classified_as_auth()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[.test_402_plain_billing()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[.test_402_transient_usage_limit()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[.test_403_classified_as_auth()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[.test_403_key_limit_classified_as_billing()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[.test_403_spending_limit_classified_as_billing()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[.test_404_generic()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[.test_404_model_not_found()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[.test_413_payload_too_large()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[.test_422_format_error()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[.test_429_rate_limit()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[.test_500_server_error()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[.test_500_with_none_body()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[.test_502_server_error()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[.test_503_overloaded()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[.test_529_anthropic_overloaded()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[.test_above_threshold()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_context_compressor.py
+- [[.test_absent_everywhere_defaults_false()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_client.py
+- [[.test_add_duplicate_rejected()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_memory_tool.py
+- [[.test_add_empty_rejected()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_memory_tool.py
+- [[.test_add_entry()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_memory_tool.py
+- [[.test_add_exceeding_limit_rejected()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_memory_tool.py
+- [[.test_add_injection_blocked()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_memory_tool.py
+- [[.test_add_to_user()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_memory_tool.py
+- [[.test_add_via_tool()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_memory_tool.py
+- [[.test_aiagent_keeps_aggregator_vendor_slug()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_aiagent_strips_matching_native_provider_prefix()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_alibaba_rate_increased_too_quickly()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[.test_all_active_included()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_read_loop_detection.py
+- [[.test_all_completed_returns_none()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_read_loop_detection.py
+- [[.test_all_interrupt_vprint_have_force_true()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_all_reasons_have_string_values()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[.test_all_shown_without_tts()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_always_forces_for_all_models()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_always_has_identity()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_anthropic_base_url_accepted()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_anthropic_canonical_format()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/test_ctx_halving_fix.py
+- [[.test_anthropic_format_large_numbers()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/test_ctx_halving_fix.py
+- [[.test_anthropic_long_context_tier()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[.test_anthropic_messages_create_preflights_refresh()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_anthropic_thinking_signature()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[.test_api_error_returns_gracefully_after_retries()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_api_exception_falls_back_to_non_streaming()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_api_failure_returns_error()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_api_key_env_fallback()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_client.py
+- [[.test_appends_to_non_json_tool_result()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_assistant_then_tool_messages()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_auto_enables_when_api_key_present_no_explicit_enabled()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/test_honcho_client_config.py
+- [[.test_auto_enables_with_env_var_api_key()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/test_honcho_client_config.py
+- [[.test_auto_injects_for_codex()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_auto_injects_for_gpt()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_auto_skips_for_claude()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_available_tokens_natural_language()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/test_ctx_halving_fix.py
+- [[.test_available_tokens_variant_spacing()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/test_ctx_halving_fix.py
+- [[.test_base_url_env_fallback()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_client.py
+- [[.test_base_url_from_config_root()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_client.py
+- [[.test_base_url_not_read_from_host_block()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_client.py
+- [[.test_basic_kwargs()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_basic_message()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_below_threshold()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_context_compressor.py
+- [[.test_billing_exhaustion()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[.test_body_message_enrichment()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[.test_both_fields_cleared_together()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_session_reset_fix.py
+- [[.test_boundary_after_assistant_with_tools()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_compression_boundary.py
+- [[.test_boundary_at_clean_position()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_compression_boundary.py
+- [[.test_boundary_at_last_tool_result()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_compression_boundary.py
+- [[.test_boundary_in_middle_of_tool_results()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_compression_boundary.py
+- [[.test_boundary_with_consecutive_tool_groups()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_compression_boundary.py
+- [[.test_build_api_kwargs_converts_multimodal_user_image_to_text()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_build_api_kwargs_error_no_unbound_local()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_build_api_kwargs_reuses_cached_image_analysis_for_duplicate_images()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_callback_exception_swallowed()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_callback_receives_anthropic_content()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_callback_receives_chat_completions_response()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_caller_list_unchanged_after_run()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_caution_at_70_percent()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_check_tool_call_survives_inaccessible_path()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_subdirectory_hints.py
+- [[.test_checkpoint_failure_does_not_raise()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_checkpoint_manager.py
+- [[.test_chinese_context_overflow()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[.test_circular_cause_chain()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[.test_clamping_fires_for_tiny_custom_window()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/test_ctx_halving_fix.py
+- [[.test_clarify_forces_sequential()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_clean_content_passes()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_memory_tool.py
+- [[.test_clear_interrupt()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_clears_cache()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_clears_index_file()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_checkpoint_manager.py
+- [[.test_cli_spinner_thinking_event()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_subagent_progress.py
+- [[.test_cli_spinner_tool_event()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_subagent_progress.py
+- [[.test_combined_reasoning()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_compression_increments_count()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_context_compressor.py
+- [[.test_concurrent_executes_all_tools()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_concurrent_handles_tool_error()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_concurrent_interrupt_before_start()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_concurrent_preserves_order_despite_timing()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_concurrent_tool_callbacks_fire_for_each_tool()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_concurrent_truncates_large_results()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_connect_error()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[.test_connection_error_builtin()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[.test_connection_refused_error()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[.test_content_after_think_returns_true()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_content_and_tool_calls_together()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_content_assembly()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_context_compression_triggered()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_context_length_exceeded()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/test_ctx_halving_fix.py
+- [[.test_context_tokens_host_block_wins()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_client.py
+- [[.test_core_instructions_present()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_flush_memory_stale_guard.py
+- [[.test_corrupt_config_falls_back_to_env()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_client.py
+- [[.test_counters_initialized_in_init()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_counters_not_reset_in_preamble()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_counts_files()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_checkpoint_manager.py
+- [[.test_creates_git_repo()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_checkpoint_manager.py
+- [[.test_credit_balance_too_low()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[.test_cron_session_skipped()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_flush_memory_stale_guard.py
+- [[.test_cron_session_with_prefix_skipped()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_flush_memory_stale_guard.py
+- [[.test_custom_list_case_insensitive()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_custom_list_matches()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_custom_list_no_match()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_custom_profile_returns_hermes()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_client.py
+- [[.test_custom_proxy_base_url_passed_through()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_custom_tool_call_dict_arguments_produce_valid_json()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_custom_workspace()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_client.py
+- [[.test_dedup_same_turn()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_checkpoint_manager.py
+- [[.test_deduplication()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_deduplication_on_load()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_memory_tool.py
+- [[.test_deeply_nested_cursorrules()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_subdirectory_hints.py
+- [[.test_deepseek_402_chinese()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[.test_default_cwd()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_client.py
+- [[.test_default_is_false()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_client.py
+- [[.test_default_profile_returns_hermes()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_client.py
+- [[.test_default_protect_last_n_is_20()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_context_compressor.py
+- [[.test_default_returns_hermes()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_client.py
+- [[.test_default_threshold_is_50_percent()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_context_compressor.py
+- [[.test_default_values()_2]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_client.py
+- [[.test_defaults()_2]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[.test_defaults_without_env()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_client.py
+- [[.test_derive_from_dirname()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_client.py
+- [[.test_deterministic()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_checkpoint_manager.py
+- [[.test_dict_content_coerced_to_string()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_context_compressor.py
+- [[.test_different_dirs_different_paths()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_checkpoint_manager.py
+- [[.test_different_roots_do_not_overlap()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_disabled()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_disabled_when_no_api_key_and_no_explicit_enabled()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/test_honcho_client_config.py
+- [[.test_disconnect_large_by_message_count()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[.test_disconnect_large_session_context_overflow()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[.test_disconnect_pattern_ordering()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[.test_disconnect_small_session_timeout()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[.test_discourages_diary_style_task_logs()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_memory_tool.py
+- [[.test_discovers_agents_md_via_ancestor_walk()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_subdirectory_hints.py
+- [[.test_discovers_claude_md()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_subdirectory_hints.py
+- [[.test_disjoint_write_batch_uses_concurrent_path()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_double_collision_merges_summary_into_tail()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_context_compressor.py
+- [[.test_double_collision_user_head_assistant_tail()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_context_compressor.py
+- [[.test_double_wrap_prevented()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_empty_args()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_subdirectory_hints.py
+- [[.test_empty_choices_chunk_skipped()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_empty_content()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_empty_content_returns_none()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_empty_exception_message()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[.test_empty_list()_5]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_checkpoint_manager.py
+- [[.test_empty_list()_3]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_empty_memory_files_no_injection()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_flush_memory_stale_guard.py
+- [[.test_empty_paths_do_not_overlap()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_empty_response_emits_status_for_gateway()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_empty_response_fallback_also_empty_returns_empty()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_empty_response_triggers_fallback_provider()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_empty_returns_false()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_empty_returns_none()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_todo_tool.py
+- [[.test_empty_snapshot_returns_none()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_memory_tool.py
+- [[.test_empty_store()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_todo_tool.py
+- [[.test_empty_store_returns_none()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_read_loop_detection.py
+- [[.test_empty_string()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/test_ctx_halving_fix.py
+- [[.test_empty_when_no_body()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[.test_empty_when_no_checkpoints()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_checkpoint_manager.py
+- [[.test_empty_when_no_code()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[.test_enabled_without_api_key_when_base_url_set()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_client.py
+- [[.test_ensure_checkpoint_returns_false()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_checkpoint_manager.py
+- [[.test_enum_members_exist()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[.test_ephemeral_override_is_consumed_after_one_call()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/test_ctx_halving_fix.py
+- [[.test_ephemeral_override_is_used_on_first_call()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/test_ctx_halving_fix.py
+- [[.test_error_code_context_length_exceeded()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[.test_error_code_model_not_found()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[.test_error_code_resource_exhausted()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[.test_exact_threshold()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_context_compressor.py
+- [[.test_exfiltration_blocked()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_memory_tool.py
+- [[.test_existing_config_defaults_to_unified()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_client.py
+- [[.test_existing_new_prefix_is_not_duplicated()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_context_compressor.py
+- [[.test_explicit_directional_respected()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_client.py
+- [[.test_explicit_env_var_wins()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_client.py
+- [[.test_explicit_max_tokens_clamped_when_exceeds_window()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/test_ctx_halving_fix.py
+- [[.test_explicit_max_tokens_respected_when_within_window()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/test_ctx_halving_fix.py
+- [[.test_explicit_tokens()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_context_compressor.py
+- [[.test_explicit_unified_respected()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_client.py
+- [[.test_extra_newlines_cleaned()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_extract_api_error_context_uses_reset_timestamp_and_reason()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_extract_parallel_scope_path_normalizes_relative_to_cwd()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_extract_parallel_scope_path_treats_relative_and_absolute_same_file_as_same_scope()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_fallback_to_anthropic_api_key_clears_flag()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_fallback_to_anthropic_enables_prompt_caching()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_fallback_to_anthropic_oauth_sets_flag()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_fallback_to_anthropic_sets_api_mode()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_fallback_to_openrouter_uses_openai_client()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_falls_back_to_env_when_no_config_file()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/test_honcho_client_config.py
+- [[.test_falls_back_to_global_when_no_local()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_client.py
+- [[.test_falls_back_to_global_without_hermes_home_env()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_client.py
+- [[.test_falls_back_to_parent()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_checkpoint_manager.py
+- [[.test_false_disables_for_gpt()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_filters_completed_and_cancelled()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_read_loop_detection.py
+- [[.test_first_checkpoint()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_checkpoint_manager.py
+- [[.test_flush_catches_oserror()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_flush_noop_when_batch_empty()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_subagent_progress.py
+- [[.test_flush_noop_when_no_parent_callback()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_subagent_progress.py
+- [[.test_flush_sends_remaining_batch()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_subagent_progress.py
+- [[.test_flush_sentinel_stripped_from_api_messages()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_flush_works_without_memory_files()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_flush_memory_stale_guard.py
+- [[.test_forced_message_shown_during_tts()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_formats_entries()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_checkpoint_manager.py
+- [[.test_formats_multiple_tools()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_formats_single_tool()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_fresh_build_when_db_has_no_prompt()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_fresh_build_when_no_history()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_from_body_attr()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[.test_from_cause_chain()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[.test_from_env_always_enabled()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/test_honcho_client_config.py
+- [[.test_from_env_default_workspace_preserved_for_default_host()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_client.py
+- [[.test_from_env_uses_profile_host()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_client.py
+- [[.test_from_global_config_auto_resolves_host()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_client.py
+- [[.test_from_global_config_reads_profile_host_block()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_client.py
+- [[.test_from_global_config_uses_local_path()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_client.py
+- [[.test_from_nested_error_code()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[.test_from_nested_error_type()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[.test_from_status_attr()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[.test_from_status_code_attr()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[.test_from_top_level_code()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[.test_full_delegate_interrupt_flow()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_interrupt_subagent.py
+- [[.test_function_call_dict_arguments_produce_valid_json()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_gateway_batched_progress()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_subagent_progress.py
+- [[.test_generic_400_large_by_message_count()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[.test_generic_context_window_exceeded()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/test_ctx_halving_fix.py
+- [[.test_generic_exception_is_unknown()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[.test_glm_prompt_exceeds_max_length_triggers_compression()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_granular_observation_overrides_preset()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_client.py
+- [[.test_has_exclude_file()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_checkpoint_manager.py
+- [[.test_has_workdir_file()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_checkpoint_manager.py
+- [[.test_hint_format_includes_path()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_subdirectory_hints.py
+- [[.test_host_block_overrides_root()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_client.py
+- [[.test_host_block_overrides_root()_2]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_client.py
+- [[.test_host_block_true_overrides_root_absent()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_client.py
+- [[.test_idempotent()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_checkpoint_manager.py
+- [[.test_includes_datetime()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_includes_nous_subscription_prompt()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_includes_system_message()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_injects_into_json_tool_result()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_inline_think_blocks_reasoning_only_accepted()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_installed_in_run_conversation()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_insufficient_credits()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[.test_interrupt_breaks_loop()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_interrupt_child_during_api_call()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_real_interrupt_subagent.py
+- [[.test_interrupt_sets_flag()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_interrupt_skips_remaining()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_interrupt_with_message()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_interruptible_has_anthropic_branch()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_interruptible_rebuilds_anthropic_client()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_invalid_json_args_defaults_empty()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_invalid_json_skipped()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_invalid_response_returns_error_not_crash()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_invalid_target()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_memory_tool.py
+- [[.test_invalid_tool_name_retry()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_invisible_unicode_blocked()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_memory_tool.py
+- [[.test_invoke_tool_dispatches_to_handle_function_call()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_invoke_tool_handles_agent_level_tools()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_is_auth_property()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[.test_is_interrupted_property()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_is_valid_subdir_permission_error()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_subdirectory_hints.py
+- [[.test_kawaii_spinner_respects_print_fn()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_flush_memory_stale_guard.py
+- [[.test_large_tool_outputs_no_longer_block_compaction()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_context_compressor.py
+- [[.test_last_iteration()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_legacy_prefix_is_replaced()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_context_compressor.py
+- [[.test_length_empty_content_detected_as_thinking_exhausted()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_length_finish_reason_requests_continuation()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_length_thinking_exhausted_skips_continuation()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_length_with_tool_calls_returns_partial_without_executing_tools()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_list_after_take()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_checkpoint_manager.py
+- [[.test_list_body()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[.test_load_hints_permission_error_on_is_file()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_subdirectory_hints.py
+- [[.test_long_key_masked()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_malformed_json_args_forces_sequential()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_manual_override()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_client.py
+- [[.test_max_tokens_injected()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_max_tokens_none_when_unset()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_max_tokens_passed_to_anthropic()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_memory_content_injected_into_flush_prompt()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_flush_memory_stale_guard.py
+- [[.test_memory_guidance_when_memory_tool_loaded()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_merge_appends_new()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_todo_tool.py
+- [[.test_message_auth_pattern()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[.test_message_billing_pattern()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[.test_message_context_overflow_pattern()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[.test_message_extracted()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[.test_message_limit_exceeded_with_wait_is_rate_limit()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[.test_message_model_not_found_pattern()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[.test_message_quota_with_reset_window_is_rate_limit()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[.test_message_rate_limit_pattern()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[.test_message_usage_limit_no_retry_signal_is_billing()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[.test_message_usage_limit_transient_is_rate_limit()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[.test_min_tail_always_3_messages()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_context_compressor.py
+- [[.test_missing_config_falls_back_to_env()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_client.py
+- [[.test_missing_fields_default_zero()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_context_compressor.py
+- [[.test_mixed_orphaned_and_paired_tags()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_model_name_captured()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_multiline_block_removed()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_multiple_assistants_returns_up_to_last()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_multiple_checkpoints_ordered()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_checkpoint_manager.py
+- [[.test_multiple_tool_calls()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_multiple_tools_uses_concurrent_path()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_nested_vs_flat_do_not_overlap()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_new_config_defaults_to_directional()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_client.py
+- [[.test_new_turn_resets_dedup()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_checkpoint_manager.py
+- [[.test_new_turn_works()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_checkpoint_manager.py
+- [[.test_no_assistant_returns_copy()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_no_blocks_unchanged()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_no_changes_skips_commit()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_checkpoint_manager.py
+- [[.test_no_clamping_when_output_ceiling_fits_in_window()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/test_ctx_halving_fix.py
+- [[.test_no_collision_scenarios_still_work()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_context_compressor.py
+- [[.test_no_context_length_uses_native_ceiling()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/test_ctx_halving_fix.py
+- [[.test_no_duplicate_loading()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_subdirectory_hints.py
+- [[.test_no_ephemeral_uses_self_max_tokens_directly()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/test_ctx_halving_fix.py
+- [[.test_no_git_in_project_dir()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_checkpoint_manager.py
+- [[.test_no_git_installed()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_checkpoint_manager.py
+- [[.test_no_hints_in_empty_directory()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_subdirectory_hints.py
+- [[.test_no_max_tokens_keyword()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/test_ctx_halving_fix.py
+- [[.test_no_memory_guidance_without_tool()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_no_peer_prefix_when_no_peer_name()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_client.py
+- [[.test_no_reasoning_returns_none()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_no_store_returns_error()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_memory_tool.py
+- [[.test_no_store_returns_error()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_todo_tool.py
+- [[.test_no_think_block_returns_true()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_no_todo_in_history()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_no_tools_never_injects()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_no_tools_returns_empty_array()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_no_unreachable_max_retries_after_backoff()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_no_warning_below_caution()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_non_anthropic_400_with_signature_not_classified_as_thinking()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[.test_non_cron_session_proceeds()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_flush_memory_stale_guard.py
+- [[.test_non_dict_args_forces_sequential()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_non_dict_body()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[.test_non_empty_has_markers()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_todo_tool.py
+- [[.test_non_empty_store()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_todo_tool.py
+- [[.test_non_forced_suppressed_during_tts()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_none_base_url_passed_as_none()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_none_content_coerced_to_empty()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_context_compressor.py
+- [[.test_none_content_does_not_crash()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_context_compressor.py
+- [[.test_none_content_in_system_message_compress()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_context_compressor.py
+- [[.test_none_passthrough()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_none_returns_empty()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_none_returns_false()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_none_returns_none()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_none_when_missing()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[.test_nonexistent_dir()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_checkpoint_manager.py
+- [[.test_normal_429_not_long_context()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[.test_not_tricked_by_openai_in_openrouter_url()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_nous_401_refreshes_after_remint_and_retries()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_oauth_flag_updates_api_key_to_oauth()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_oauth_flag_updates_oauth_to_api_key()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_ollama_context_size_exceeded()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[.test_ollama_reused_index_separate_tool_calls()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_ollama_reused_index_streamed_args()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_one_empty_path_does_not_overlap()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_only_think_block_returns_false()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_openrouter_wrapped_context_overflow_in_metadata_raw()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[.test_openrouter_wrapped_model_not_found_in_metadata_raw()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[.test_openrouter_wrapped_rate_limit_in_metadata_raw()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[.test_orphaned_closing_think_tag()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_orphaned_closing_thinking_tag()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_orphaned_opening_think_tag()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_output_cap_error_safety_margin()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/test_ctx_halving_fix.py
+- [[.test_output_cap_error_sets_ephemeral_not_context_length()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/test_ctx_halving_fix.py
+- [[.test_outside_working_dir_still_checked()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_subdirectory_hints.py
+- [[.test_overlapping_write_batch_forces_sequential()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_parallel_callbacks_independent()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_subagent_progress.py
+- [[.test_parallel_tool_results_not_lost()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_compression_boundary.py
+- [[.test_parent_child_overlap()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_peer_closed_large_session()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[.test_peer_prefix()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_client.py
+- [[.test_per_repo_falls_back_to_dirname_outside_git()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_client.py
+- [[.test_per_repo_manual_override_still_wins()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_client.py
+- [[.test_per_repo_uses_git_root()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_client.py
+- [[.test_per_repo_with_peer_prefix()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_client.py
+- [[.test_persist_session_rewrites_current_turn_user_message()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_prefers_hermes_home_when_exists()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_client.py
+- [[.test_previous_summary_cleared_on_reset()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_session_reset_fix.py
+- [[.test_print_above_uses_captured_stdout()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_subagent_progress.py
+- [[.test_print_above_with_spinner_running()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_subagent_progress.py
+- [[.test_print_above_without_spinner_running()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_subagent_progress.py
+- [[.test_print_fn_set_to_noop()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_flush_memory_stale_guard.py
+- [[.test_print_survives_broken_stdout()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_profile_name_derives_host()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_client.py
+- [[.test_profiles_import_failure_falls_back()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_client.py
+- [[.test_prompt_caching_claude_openrouter()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_prompt_caching_native_anthropic()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_prompt_caching_non_claude()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_prompt_caching_non_openrouter()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_prompt_injection_blocked()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_memory_tool.py
+- [[.test_prompt_too_long_is_not_output_cap_error()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/test_ctx_halving_fix.py
+- [[.test_prompt_too_long_still_triggers_probe_tier()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/test_ctx_halving_fix.py
+- [[.test_protects_first_and_last()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_context_compressor.py
+- [[.test_provider_and_model_in_result()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[.test_provider_preferences_injected()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_prune_with_token_budget()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_context_compressor.py
+- [[.test_prune_without_token_budget_uses_message_count()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_context_compressor.py
+- [[.test_quiet_tool_output_prints_without_progress_callback()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_quiet_tool_output_suppressed_when_progress_callback_present()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_quota_with_retry()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[.test_quota_without_retry()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[.test_qwen_portal_formats_messages_and_metadata()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_qwen_portal_no_system_message()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_qwen_portal_normalizes_bare_string_content_parts()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_qwen_portal_omits_max_tokens()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_rate_limit_error()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/test_ctx_halving_fix.py
+- [[.test_ratio_clamped()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_context_compressor.py
+- [[.test_read_mode()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_todo_tool.py
+- [[.test_read_returns_copy()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_todo_tool.py
+- [[.test_read_timeout()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[.test_reads_api_key_from_env()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_client.py
+- [[.test_reads_base_url_from_env()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_client.py
+- [[.test_reads_environment_from_env()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_client.py
+- [[.test_reads_full_config()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_client.py
+- [[.test_reasoning_config_custom()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_reasoning_config_default_openrouter()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_reasoning_content_field()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_reasoning_details_array()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_reasoning_field()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_reasoning_not_sent_for_unsupported_openrouter_model()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_reasoning_omitted_for_non_reasoning_copilot_model()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_reasoning_only_local_resumed_no_compression_triggered()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_reasoning_only_prefill_succeeds_on_continuation()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_reasoning_only_response_prefill_then_empty()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_reasoning_sent_for_copilot_gpt5()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_reasoning_sent_for_nous_route()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_reasoning_sent_for_supported_openrouter_model()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_reasoning_xhigh_normalized_for_copilot()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_recall_mode_default()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_client.py
+- [[.test_recall_mode_from_config()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_client.py
+- [[.test_recover_with_pool_401_refresh_fails_no_more_credentials()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_recover_with_pool_passes_error_context_on_rotated_429()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_recover_with_pool_refreshes_on_401()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_recover_with_pool_retries_first_429_then_rotates()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_recover_with_pool_rotates_on_401_when_refresh_fails()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_recover_with_pool_rotates_on_402()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_recover_with_pool_rotates_on_billing_reason_even_with_http_400()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_recovers_from_history()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_rejects_non_http_status()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[.test_relative_path()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_subdirectory_hints.py
+- [[.test_reloads_memory_store()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_remove_empty_old_text()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_memory_tool.py
+- [[.test_remove_entry()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_memory_tool.py
+- [[.test_remove_no_match()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_memory_tool.py
+- [[.test_remove_requires_old_text()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_memory_tool.py
+- [[.test_replace_ambiguous_match()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_memory_tool.py
+- [[.test_replace_empty_new_content_rejected()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_memory_tool.py
+- [[.test_replace_empty_old_text_rejected()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_memory_tool.py
+- [[.test_replace_entry()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_memory_tool.py
+- [[.test_replace_injection_blocked()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_memory_tool.py
+- [[.test_replace_no_match()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_memory_tool.py
+- [[.test_replace_requires_old_text()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_memory_tool.py
+- [[.test_request_scoped_api_hooks_fire_for_each_api_call()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_reset_clears_singleton()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_client.py
+- [[.test_reset_without_compressor_does_not_raise()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_session_reset_fix.py
+- [[.test_resolves_git_project_root()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_checkpoint_manager.py
+- [[.test_resolves_pyproject_root()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_checkpoint_manager.py
+- [[.test_respects_explicit_enabled_false()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/test_honcho_client_config.py
+- [[.test_respects_explicit_enabled_true()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/test_honcho_client_config.py
+- [[.test_response_has_uuid_id()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_restore_creates_pre_rollback_snapshot()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_checkpoint_manager.py
+- [[.test_restore_invalid_hash()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_checkpoint_manager.py
+- [[.test_restore_no_checkpoints()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_checkpoint_manager.py
+- [[.test_restore_to_previous()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_checkpoint_manager.py
+- [[.test_result_truncation_over_100k()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_returns_max_completion_tokens_for_direct_openai()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_returns_max_tokens_for_local()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_returns_max_tokens_for_openrouter()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_returns_none_when_no_display()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_subagent_progress.py
+- [[.test_returns_summary()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_role_hijack_blocked()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_memory_tool.py
+- [[.test_root_fields_used_when_no_host_block()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_client.py
+- [[.test_root_level_true()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_client.py
+- [[.test_run_conversation_suppresses_retry_noise_in_parseable_quiet_mode()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_run_git_allows_expected_nonzero_without_error_log()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_checkpoint_manager.py
+- [[.test_safety_margin_never_goes_below_one()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/test_ctx_halving_fix.py
+- [[.test_same_path_overlaps()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_save_and_load_roundtrip()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_memory_tool.py
+- [[.test_scratchpad_converted()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_sequential_tool_callbacks_fire_in_order()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_session_id_auto_generated()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_session_strategy_default_from_global_config()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_client.py
+- [[.test_sets_git_dir()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_checkpoint_manager.py
+- [[.test_sets_work_tree()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_checkpoint_manager.py
+- [[.test_short_key_returns_stars()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_should_parallelize_tool_batch_rejects_same_file_with_mixed_path_spellings()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_siblings_do_not_overlap()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_single_assistant()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_single_block_removed()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_single_task_no_prefix()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_subagent_progress.py
+- [[.test_single_token_available()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/test_ctx_halving_fix.py
+- [[.test_single_tool_executed()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_single_tool_uses_sequential_path()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_skills_prompt_derives_available_toolsets_from_loaded_tools()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_skip_home_dir()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_checkpoint_manager.py
+- [[.test_skip_root_dir()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_checkpoint_manager.py
+- [[.test_skips_non_todo_tools()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_small_conversation_still_compresses()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_context_compressor.py
+- [[.test_snapshot_frozen_at_load()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_memory_tool.py
+- [[.test_soft_ceiling_allows_oversized_message()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_context_compressor.py
+- [[.test_ssh_backdoor_blocked()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_memory_tool.py
+- [[.test_stop_finish_reason_returns_response()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_stored_prompt_reused_for_continuing_session()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_stream_kwarg_injected()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_streaming_has_anthropic_branch()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_string_arguments_unchanged()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_string_false_disables()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_string_true_forces_for_all_models()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_subsequent_call_uses_self_max_tokens()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/test_ctx_halving_fix.py
+- [[.test_successful_checkpoint_does_not_log_expected_diff_exit()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_checkpoint_manager.py
+- [[.test_summarization_does_not_split_tool_call_pairs()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_context_compressor.py
+- [[.test_summarization_does_not_start_tail_with_tool_outputs()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_context_compressor.py
+- [[.test_summarization_path()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_context_compressor.py
+- [[.test_summary_call_does_not_force_temperature()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_context_compressor.py
+- [[.test_summary_cap_scales_with_context()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_context_compressor.py
+- [[.test_summary_failure_enters_cooldown_and_skips_retry()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_context_compressor.py
+- [[.test_summary_role_avoids_consecutive_user_messages()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_context_compressor.py
+- [[.test_summary_role_avoids_consecutive_user_when_head_ends_with_user()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_context_compressor.py
+- [[.test_summary_role_flips_to_avoid_tail_collision()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_context_compressor.py
+- [[.test_summary_skips_reasoning_for_unsupported_openrouter_model()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_system_override_blocked()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_memory_tool.py
+- [[.test_tail_budget_scales_with_context()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_context_compressor.py
+- [[.test_task_index_prefix_in_batch_mode()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_subagent_progress.py
+- [[.test_terminal_batch_forces_sequential()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_terminal_cd_command()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_subdirectory_hints.py
+- [[.test_terminal_command_path_extraction()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_subdirectory_hints.py
+- [[.test_thinking_callback_empty_after_strip()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_subagent_progress.py
+- [[.test_thinking_callback_fires_on_content()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_subagent_progress.py
+- [[.test_thinking_callback_skipped_for_main_agent()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_subagent_progress.py
+- [[.test_thinking_callback_skipped_when_no_content()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_subagent_progress.py
+- [[.test_thinking_callback_strips_reasoning_scratchpad()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_subagent_progress.py
+- [[.test_thinking_callback_strips_think_tags()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_subagent_progress.py
+- [[.test_thinking_callback_truncates_long_content()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_subagent_progress.py
+- [[.test_thinking_not_relayed_to_gateway()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_subagent_progress.py
+- [[.test_thinking_signature_via_openrouter()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[.test_three_level_cause_chain()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[.test_timeout_error_builtin()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[.test_too_few_messages_returns_unchanged()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_context_compressor.py
+- [[.test_tool_call_accumulation()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_tool_call_extra_content_preserved()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_tool_call_without_extra_content()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_tool_calls_then_stop()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_transient_usage_limit()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[.test_true_forces_for_all_models()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_truly_empty_response_retries_3_times_then_empty()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_truly_empty_response_succeeds_on_nudge()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_truncated_tool_call_args_upgrade_finish_reason_to_length()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_truncated_tool_call_retries_once_before_refusing()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_truncation_fallback_no_client()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_context_compressor.py
+- [[.test_truncation_of_large_hints()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_subdirectory_hints.py
+- [[.test_try_refresh_anthropic_client_credentials_rebuilds_client()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_try_refresh_anthropic_client_credentials_returns_false_when_token_unchanged()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_try_refresh_nous_client_credentials_rebuilds_client()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_under_checkpoint_base()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_checkpoint_manager.py
+- [[.test_unknown_action()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_memory_tool.py
+- [[.test_update_existing_by_id()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_todo_tool.py
+- [[.test_updates_fields()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_context_compressor.py
+- [[.test_url_in_command_ignored()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_subdirectory_hints.py
+- [[.test_user_turn_count_cleared_on_reset()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_session_reset_fix.py
+- [[.test_uses_shared_atomic_json_helper()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_valid_tool_names_populated()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_vprint_suppressed_in_parseable_quiet_mode()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_warning_at_90_percent()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_with_reasoning()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_with_reasoning_details()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_with_tool_calls()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_workdir_arg()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_subdirectory_hints.py
+- [[.test_working_dir_not_loaded()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_subdirectory_hints.py
+- [[.test_write_batch_forces_sequential()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_write_catches_oserror()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_write_delegates_normally()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.test_write_mode()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_todo_tool.py
+- [[.test_write_replaces_list()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_todo_tool.py
+- [[.test_zero_max_iterations()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[.to_dict()_5]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_read_loop_detection.py
+- [[.to_dict()_6]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_read_loop_detection.py
+- [[.update_from_response()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/context_compressor.py
+- [[.update_model()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/context_compressor.py
+- [[.update_text()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/display.py
+- [[.write()]] - code - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[.write()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/todo_tool.py
+- [[200 status with error in body — should be unknown, not crash.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[2nd consecutive read should NOT warn (threshold is 3).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_read_loop_detection.py
+- [[2nd consecutive search should NOT warn (threshold is 3).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_read_loop_detection.py
+- [[3rd consecutive identical search triggers a warning.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_read_loop_detection.py
+- [[3rd consecutive read of the same region triggers a warning.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_read_loop_detection.py
+- [[400 with 'signature' but from non-Anthropic → format error.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[400 with descriptive message (not context overflow) → format error.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[401 with failed refresh and no other credentials returns not recovered.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[401 with failed refresh should rotate to next credential.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[401 with successful refresh should swap to refreshed credential.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[402 with 'quota' + 'retry' = rate limit.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[402 with 'usage limit' + 'try again' = rate limit, not billing.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[402 with just 'quota' but no transient signal = billing.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[4th consecutive identical search is BLOCKED.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_read_loop_detection.py
+- [[4th consecutive read of the same region is BLOCKED — no content.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_read_loop_detection.py
+- [[think tags should be stripped before display.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_subagent_progress.py
+- [[A different search pattern resets the consecutive counter.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_read_loop_detection.py
+- [[A read_file call between searches resets search consecutive counter.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_read_loop_detection.py
+- [[A second _build_api_kwargs call uses the normal max_tokens path.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/test_ctx_halving_fix.py
+- [[AI Agent with tool calling capabilities.      This class manages the conversatio]] - rationale - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[API response that takes a while.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_interactive_interrupt.py
+- [[Adjust runtime-gated tool availability for doctor diagnostics.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/doctor.py
+- [[After 3 empty retries, fallback provider is activated and produces content.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[After another tool runs, re-reading the same file is NOT consecutive.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_read_loop_detection.py
+- [[After fallback activation, the compressor must reflect the fallback model.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_compressor_fallback_update.py
+- [[After interrupting, the Anthropic client should be rebuilt.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[After one call the ephemeral override is cleared to None.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/test_ctx_halving_fix.py
+- [[Agent can keep reading if other tools are used in between.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_read_loop_detection.py
+- [[Agent whose valid_tool_names includes 'memory'.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[AlibabaDashScope returns a unique throttling message.          Port from anomal]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[All interrupt _vprint calls must use force=True so they are always visible.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[Animated spinner with kawaii faces for CLI feedback during tool execution.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/display.py
+- [[Anthropic base URLs should route to native Anthropic client.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[Append a new entry. Returns error if it would exceed the char limit.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/memory_tool.py
+- [[Assemble the full system prompt from all layers.                  Called once pe]] - rationale - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[Attempt credential recovery via pool rotation.          Returns (recovered, has_]] - rationale - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[Attempt one extra primary-provider recovery cycle for transient transport failur]] - rationale - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[Attempt to repair a mismatched tool name before aborting.          1. Try lowerc]] - rationale - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[Automatic context window compression for long conversations.  Self-contained cla]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/context_compressor.py
+- [[Batch containing clarify should use sequential path.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[Batch mode (task_count  1) should show 1-indexed prefix for all tasks.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_subagent_progress.py
+- [[Body message must be included in pattern matching even when         str(error) d]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[Both stale fields are cleared in a single reset_session_state() call.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_session_reset_fix.py
+- [[Boundary after a user message — no adjustment needed.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_compression_boundary.py
+- [[Boundary right after last tool result — messagesidx-1 is tool.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_compression_boundary.py
+- [[Bounded curated memory with file persistence. One instance per AIAgent.      Mai]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/memory_tool.py
+- [[Budget pressure warning system (issue 414).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[Bug fix _try_activate_fallback had no case for anthropic provider.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[Bug fix base_url was filtered with 'anthropic in base_url', blocking proxies.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[Bug fix max_tokens was always None for Anthropic mode, ignoring user config.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[Build a SimpleNamespace mimicking a streaming tool_call delta.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[Build a SimpleNamespace mimicking an OpenAI streaming chunk.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[Build a minimal AIAgent with a context_compressor, skipping __init__._1]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_compressor_fallback_update.py
+- [[Build a minimal AIAgent with a context_compressor, skipping __init__.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_switch_model_context.py
+- [[Build a minimal Responses API response with a single tool call.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[Build a normalized assistant message dict from an API response message.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[Build a valid Responses `function_call.id` (must start with `fc_`).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[Build env dict that redirects git to the shadow repo.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/checkpoint_manager.py
+- [[Build minimal tool definition list accepted by AIAgent.__init__.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[Build the keyword arguments dict for the active API mode.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[Canonical Anthropic error max_tokens X  context_window Y - input_tokens Z =]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/test_ctx_halving_fix.py
+- [[Check if an OpenAI client is closed.          Handles both property and method f]] - rationale - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[Check if an interrupt has been requested.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[Check if any provider handles this tool.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/memory_manager.py
+- [[Check if content has actual text after any reasoningthinking blocks.          T]] - rationale - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[Check if context exceeds the compression threshold.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/context_compressor.py
+- [[Check if path is a valid directory to scan for hints.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/subdirectory_hints.py
+- [[Check if there are any items in the list.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/todo_tool.py
+- [[Check tool call arguments for new directories and load any hint files.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/subdirectory_hints.py
+- [[Checkpoint Manager — Transparent filesystem snapshots via shadow git repos.  Cre]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/checkpoint_manager.py
+- [[Checkpoint failures should never raise — they're silently logged.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_checkpoint_manager.py
+- [[CheckpointManager]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/checkpoint_manager.py
+- [[CheckpointManager with redirected checkpoint base.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_checkpoint_manager.py
+- [[Chinese billing message should still match billing patterns.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[ClassifiedError]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/error_classifier.py
+- [[Claude model via OpenRouter should enable prompt caching.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[Clean up VM and browser resources for a given task.          Skips ``cleanup_vm`]] - rationale - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[Clean up error messages for user display, removing HTML content and truncating.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[Clear any pending interrupt request and the global tool interrupt signal.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[Collect prefetch context from all providers.          Returns merged context tex]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/memory_manager.py
+- [[Collect system prompt blocks from all providers.          Returns combined text,]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/memory_manager.py
+- [[Collect tool schemas from all providers.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/memory_manager.py
+- [[Common setup for run_conversation tests.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[Compress conversation context and split the session in SQLite.          Returns]] - rationale - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[Compress conversation messages by summarizing middle turns.          Algorithm]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/context_compressor.py
+- [[Compression summary from old session must not leak into new session.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_session_reset_fix.py
+- [[Compressor with known token budget for tail protection tests.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_context_compressor.py
+- [[Concurrent path should execute all tools and append results in order.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[Concurrent path should save oversized results to file.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[Config with host block but no observationMode → 'unified' (old default).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_client.py
+- [[Config with no host block and no credentials → 'directional' (new default).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_client.py
+- [[Configuration for Honcho client, resolved for a specific host.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/client.py
+- [[ConnectError]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[ContextCompressor]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/context_compressor.py
+- [[Convert REASONING_SCRATCHPAD to think tags and clean up whitespace.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[Convert chat-completions tool schemas to Responses function-tool schemas.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[Convert internal chat-style messages to Responses input items.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[Convert internal message format to trajectory format for saving.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[CopilotACPClient]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/copilot_acp_client.py
+- [[Counters must exist on the agent after __init__.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[Create a ContextCompressor with mocked dependencies.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_context_compressor.py
+- [[Create a HermesCLI instance with minimal mocking._2]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_new_session.py
+- [[Create a MemoryStore with temp storage.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_memory_tool.py
+- [[Create a minimal tool_call dict.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_compression_boundary.py
+- [[Create a mock project tree with hint files in subdirectories.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_subdirectory_hints.py
+- [[Create a mock that simulates a slow API response (like a real LLM call).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_real_interrupt_subagent.py
+- [[Create a tool result message.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_compression_boundary.py
+- [[Create an agent with tools and a specific enforcement config.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[Create an assistant message with tool_calls.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_compression_boundary.py
+- [[Cron sessions should never trigger a memory flush.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_flush_memory_stale_guard.py
+- [[Cron sessions with different prefixes are still skipped.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_flush_memory_stale_guard.py
+- [[Custom base_url (not OpenRouter) should disable prompt caching.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[Deeply nested .cursorrules should be discovered.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_subdirectory_hints.py
+- [[Default compression threshold should be 50%.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_context_compressor.py
+- [[Default context engine — compresses conversation context via lossy summarization]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/context_compressor.py
+- [[Default protect_last_n should be 20.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_context_compressor.py
+- [[Default reasoning config for OpenRouter should be medium.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[Detect a planningack message that should continue instead of ending the turn.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[Detect and clean up dead TCP connections on the primary client.          Inspect]] - rationale - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[Determine if tool_calls need sanitization for strict APIs.          Codex Respon]] - rationale - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[Deterministic shadow repo path sha256(abs_path)16.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/checkpoint_manager.py
+- [[Different task_ids have separate consecutive counters.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_read_loop_detection.py
+- [[Different tasks have separate consecutive counters.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_read_loop_detection.py
+- [[Directories without hint files return None.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_subdirectory_hints.py
+- [[Disabled CheckpointManager.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_checkpoint_manager.py
+- [[Disconnect + large session must beat generic transport catch.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[Discovered hints should indicate which file they came from.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_subdirectory_hints.py
+- [[Doctor command for hermes CLI.  Diagnoses issues with Hermes Agent setup.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/doctor.py
+- [[Dump a debug-friendly HTTP request record for the active inference API.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[Each child's callback should have independent batch state.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_subagent_progress.py
+- [[Edge case only 1 token left.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/test_ctx_halving_fix.py
+- [[Edge cases discovered during live testing with real SDK objects.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[Emit a lifecycle status message to both CLI and gateway channels.          CLI u]] - rationale - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[Empty args should not crash.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_subdirectory_hints.py
+- [[Empty memory files should not trigger the guard section.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_flush_memory_stale_guard.py
+- [[End-to-end classification tests.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[End-to-end test simulating CLI interrupt during subagent execution.  Reproduces]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_interrupt_subagent.py
+- [[Error not related to max_tokens at all.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/test_ctx_halving_fix.py
+- [[Errorwarning messages must be visible during streaming TTS.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[Even if tools finish in different order, messages should be in original order.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[Even with a tiny token budget, at least 3 messages are protected.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_context_compressor.py
+- [[Even with a warning (3rd read), the file content is still returned.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_read_loop_detection.py
+- [[Even with enforcement=true, no injection when agent has no tools.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[Exception]] - code
+- [[Execute multiple tool calls concurrently using a thread pool.          Results a]] - rationale - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[Execute one streaming Responses API request and return the final response.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[Execute tool calls from the assistant message and append results to messages.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[Execute tool calls sequentially (original behavior). Used for single calls or in]] - rationale - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[Exhausted retries on API errors must return error result, not crash.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[Exhausted retries on invalid (empty choices) response must not IndexError.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[Existing config with explicit observationMode unified → stays unified.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_client.py
+- [[Existing config with explicit observationMode → uses what's set.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_client.py
+- [[Existing configs without explicit observationMode keep 'unified' default.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_client.py
+- [[Explicit max_tokens larger than a small window is clamped.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/test_ctx_halving_fix.py
+- [[Explicit max_tokens smaller than window passes through unchanged.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/test_ctx_halving_fix.py
+- [[Explicit observation object overrides both preset and migration default.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_client.py
+- [[Extract a compact reasoning text from a Responses reasoning item.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[Extract a human-readable one-liner from an API error.          Handles Cloudflar]] - rationale - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[Extract assistant text from a Responses message output item.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[Extract call ID from a tool_call entry (dict or object).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[Extract directory paths from tool call arguments.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/subdirectory_hints.py
+- [[Extract path-like tokens from a shell command string.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/subdirectory_hints.py
+- [[Extract reasoningthinking content from an assistant message.                  O]] - rationale - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[Extract structured rate-limit details from provider errors.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[FailoverReason]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/error_classifier.py
+- [[Fallback path for stream completion edge cases on Codex-style Responses backends]] - rationale - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[File mutations should stay ordered within a turn.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[Find entry containing old_text substring, replace it with new_content.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/memory_tool.py
+- [[Fire all registered stream delta callbacks (display + TTS).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[Fire reasoning callback if registered.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[Fix for issue 4377 is_closed as method (openai SDK) vs property (httpx).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[Fix orphaned tool_call  tool_result pairs after compression.          Two failu]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/context_compressor.py
+- [[Fix orphaned tool_call  tool_result pairs before every LLM call.          Runs]] - rationale - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[Flat body with generic 'Error' message + large session → context overflow.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[For Anthropic responses, text blocks are extracted and forwarded.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[For chat_completions-shaped responses, callback gets content.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[Force-close underlying TCP sockets to prevent CLOSE-WAIT accumulation.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[Format checkpoint list for display to user.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/checkpoint_manager.py
+- [[Format reasoning payload for GitHub ModelsOpenAI-compatible routes.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[Format tool definitions for the system message in the trajectory format.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[Frontend CLAUDE.md should be discovered.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_subdirectory_hints.py
+- [[Full check_tool_call should not crash when a path is inaccessible.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_subdirectory_hints.py
+- [[Full integration parent runs delegate_task, main thread interrupts.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_interrupt_subagent.py
+- [[GLMZ.AI uses 'Prompt exceeds max length' for context overflow.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[Gateway path should batch tool calls and flush at BATCH_SIZE.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_subagent_progress.py
+- [[Gemini thinking models attach extra_content with thought_signature         to to]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[Generate a deterministic call_id from tool call content.          Used as a fall]] - rationale - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[Generate a structured summary of conversation turns.          Uses a structured]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/context_compressor.py
+- [[Generic 400 with large session → context overflow heuristic.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[Generic 400 with small session → format error, not context overflow.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[Generic context window errors without available_tokens should not match.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/test_ctx_halving_fix.py
+- [[Genuine prompt-too-long errors must still use get_next_probe_tier.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/test_ctx_halving_fix.py
+- [[Get a provider by name, or None if not registered.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/memory_manager.py
+- [[Get messages up to (but not including) the last assistant turn.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[Give back one iteration (e.g. for execute_code turns).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[Give the model one turn to persist memories before context is lost.          Cal]] - rationale - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[HONCHO_BASE_URL env var is used when no baseUrl in config JSON.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_client.py
+- [[Handles extra spaces around the colon.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/test_ctx_halving_fix.py
+- [[Heuristic does this terminal command look like it modifiesdeletes files]] - rationale - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[Hint files over the limit are truncated.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_subdirectory_hints.py
+- [[HonchoClientConfig]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/client.py
+- [[Host block contextTokens should override root.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_client.py
+- [[If fallback also returns empty, final response is (empty).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[If interrupt is requested before concurrent execution, all tools are skipped.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[If one tool raises, others should still complete.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[If the agent has no compressor, fallback should still succeed.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_compressor_fallback_update.py
+- [[If the session DB has no stored prompt, build fresh even with history.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[In-memory todo list. One instance per AIAgent (one per session).      Items are]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/todo_tool.py
+- [[In-place variant — mutates an already-copied message list.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[Independent file writes should still run concurrently.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[Initialise shadow repo if needed.  Returns error string or None.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/checkpoint_manager.py
+- [[Initialize all providers.          Automatically injects ``hermes_home`` into k]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/memory_manager.py
+- [[Initialize the AI Agent.          Args             base_url (str) Base URL for]] - rationale - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[Inline think reasoning-only responses accepted with (empty) content, no retrie]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[Integers outside 100-599 on .status should be ignored.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[Invalidate the cached system prompt, forcing a rebuild on the next turn.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[Invoke a single tool and return the result string. No display logic.          Ha]] - rationale - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[Isolated checkpoint base — never writes to ~.hermes.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_checkpoint_manager.py
+- [[IterationBudget]] - code - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[KawaiiSpinner]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/display.py
+- [[KawaiiSpinner must route all output through print_fn when supplied.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_flush_memory_stale_guard.py
+- [[Keep only the last max_snapshots commits via orphan reset.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/checkpoint_manager.py
+- [[List available checkpoints for a directory.          Returns a list of dicts wit]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/checkpoint_manager.py
+- [[Load entries from MEMORY.md and USER.md, capture system prompt snapshot.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/memory_tool.py
+- [[Load hint files from a directory. Returns formatted text or None.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/subdirectory_hints.py
+- [[Main agent (delegate_depth=0) should NOT fire thinking events.         This prev]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_subagent_progress.py
+- [[Main function for running the agent directly.      Args         query (str) Na]] - rationale - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[Manages automatic filesystem checkpoints.      Designed to be owned by AIAgent.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/checkpoint_manager.py
+- [[Many small messages (80) should trigger context overflow heuristic.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[Max summary tokens should be 5% of context, capped at 12K.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_context_compressor.py
+- [[Memory tool has no external requirements -- always available.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/memory_tool.py
+- [[MemoryManager]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/memory_manager.py
+- [[MemoryStore_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/memory_tool.py
+- [[Minimal AIAgent with mocked OpenAI client and tool loading.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[Minimal OpenAI-client-compatible facade for Copilot ACP.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/copilot_acp_client.py
+- [[Minimal stand-in for ContextCompressor.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_new_session.py
+- [[Minimal stand-in for FileOperations.read_file return value.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_read_loop_detection.py
+- [[Minimal stand-in for FileOperations.search return value.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_read_loop_detection.py
+- [[Mirror the real AIAgent.reset_session_state().]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_new_session.py
+- [[MockAPIError]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[MockTransportError]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[Model hallucinates an invalid tool name, agent retries and succeeds.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[Model produces content after being nudged for empty response.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[Multiple read-only tools should use concurrent path.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[Must not infinite-loop on circular __cause__.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[Native Anthropic provider should enable prompt caching.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[Non-Claude model should disable prompt caching.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[Non-cron sessions should still attempt the flush.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_flush_memory_stale_guard.py
+- [[Normal 429 without 'extra usage' + 'long context' → rate_limit.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[Normal truncation (partial real content) triggers continuation.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[Normalize a Responses API object to an assistant_message-like object.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[Notify all providers before context compression.          Returns combined text]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/memory_manager.py
+- [[Notify all providers of a new turn.          kwargs may include remaining_token]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/memory_manager.py
+- [[Notify all providers of session end.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/memory_manager.py
+- [[Notify all providers that a subagent completed.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/memory_manager.py
+- [[Notify display layer that the model is generating tool call arguments.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[Notify external providers when the built-in memory tool writes.          Skips t]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/memory_manager.py
+- [[Notify the user that context is approaching the compaction threshold.          A]] - rationale - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[OSError on flush is silently caught.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[OSError on write is silently caught, returns len(data).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[Ollama sends every tool call at index 0 with different ids.          Without the]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[Ollama with streamed arguments across multiple chunks at same index.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[On 'max_tokens too large' error, _ephemeral_max_output_tokens is set         and]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/test_ctx_halving_fix.py
+- [[On the first turn (no history), system prompt should be built fresh.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[OpenAI-compatible shim that forwards Hermes requests to `copilot --acp`.  This a]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/copilot_acp_client.py
+- [[OpenRouter 403 'key limit exceeded' is billing, not auth.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[OpenRouter wraps provider errors in metadata.raw JSON string.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[Opus 4.6 native output (128K)  context window (200K) — no clamping.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/test_ctx_halving_fix.py
+- [[Orchestrates the built-in provider plus at most one external provider.      The]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/memory_manager.py
+- [[Original case boundary right after assistant with tool_calls.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_compression_boundary.py
+- [[Paginating truncated results should not be blocked as a repeat search.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_read_loop_detection.py
+- [[Parse x-ratelimit- headers from an HTTP response and cache the state.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[Passing conversation_history should not modify the original list.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[Paths extracted from terminal commands.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_subdirectory_hints.py
+- [[Paths outside working_dir are still checked for hints.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_subdirectory_hints.py
+- [[Persist any un-flushed messages to the SQLite session store.          Uses _last]] - rationale - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[Persist entries to the appropriate file. Called after every mutation.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/memory_tool.py
+- [[Print a line above the spinner without disrupting animation.          Clears the]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/display.py
+- [[Print that silently handles broken pipes  closed stdout.          In headless e]] - rationale - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[Progressive subdirectory hint discovery.  As the agent navigates into subdirecto]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/subdirectory_hints.py
+- [[Pull a compress-end boundary backward to avoid splitting a         tool_call  r]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/context_compressor.py
+- [[Pure-function tests; no IO required.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/test_ctx_halving_fix.py
+- [[Push a compress-start boundary forward past any orphan tool results.          If]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/context_compressor.py
+- [[Queue background prefetch on all providers for the next turn.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/memory_manager.py
+- [[Quick file count estimate (stops early if over _MAX_FILES).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/checkpoint_manager.py
+- [[REASONING_SCRATCHPAD tags should be stripped before display.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_subagent_progress.py
+- [[Ratio should be clamped to 0.10, 0.80.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_context_compressor.py
+- [[Re-read entries from disk into in-memory state.          Called under file lock]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/memory_tool.py
+- [[ReadTimeout]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[Reading a different file resets the consecutive counter.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_read_loop_detection.py
+- [[Reading a different region of the same file resets consecutive count.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_read_loop_detection.py
+- [[Reading backendsrcmain.py discovers backendAGENTS.md via ancestor walk.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_subdirectory_hints.py
+- [[Real AIAgent child interrupted while making API call.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_real_interrupt_subagent.py
+- [[Reasoning-only responses no longer trigger compression — prefill then accepted.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[Recover todo state from conversation history.                  The gateway creat]] - rationale - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[Refreshing from API key to OAuth token must set flag to True.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[Refreshing from OAuth to API key must set flag to False.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[Register a memory provider.          Built-in provider (name ``builtin``) is a]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/memory_manager.py
+- [[Regression test for 2099 new must zero all token counters.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_new_session.py
+- [[Regression tests for CLI fresh-session commands.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_new_session.py
+- [[Regression tests for PermissionError in filesystem checks (ref 6214).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_subdirectory_hints.py
+- [[Regression content as dict (e.g., llama.cpp tool calls) must not crash.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_context_compressor.py
+- [[Regression content=None (from tool-call-only assistant messages) must not crash]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_context_compressor.py
+- [[Regression retry_count  max_retries was dead code (off-by-one).      When retr]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[Relative paths resolved against working_dir.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_subdirectory_hints.py
+- [[Release all resources held by this agent instance.          Cleans up subprocess]] - rationale - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[RemoteProtocolError]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[Remove budget pressure warnings from tool-result messages in-place.      Budget]] - rationale - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[Remove duplicate (tool_name, arguments) pairs within a single turn.          Onl]] - rationale - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[Remove non-ASCII characters, replacing with closest ASCII equivalent or removing]] - rationale - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[Remove reasoningthinking blocks from content, returning only visible text.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[Remove the entry containing old_text substring.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/memory_tool.py
+- [[Render a system prompt block with header and usage indicator.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/memory_tool.py
+- [[Render the todo list for post-compression injection.          Returns a human-re]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/todo_tool.py
+- [[Repeated AIAgent init should not accumulate duplicate errors.log handlers.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[Replace lone surrogate code points with U+FFFD (replacement character).      Sur]] - rationale - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[Replace old tool result contents with a short placeholder.          Walks backwa]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/context_compressor.py
+- [[Request a summary when max iterations are reached. Returns the final response te]] - rationale - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[Request the agent to interrupt its current tool-calling loop.                  C]] - rationale - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[Reset all per-session state for new or reset.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/context_compressor.py
+- [[Reset all session-scoped token counters to 0 for a fresh session.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[Reset per-turn dedup.  Call at the start of each agent iteration.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/checkpoint_manager.py
+- [[Resolve Honcho session name.          Resolution order           1. Manual dire]] - rationale - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/client.py
+- [[Resolve a file path to its working directory for checkpointing.          Walks u]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/checkpoint_manager.py
+- [[Resolve a raw path and add its directory + ancestors to candidates.          Wal]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/subdirectory_hints.py
+- [[Responses API flat body with descriptive error + large session → format error.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[Restore files to a checkpoint state.          Uses ``git checkout hash -- .``]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/checkpoint_manager.py
+- [[Restore the primary runtime at the start of a new turn.          In long-lived C]] - rationale - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[Return (runner, tmp_agent, fake_run_agent) with run_agent mocked in sys.modules.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_flush_memory_stale_guard.py
+- [[Return True if any streaming consumer is registered.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[Return True when Honcho is configured, even if this process has no active sessio]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/doctor.py
+- [[Return True when a base URL targets OpenAI's native API.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[Return True when a tool-call batch is safe to run concurrently.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[Return True when quiet-mode spinner output has a safe sink.          In headless]] - rationale - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[Return True when quiet-mode tool summaries should print directly.          When]] - rationale - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[Return True when reasoning extra_body is safe to send for this routemodel.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[Return True when stdout is prompt_toolkit's StdoutProxy.          patch_stdout w]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/display.py
+- [[Return True when the base URL targets OpenRouter.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[Return True when the base URL targets Qwen Portal.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[Return True when two paths may refer to the same subtree.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[Return True when ~.hermes.env contains provider authbase URL settings.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/doctor.py
+- [[Return a SimpleNamespace mimicking a tool call object.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[Return a SimpleNamespace mimicking an OpenAI ChatCompletion response.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[Return a SimpleNamespace mimicking an OpenAI ChatCompletionMessage.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[Return a budget pressure string, or None if not yet needed.          Two-tier sy]] - rationale - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[Return a copy of the current list.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/todo_tool.py
+- [[Return a minimal AIAgent with api_mode='anthropic_messages' and         a stubbe]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/test_ctx_halving_fix.py
+- [[Return a mock time module where sleep loops exit instantly.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[Return a snapshot of the agent's current activity for diagnostics.          Call]] - rationale - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[Return an AIAgent constructed with the absolute minimum args.      We pass dummy]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_session_reset_fix.py
+- [[Return default HTTP headers required by Qwen Portal API.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[Return set of all tool names across all providers.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/memory_manager.py
+- [[Return the correct max tokens kwarg for the current provider.                  O]] - rationale - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[Return the frozen snapshot for system prompt injection.          This returns th]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/memory_tool.py
+- [[Return the last captured RateLimitState, or None.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[Return the normalized file target for path-scoped tools.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[Return the profile-scoped memories directory.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/memory_tool.py
+- [[Reverse double collision head ends with 'user', tail starts with 'assistant'.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_context_compressor.py
+- [[Rewrite the current-turn user message before persistencereturn.          Some c]] - rationale - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[Route a tool call to the correct provider.          Returns JSON string result.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/memory_manager.py
+- [[Run a complete conversation with tool calling until completion.          Args]] - rationale - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[Run a git command against the shadow repo.  Returns (ok, stdout, stderr).      `]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/checkpoint_manager.py
+- [[Run diagnostic checks.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/doctor.py
+- [[Run the API call in a background thread so the main conversation loop         ca]] - rationale - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[Same directory should not be loaded twice.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_subdirectory_hints.py
+- [[Sanitize surrogate characters from all string content in a messages list.      W]] - rationale - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[Save conversation trajectory to JSONL file.                  Args             m]] - rationale - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[Save session state to both JSON log and SQLite on any exit path.          Ensure]] - rationale - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[Save the full raw session to a JSON file.          Stores every message exactly]] - rationale - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[Scale summary token budget with the amount of content being compressed.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/context_compressor.py
+- [[Scan memory content for injectionexfil patterns. Returns error string if blocke]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/memory_tool.py
+- [[Scan source for _vprint calls containing 'Interrupt' — each must have force=True]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[Searches should NOT appear in the file-read summary.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_read_loop_detection.py
+- [[Serialize conversation turns into labeled text for the summarizer.          Incl]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/context_compressor.py
+- [[Server disconnect with 200+ messages should trigger context overflow.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[Server disconnect with large session → context overflow.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[Server disconnect with small session → timeout.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[ServerDisconnectedError]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[Session ID should be auto-generated in YYYYMMDD_HHMMSS_hex6 format.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[Should not fire when assistant has no content.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_subagent_progress.py
+- [[Should not fire when content is only XML tags.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_subagent_progress.py
+- [[Should print thinking line above spinner for CLI path.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_subagent_progress.py
+- [[Should print tool line above spinner for CLI path.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_subagent_progress.py
+- [[Should return None when parent has no spinner or callback.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_subagent_progress.py
+- [[Should truncate long content to 80 chars.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_subagent_progress.py
+- [[Show diff between a checkpoint and the current working tree.          Returns di]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/checkpoint_manager.py
+- [[Shut down all providers (reverse order for clean teardown).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/memory_manager.py
+- [[Shut down the memory provider and context engine — call at actual session bounda]] - rationale - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[Simple chat interface that returns just the final response.          Args]] - rationale - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[Simulate exact CLI scenario.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_interrupt_subagent.py
+- [[Simulate the exact code path from run_agent.py for the thinking callback.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_subagent_progress.py
+- [[Simulates a transport-level error with a specific type name.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[Simulates an OpenAI SDK APIStatusError.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[Single entry point for the memory tool. Dispatches to MemoryStore methods.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/memory_tool.py
+- [[Single entry point for the todo tool. Reads or writes depending on params.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/todo_tool.py
+- [[Single task (task_count=1) should not show index prefix.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_subagent_progress.py
+- [[Single tool call should use sequential path, not concurrent.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[Some providers return strings instead of JSON.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[Some providers send billing errors as 400.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[Some providers send rate limits as 400 instead of 429.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[Spawn a background thread to review the conversation for memoryskill saves.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[Split a stored tool id into (call_id, response_item_id).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[Standard tool calls (no thinking model) should not have extra_content.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[Stateful tools should not share the concurrent execution path.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[Streaming variant of _interruptible_api_call for real-time token delivery.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[String arguments must pass through without modification.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[Strip Codex Responses API fields from tool_calls for strict providers.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[Strip non-ASCII characters from all string content in a messages list.      This]] - rationale - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[Structured classification of an API error with recovery hints.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/error_classifier.py
+- [[Structured reasoning-only triggers prefill continuation (up to 2), then falls th]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[SubdirectoryHintTracker]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/subdirectory_hints.py
+- [[Subsequent reads remain blocked with incrementing count.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_read_loop_detection.py
+- [[Summary role should alternate with the last head message to avoid consecutive sa]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_context_compressor.py
+- [[Switch the modelprovider in-place for a live agent.          Called by the mod]] - rationale - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[Switch to the next fallback modelprovider in the chain.          Called when th]] - rationale - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[Sync a completed turn to all providers.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/memory_manager.py
+- [[Synthetic API-only user prefixes should never leak into transcripts.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[System message with content=None should not crash during compress.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_context_compressor.py
+- [[THE BUG boundary falls between tool results of the same group.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_compression_boundary.py
+- [[Tail token budget should be threshold_tokens  summary_target_ratio.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_context_compressor.py
+- [[Take a checkpoint if enabled and not already done this turn.          Returns Tr]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/checkpoint_manager.py
+- [[Take a snapshot.  Returns True on success.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/checkpoint_manager.py
+- [[Temporary working directory.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_checkpoint_manager.py
+- [[Test auto-enable behavior when API key is present.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/test_honcho_client_config.py
+- [[Test interrupt with real AIAgent child through delegate_tool.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_real_interrupt_subagent.py
+- [[Test real interrupt propagation through delegate_task with actual AIAgent.  This]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_real_interrupt_subagent.py
+- [[Test that compress-end boundary never splits a tool_callresult group.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_compression_boundary.py
+- [[TestAdversarialEdgeCases]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[TestAlignBoundaryBackward]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_compression_boundary.py
+- [[TestAnthropicBaseUrlPassthrough]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[TestAnthropicCredentialRefresh]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[TestAnthropicImageFallback]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[TestAnthropicInterruptHandler]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[TestBatchFlush]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_subagent_progress.py
+- [[TestBudgetPressure]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[TestBuildAnthropicKwargsClamping]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/test_ctx_halving_fix.py
+- [[TestBuildApiKwargs]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[TestBuildApiKwargsAnthropicMaxTokens]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[TestBuildAssistantMessage_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[TestBuildChildProgressCallback]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_subagent_progress.py
+- [[TestBuildSystemPrompt]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[TestCLISubagentInterrupt]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_interrupt_subagent.py
+- [[TestClassifiedError]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[TestClassify402]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[TestClassifyApiError]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[TestCleanSessionContent]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[TestClearReadTracker]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_read_loop_detection.py
+- [[TestCompress]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_context_compressor.py
+- [[TestCompressWithClient]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_context_compressor.py
+- [[TestCompressionToolResultPreservation]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_compression_boundary.py
+- [[TestConcurrentToolExecution]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[TestContextNotHalvedOnOutputCapError]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/test_ctx_halving_fix.py
+- [[TestConversationHistoryNotMutated]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[TestCredentialPoolRecovery]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[TestCronSessionBypass]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_flush_memory_stale_guard.py
+- [[TestDeadRetryCode]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[TestDirFileCount]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_checkpoint_manager.py
+- [[TestDisabledManager]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_checkpoint_manager.py
+- [[TestEphemeralMaxOutputTokens]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/test_ctx_halving_fix.py
+- [[TestErrorResilience]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_checkpoint_manager.py
+- [[TestExecuteToolCalls]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[TestExtractErrorBody]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[TestExtractErrorCode]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[TestExtractReasoning]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[TestExtractStatusCode]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[TestFailoverReason]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[TestFallbackAnthropicProvider]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[TestFallbackSetsOAuthFlag]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[TestFlushAgentSilenced]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_flush_memory_stale_guard.py
+- [[TestFlushPromptStructure]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_flush_memory_stale_guard.py
+- [[TestFlushSentinelNotLeaked]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[TestFormatCheckpointList]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_checkpoint_manager.py
+- [[TestFormatForInjection]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_todo_tool.py
+- [[TestFormatToolsForSystemMessage]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[TestFromEnv]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_client.py
+- [[TestFromGlobalConfig]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_client.py
+- [[TestGenerateSummaryNoneContent]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_context_compressor.py
+- [[TestGetMessagesUpToLastAssistant]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[TestGitEnvIsolation]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_checkpoint_manager.py
+- [[TestHandleMaxIterations]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[TestHasContentAfterThinkBlock]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[TestHasItems]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_todo_tool.py
+- [[TestHonchoClientConfigAutoEnable]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/test_honcho_client_config.py
+- [[TestHonchoClientConfigDefaults]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_client.py
+- [[TestHydrateTodoStore]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[TestInit]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[TestInitOnSessionStart]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_client.py
+- [[TestInterrupt]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[TestInterruptVprintForceTrue]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[TestInvalidateSystemPrompt]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[TestListCheckpoints]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_checkpoint_manager.py
+- [[TestMaskApiKey]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[TestMaxTokensParam]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[TestMemoryInjection]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_flush_memory_stale_guard.py
+- [[TestMemoryNudgeCounterPersistence]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[TestMemorySchema]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_memory_tool.py
+- [[TestMemoryStoreAdd]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_memory_tool.py
+- [[TestMemoryStorePersistence]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_memory_tool.py
+- [[TestMemoryStoreRemove]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_memory_tool.py
+- [[TestMemoryStoreReplace]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_memory_tool.py
+- [[TestMemoryStoreSnapshot]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_memory_tool.py
+- [[TestMemoryToolDispatcher]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_memory_tool.py
+- [[TestMergeMode]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_todo_tool.py
+- [[TestNonStringContent]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_context_compressor.py
+- [[TestNormalizeCodexDictArguments]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[TestNotifyOtherToolCall]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_read_loop_detection.py
+- [[TestNousCredentialRefresh]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[TestOAuthFlagAfterCredentialRefresh]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[TestObservationModeMigration]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_client.py
+- [[TestParallelScopePathNormalization]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[TestParseAvailableOutputTokens]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/test_ctx_halving_fix.py
+- [[TestPathsOverlap]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[TestPermissionErrorHandling]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_subdirectory_hints.py
+- [[TestPersistUserMessageOverride]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[TestPrintAbove]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_subagent_progress.py
+- [[TestProfileScopedConfig]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_client.py
+- [[TestProviderModelNormalization]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[TestReadFilesSummary]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_read_loop_detection.py
+- [[TestReadLoopDetection]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_read_loop_detection.py
+- [[TestRealSubagentInterrupt]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_real_interrupt_subagent.py
+- [[TestResetHonchoClient]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_client.py
+- [[TestResetSessionState]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_session_reset_fix.py
+- [[TestResolveActiveHost]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_client.py
+- [[TestResolveConfigPath]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_client.py
+- [[TestResolveSessionName]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_client.py
+- [[TestRestore]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_checkpoint_manager.py
+- [[TestRetryExhaustion]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[TestRunConversation]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[TestSafeWriter]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[TestSaveSessionLogAtomicWrite]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[TestScanMemoryContent]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_memory_tool.py
+- [[TestSearchLoopDetection]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_read_loop_detection.py
+- [[TestShadowRepoInit]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_checkpoint_manager.py
+- [[TestShadowRepoPath]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_checkpoint_manager.py
+- [[TestShouldCompress]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_context_compressor.py
+- [[TestStreamCallbackNonStreamingProvider]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[TestStreamingApiCall]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[TestStripThinkBlocks]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[TestSubdirectoryHintTracker]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_subdirectory_hints.py
+- [[TestSummaryFailureCooldown]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_context_compressor.py
+- [[TestSummaryPrefixNormalization]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_context_compressor.py
+- [[TestSummaryTargetRatio]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_context_compressor.py
+- [[TestSystemPromptStability]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[TestTakeCheckpoint]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_checkpoint_manager.py
+- [[TestThinkingCallback_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_subagent_progress.py
+- [[TestTodoInjectionFiltering]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_read_loop_detection.py
+- [[TestTodoToolFunction]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_todo_tool.py
+- [[TestTokenBudgetTailProtection]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_context_compressor.py
+- [[TestToolUseEnforcementConfig]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[TestUpdateFromResponse]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_context_compressor.py
+- [[TestVprintForceOnErrors]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[TestWorkingDirResolution]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_checkpoint_manager.py
+- [[TestWriteAndRead]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_todo_tool.py
+- [[Tests for Honcho client configuration.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/test_honcho_client_config.py
+- [[Tests for KawaiiSpinner.print_above method.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_subagent_progress.py
+- [[Tests for _execute_tool_calls_concurrent and dispatch logic.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[Tests for _streaming_api_call — voice TTS streaming pipeline.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[Tests for agent.error_classifier — structured API error classification.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[Tests for agentcontext_compressor.py — compression logic, thresholds, truncatio]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_context_compressor.py
+- [[Tests for child progress callback builder.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_subagent_progress.py
+- [[Tests for context compression boundary alignment.  Verifies that _align_boundary]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_compression_boundary.py
+- [[Tests for gateway batch flush on subagent completion.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_subagent_progress.py
+- [[Tests for memory flush stale-overwrite prevention (2670).  Verifies that 1. Cr]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_flush_memory_stale_guard.py
+- [[Tests for pluginsmemoryhonchoclient.py — Honcho client configuration.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_client.py
+- [[Tests for progressive subdirectory hint discovery.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_subdirectory_hints.py
+- [[Tests for session reset completeness (fixes 2635).  clear and new must not ca]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_session_reset_fix.py
+- [[Tests for subagent progress relay (issue 169).  Verifies that - KawaiiSpinner.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_subagent_progress.py
+- [[Tests for the _thinking callback in AIAgent conversation loop.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_subagent_progress.py
+- [[Tests for the agent.tool_use_enforcement config option.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[Tests for the context-halving bugfix.  Background ---------- When the API return]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/test_ctx_halving_fix.py
+- [[Tests for the initOnSessionStart config field.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_client.py
+- [[Tests for the main run_conversation method.      Each test mocks client.chat.com]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[Tests for the todo tool module.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_todo_tool.py
+- [[Tests for token-budget-based tail protection (PR 6240).      The core change t]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_context_compressor.py
+- [[Tests for toolscheckpoint_manager.py — CheckpointManager.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_checkpoint_manager.py
+- [[Tests for toolsmemory_tool.py — MemoryStore, security scanning, and tool dispat]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_memory_tool.py
+- [[Tests that _try_activate_fallback updates the context compressor.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_compressor_fallback_update.py
+- [[Tests that switch_model preserves config_context_length.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_switch_model_context.py
+- [[The 1.5x soft ceiling allows an oversized message to be included         rather]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_context_compressor.py
+- [[The context_length clamp only fires when output ceiling  window.     For standa]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/test_ctx_halving_fix.py
+- [[The critical 402 billing vs rate_limit disambiguation.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[The ephemeral value includes a 64-token safety margin below available_out.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/test_ctx_halving_fix.py
+- [[The exact scenario that triggered silent data loss before the fix.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_compression_boundary.py
+- [[The flush agent must not produce any terminal output.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_flush_memory_stale_guard.py
+- [[The flush prompt should include current memory state from disk.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_flush_memory_stale_guard.py
+- [[The flush prompt should still contain the original guidance.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_flush_memory_stale_guard.py
+- [[The interrupt handler must check api_mode == 'anthropic_messages'.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[The motivating scenario 20 messages with large tool outputs should         NOT]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_context_compressor.py
+- [[The run_conversation preamble must not zero the nudge counters.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[The workdir argument from terminal tool is checked.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_subdirectory_hints.py
+- [[Thinking events should NOT be sent to gateway (too noisy).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_subagent_progress.py
+- [[Thinking signature errors proxied through OpenRouter must be caught.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[Thread-safe iteration counter for an agent.      Each agent (parent or subagent)]] - rationale - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[Todo tool has no external requirements -- always available.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/todo_tool.py
+- [[TodoStore]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/todo_tool.py
+- [[Token buckets for ``post_api_request`` plugins (no raw ``response`` object).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[Tool arguments that parse to a non-dict type should fall back to sequential.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[Track which directories the agent visits and load hints on first access.      Us]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/subdirectory_hints.py
+- [[Transparent stdio wrapper that catches OSErrorValueError from broken pipes.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[True when using an anthropic-compatible endpoint that preserves dots in model na]] - rationale - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[Truly empty response (no content, no reasoning) retries 3 times then falls throu]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[Truncate excess delegate_task calls to max_concurrent_children.          The del]] - rationale - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[Try to consume one iteration.  Returns True if allowed.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[Turn counter must reset to 0 on new session.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_session_reset_fix.py
+- [[Two consecutive tool groups — only walk back to the nearest parent.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_compression_boundary.py
+- [[URLs in shell commands should not be treated as paths.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_subdirectory_hints.py
+- [[Unit tests for SubdirectoryHintTracker.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_subdirectory_hints.py
+- [[Unit tests for run_agent.py (AIAgent).  Tests cover pure functions, statestruct]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[Unit tests for the _paths_overlap helper.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[Unparseable tool arguments should fall back to sequential.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[Unreachable retry_count = max_retries after raise must not exist.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[Update model info after a model switch or fallback activation.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/context_compressor.py
+- [[Update the last-activity timestamp and description (thread-safe).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[Update tracked token usage from API response.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/context_compressor.py
+- [[Verbose print — suppressed when actively streaming tokens.          Pass ``force]] - rationale - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[Verify Nous credential refresh rebuilds the runtime client.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[Verify _SafeWriter guards stdout against OSError (broken pipes).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[Verify _flush_sentinel is not sent to the API provider.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[Verify _max_tokens_param returns the correct key for each provider.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[Verify clear_read_tracker resets state properly.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_read_loop_detection.py
+- [[Verify fallback to _client.is_closed when top-level is_closed is None.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[Verify get_read_files_summary returns accurate file-read history.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_read_loop_detection.py
+- [[Verify that compress() never silently drops tool results.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_compression_boundary.py
+- [[Verify that format_for_injection filters completedcancelled todos.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_read_loop_detection.py
+- [[Verify that notify_other_tool_call resets the consecutive counter.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_read_loop_detection.py
+- [[Verify that read_file_tool detects and warns on consecutive re-reads.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_read_loop_detection.py
+- [[Verify that search_tool detects and blocks consecutive repeated searches.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_read_loop_detection.py
+- [[Verify that summary_target_ratio properly scales budgets with context window.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_context_compressor.py
+- [[Verify that the common no-collision cases (head=assistanttail=assistant,]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_context_compressor.py
+- [[Verify that the system prompt stays stable across turns for cache hits.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[Verify the flush prompt retains its core instructions.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_flush_memory_stale_guard.py
+- [[Walk backward from the end of messages, accumulating tokens until         the bu]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/context_compressor.py
+- [[Warn when a systemd user gateway service will stop after logout.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/doctor.py
+- [[Warning should be appended as text for non-JSON tool results.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[Warning should be injected as _budget_warning field in JSON tool results.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[When API key exists and enabled is not set, should auto-enable.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/test_honcho_client_config.py
+- [[When API key is in env var (not config), should auto-enable.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/test_honcho_client_config.py
+- [[When _build_api_kwargs raises, except handler must not crash with UnboundLocalEr]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[When _ephemeral_max_output_tokens is set, it overrides self.max_tokens.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/test_ctx_halving_fix.py
+- [[When api_mode != chat_completions, stream_callback must still receive     the re]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[When available_out is very small, safe_out must be at least 1.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/test_ctx_halving_fix.py
+- [[When compressor says should_compress, compression runs.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[When config file doesn't exist, should fall back to from_env().]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/test_honcho_client_config.py
+- [[When context_length is 8K (local model), output cap is clamped to 7999.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/test_ctx_halving_fix.py
+- [[When conversation_history is non-empty and session DB has a stored         promp]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[When enabled is explicitly False, should stay disabled even with API key.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/test_honcho_client_config.py
+- [[When enabled is explicitly True, should be enabled.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/test_honcho_client_config.py
+- [[When finish_reason='length' and content is Noneempty, detect exhaustion.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[When finish_reason='length' but content is only thinking, skip retries.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[When last head message is 'user', summary must be 'assistant' to avoid two conse]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_context_compressor.py
+- [[When memory files exist, their content appears in the flush prompt.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_flush_memory_stale_guard.py
+- [[When neither role avoids collision with both neighbors, the summary         shou]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_context_compressor.py
+- [[When no API key and enabled not set, should be disabled.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/test_honcho_client_config.py
+- [[When no memory files exist, flush still runs without the guard.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_flush_memory_stale_guard.py
+- [[When prefill continuation produces content, it becomes the final response.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[When stdout is healthy, _SafeWriter is transparent.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[When streaming fails before any deltas, fallback to non-streaming is attempted.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[When summary role collides with the first tail message but flipping         does]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_context_compressor.py
+- [[When switching models without config override, config_context_length should be N]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_switch_model_context.py
+- [[When switching models, config_context_length should be passed to get_model_conte]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_switch_model_context.py
+- [[When the API returns 'max_tokens too large given prompt', the handler     must s]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/test_ctx_halving_fix.py
+- [[When tool call args are truncated, the agent retries the API call         once.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[Why an API call failed — determines recovery strategy.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/error_classifier.py
+- [[With the new min of 8 messages (head=2 + 3 + 1 guard + 2 middle),         a smal]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_context_compressor.py
+- [[Without an ephemeral override, self.max_tokens is used normally.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/test_ctx_halving_fix.py
+- [[Without context_length the native output ceiling is used directly.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/test_ctx_halving_fix.py
+- [[Without protect_tail_tokens, falls back to message-count behavior.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_context_compressor.py
+- [[Working dir is pre-marked as loaded (startup handles it).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_subdirectory_hints.py
+- [[Wrap stdoutstderr so best-effort console output cannot crash the agent.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[Wrapping an already-wrapped stream doesn't add layers.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[Write to the stdout captured at spinner creation time.          If a print_fn wa]] - rationale - /home/tsukii0607/.hermes/hermes-agent/agent/display.py
+- [[Write todos. Returns the full current list after writing.          Args]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tools/todo_tool.py
+- [[Writes to the same file must stay ordered.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[_ACPChatCompletions]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/copilot_acp_client.py
+- [[_ACPChatNamespace]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/copilot_acp_client.py
+- [[_FakeAgent]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_new_session.py
+- [[_FakeCompressor]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_new_session.py
+- [[_FakeReadResult_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_read_loop_detection.py
+- [[_FakeSearchResult]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_read_loop_detection.py
+- [[_SafeWriter]] - code - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[_apply_doctor_tool_availability_overrides()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/doctor.py
+- [[_assistant_with_tools()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_compression_boundary.py
+- [[_build_api_kwargs consumes _ephemeral_max_output_tokens exactly once     and fal]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/test_ctx_halving_fix.py
+- [[_cap_delegate_task_calls()]] - code - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[_check_gateway_service_linger()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/doctor.py
+- [[_clean_session_content()]] - code - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[_content_has_image_parts()]] - code - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[_deduplicate_tool_calls()]] - code - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[_deterministic_call_id()]] - code - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[_dir_file_count()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/checkpoint_manager.py
+- [[_emit_status is called during empty retries so gateway users see feedback.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[_ensure_path_within_cwd()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/copilot_acp_client.py
+- [[_extract_api_error_context()]] - code - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[_extract_parallel_scope_path()]] - code - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[_extract_tool_calls_from_text()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/copilot_acp_client.py
+- [[_fake_read_file()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_read_loop_detection.py
+- [[_file_lock()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/memory_tool.py
+- [[_flush should not crash when there's no parent callback.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_subagent_progress.py
+- [[_flush should not send anything when batch is empty.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_subagent_progress.py
+- [[_flush should send remaining tool names to gateway.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_subagent_progress.py
+- [[_flush_sentinel must be stripped before sending messages to the API.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[_force_close_tcp_sockets()]] - code - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[_format_messages_as_prompt()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/copilot_acp_client.py
+- [[_get_tool_call_id()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/context_compressor.py
+- [[_get_tool_call_id_static()]] - code - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[_git_env()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/checkpoint_manager.py
+- [[_has_provider_env_config()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/doctor.py
+- [[_honcho_is_configured_for_doctor()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/doctor.py
+- [[_init_shadow_repo()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/checkpoint_manager.py
+- [[_install_safe_stdio()]] - code - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[_interruptible_api_call must handle Anthropic mode when interrupted.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[_invoke_tool should handle todo tool directly.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[_invoke_tool should route regular tools through handle_function_call.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[_is_anthropic_oauth must update when token type changes during refresh.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[_is_destructive_command()]] - code - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[_is_openai_client_closed()]] - code - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[_is_valid_subdir should return False when is_dir() raises PermissionError.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_subdirectory_hints.py
+- [[_jsonrpc_error()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/copilot_acp_client.py
+- [[_load_hints_for_directory should skip files when is_file() raises PermissionErro]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_subdirectory_hints.py
+- [[_make_agent_with_compressor()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_compressor_fallback_update.py
+- [[_make_agent_with_compressor()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_switch_model_context.py
+- [[_make_chunk()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[_make_cli()_6]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_new_session.py
+- [[_make_compressor()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_compression_boundary.py
+- [[_make_fake_file_ops()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_read_loop_detection.py
+- [[_make_fast_time_mock()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[_make_flush_context()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_flush_memory_stale_guard.py
+- [[_make_minimal_agent()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_session_reset_fix.py
+- [[_make_runner()_4]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_flush_memory_stale_guard.py
+- [[_make_slow_api_response()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_real_interrupt_subagent.py
+- [[_make_tc_delta()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[_make_tool_defs()_2]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[_materialize_data_url_for_vision()]] - code - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[_mock_assistant_msg()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[_mock_dotenv()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_flush_memory_stale_guard.py
+- [[_mock_response()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[_mock_tool_call()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[_normalize_codex_response must produce valid JSON strings for tool     call argu]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[_parse_shortstat()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/checkpoint_manager.py
+- [[_path_for()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/memory_tool.py
+- [[_paths_overlap()]] - code - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[_prepare_cli_with_active_session()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_new_session.py
+- [[_print_fn on the flush agent must be a no-op so tool output never leaks.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_flush_memory_stale_guard.py
+- [[_prune_old_tool_results with protect_tail_tokens respects the budget.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_context_compressor.py
+- [[_python_install_cmd()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/doctor.py
+- [[_qwen_portal_headers()]] - code - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[_read_file()_4]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/memory_tool.py
+- [[_render_message_content()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/copilot_acp_client.py
+- [[_resolve_args()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/copilot_acp_client.py
+- [[_resolve_command()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/copilot_acp_client.py
+- [[_run_git()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/checkpoint_manager.py
+- [[_sanitize_api_messages()]] - code - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[_sanitize_messages_non_ascii()]] - code - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[_sanitize_messages_surrogates()]] - code - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[_sanitize_surrogates()]] - code - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[_sanitize_tool_calls_for_strict_api()]] - code - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[_scan_memory_content()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/memory_tool.py
+- [[_shadow_repo_path()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/checkpoint_manager.py
+- [[_should_parallelize_tool_batch()]] - code - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[_split_responses_tool_id()]] - code - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[_streaming_api_call must also handle Anthropic interrupt.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[_strip_budget_warnings_from_history()]] - code - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[_strip_non_ascii()]] - code - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[_summarize_api_error()]] - code - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[_system_package_install_cmd()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/doctor.py
+- [[_tc()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_compression_boundary.py
+- [[_termux_browser_setup_steps()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/doctor.py
+- [[_tool_result()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_compression_boundary.py
+- [[_try_activate_fallback must set _is_anthropic_oauth for Anthropic fallbacks.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[_turns_since_memory must persist across run_conversation calls.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[_validate()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/todo_tool.py
+- [[_with_summary_prefix()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/context_compressor.py
+- [[_write_file()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/memory_tool.py
+- [[agent()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[agent_with_memory_tool()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[available tokens N' wording (no underscore).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/test_ctx_halving_fix.py
+- [[baseUrl in config root is read and takes precedence over env var.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_client.py
+- [[baseUrl is a root-level connection setting, not overridable per-host (consistent]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_client.py
+- [[base_url alone (no API key) is sufficient to enable a local instance.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_client.py
+- [[base_url()]] - code - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[budget_compressor()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_context_compressor.py
+- [[cd into a directory with hints.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_subdirectory_hints.py
+- [[check_fail()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/doctor.py
+- [[check_info()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/doctor.py
+- [[check_memory_requirements()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/memory_tool.py
+- [[check_ok()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/doctor.py
+- [[check_todo_requirements()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/todo_tool.py
+- [[check_warn()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/doctor.py
+- [[checkpoint_base()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_checkpoint_manager.py
+- [[checkpoint_manager.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/checkpoint_manager.py
+- [[compressor()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_context_compressor.py
+- [[context_compressor.py]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/context_compressor.py
+- [[copilot_acp_client.py]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/copilot_acp_client.py
+- [[dict arguments from custom_tool_call must also use json.dumps.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[dict arguments from function_call must be serialised with         json.dumps, no]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[disabled_mgr()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_checkpoint_manager.py
+- [[doctor.py]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/doctor.py
+- [[format_checkpoint_list()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/checkpoint_manager.py
+- [[from_env() should always set enabled=True.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/test_honcho_client_config.py
+- [[from_global_config with no sessionStrategy should match dataclass default.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_client.py
+- [[gateway.run imports dotenv at module level; stub it so tests run without the pac]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_flush_memory_stale_guard.py
+- [[get_memory_dir()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/memory_tool.py
+- [[is_interrupted()]] - code - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[limit exceeded' + 'wait' with no status code → rate_limit.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[main()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[main()_10]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_interrupt_test.py
+- [[main()_11]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_interactive_interrupt.py
+- [[make_slow_response()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_interactive_interrupt.py
+- [[memory_tool()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/memory_tool.py
+- [[memory_tool.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/memory_tool.py
+- [[mgr()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_checkpoint_manager.py
+- [[name()]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/context_compressor.py
+- [[notify_other_tool_call on a task that hasn't read anything is a no-op.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_read_loop_detection.py
+- [[notify_other_tool_call resets consecutive but preserves read_history.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_read_loop_detection.py
+- [[notify_other_tool_call resets search consecutive counter too.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_read_loop_detection.py
+- [[print() through _SafeWriter doesn't crash on broken pipe.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[print_above should clear spinner line and print text.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_subagent_progress.py
+- [[print_above should use self._out, not sys.stdout.         This ensures it works]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_subagent_progress.py
+- [[print_above should write to stdout even when spinner is not running.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_subagent_progress.py
+- [[project()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_subdirectory_hints.py
+- [[prompt is too long' errors must NOT be caught — they need context halving.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/test_ctx_halving_fix.py
+- [[quota' + 'resets at' with no status code → rate_limit.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[recallMode is read from config, host block wins.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_client.py
+- [[remaining()]] - code - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[reset_session_state() must clear ALL session-scoped state.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_session_reset_fix.py
+- [[reset_session_state() must not raise when context_compressor is None.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_session_reset_fix.py
+- [[run_agent.py]] - code - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[run_conversation installs _SafeWriter on stdio.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[run_conversation must not mutate the caller's conversation_history list.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[run_doctor()]] - code - /home/tsukii0607/.hermes/hermes-agent/hermes_cli/doctor.py
+- [[run_interrupt_test.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_interrupt_test.py
+- [[store()_3]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_memory_tool.py
+- [[subdirectory_hints.py]] - code - /home/tsukii0607/.hermes/hermes-agent/agent/subdirectory_hints.py
+- [[test_aiagent_reuses_existing_errors_log_handler()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[test_aiagent_uses_copilot_acp_client()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[test_checkpoint_manager.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_checkpoint_manager.py
+- [[test_clear_all()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_read_loop_detection.py
+- [[test_clear_command_starts_new_session_before_redrawing()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_new_session.py
+- [[test_clear_specific_task()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_read_loop_detection.py
+- [[test_clear_then_reread_no_warning()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_read_loop_detection.py
+- [[test_cli_interrupt_subagent.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_interrupt_subagent.py
+- [[test_cli_new_session.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_new_session.py
+- [[test_client.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/honcho_plugin/test_client.py
+- [[test_compression_boundary.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_compression_boundary.py
+- [[test_compressor_fallback_update.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_compressor_fallback_update.py
+- [[test_compressor_not_present_does_not_crash()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_compressor_fallback_update.py
+- [[test_compressor_updated_on_fallback()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_compressor_fallback_update.py
+- [[test_context_compressor.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_context_compressor.py
+- [[test_ctx_halving_fix.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/test_ctx_halving_fix.py
+- [[test_different_file_resets_consecutive()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_read_loop_detection.py
+- [[test_different_pattern_resets_consecutive()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_read_loop_detection.py
+- [[test_different_region_resets_consecutive()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_read_loop_detection.py
+- [[test_different_task_has_separate_summary()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_read_loop_detection.py
+- [[test_different_task_isolated()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_read_loop_detection.py
+- [[test_different_tasks_isolated()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_read_loop_detection.py
+- [[test_empty_when_no_reads()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_read_loop_detection.py
+- [[test_error_classifier.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[test_fifth_consecutive_read_still_blocked()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_read_loop_detection.py
+- [[test_first_read_has_no_warning()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_read_loop_detection.py
+- [[test_first_search_no_warning()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_read_loop_detection.py
+- [[test_flush_memory_stale_guard.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_flush_memory_stale_guard.py
+- [[test_fourth_consecutive_read_is_blocked()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_read_loop_detection.py
+- [[test_fourth_consecutive_search_is_blocked()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_read_loop_detection.py
+- [[test_history_survives_notify()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_read_loop_detection.py
+- [[test_honcho_client_config.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/test_honcho_client_config.py
+- [[test_inline_reasoning_blocks_fallback()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[test_interactive_interrupt.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_interactive_interrupt.py
+- [[test_is_openai_client_closed_falls_back_to_http_client()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[test_is_openai_client_closed_handles_method_form()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[test_is_openai_client_closed_honors_custom_client_flag()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[test_memory_tool.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_memory_tool.py
+- [[test_multiple_files()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_read_loop_detection.py
+- [[test_new_command_creates_real_fresh_session_and_resets_agent_state()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_new_session.py
+- [[test_new_session_resets_token_counters()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_new_session.py
+- [[test_notify_on_unknown_task_is_safe()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_read_loop_detection.py
+- [[test_other_tool_prevents_block()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_read_loop_detection.py
+- [[test_other_tool_resets_consecutive()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_read_loop_detection.py
+- [[test_other_tool_resets_search_consecutive()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_read_loop_detection.py
+- [[test_pagination_offset_does_not_count_as_repeat()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_read_loop_detection.py
+- [[test_quiet_spinner_allowed_on_real_tty()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[test_quiet_spinner_allowed_with_explicit_print_fn()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[test_quiet_spinner_suppressed_on_non_tty_without_print_fn()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[test_read_between_searches_resets_consecutive()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_read_loop_detection.py
+- [[test_read_loop_detection.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_read_loop_detection.py
+- [[test_real_interrupt_subagent.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_real_interrupt_subagent.py
+- [[test_reset_command_is_alias_for_new_session()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/cli/test_cli_new_session.py
+- [[test_run_agent.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[test_second_consecutive_read_no_warning()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_read_loop_detection.py
+- [[test_second_consecutive_search_no_warning()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_read_loop_detection.py
+- [[test_session_reset_fix.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_session_reset_fix.py
+- [[test_single_file_multiple_regions()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_read_loop_detection.py
+- [[test_single_file_single_region()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_read_loop_detection.py
+- [[test_subagent_progress.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_subagent_progress.py
+- [[test_subdirectory_hints.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_subdirectory_hints.py
+- [[test_summary_unaffected_by_searches()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_read_loop_detection.py
+- [[test_switch_model_context.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_switch_model_context.py
+- [[test_switch_model_preserves_config_context_length()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_switch_model_context.py
+- [[test_switch_model_without_config_context_length()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_switch_model_context.py
+- [[test_third_consecutive_read_has_warning()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_read_loop_detection.py
+- [[test_third_consecutive_search_has_warning()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_read_loop_detection.py
+- [[test_todo_tool.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_todo_tool.py
+- [[test_warning_still_returns_content()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_read_loop_detection.py
+- [[todo_tool()]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/todo_tool.py
+- [[todo_tool.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tools/todo_tool.py
+- [[tool_progress_callback should receive _thinking event         when assistant mes]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_subagent_progress.py
+- [[usage limit' + 'try again' with no status code → rate_limit, not billing.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[usage limit' with no transient signal and no status code → billing.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/agent/test_error_classifier.py
+- [[used()]] - code - /home/tsukii0607/.hermes/hermes-agent/run_agent.py
+- [[valid_tool_names should contain names from loaded tools.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/run_agent/test_run_agent.py
+- [[work_dir()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/tools/test_checkpoint_manager.py
+
+## Live Query (requires Dataview plugin)
+
+```dataview
+TABLE source_file, type FROM #community/Community_2
+SORT file.name ASC
+```
+
+## Connections to other communities
+- 601 edges to [[_COMMUNITY_Community 1]]
+- 97 edges to [[_COMMUNITY_Community 5]]
+- 56 edges to [[_COMMUNITY_Community 3]]
+- 30 edges to [[_COMMUNITY_Community 0]]
+- 30 edges to [[_COMMUNITY_Community 14]]
+- 13 edges to [[_COMMUNITY_Community 10]]
+- 7 edges to [[_COMMUNITY_Community 9]]
+- 2 edges to [[_COMMUNITY_Community 17]]
+- 2 edges to [[_COMMUNITY_Community 93]]
+- 1 edge to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 20]]
+- 1 edge to [[_COMMUNITY_Community 24]]
+- 1 edge to [[_COMMUNITY_Community 233]]
+- 1 edge to [[_COMMUNITY_Community 269]]
+- 1 edge to [[_COMMUNITY_Community 72]]
+- 1 edge to [[_COMMUNITY_Community 184]]
+- 1 edge to [[_COMMUNITY_Community 109]]
+- 1 edge to [[_COMMUNITY_Community 284]]
+- 1 edge to [[_COMMUNITY_Community 193]]
+- 1 edge to [[_COMMUNITY_Community 6]]
+- 1 edge to [[_COMMUNITY_Community 130]]
+- 1 edge to [[_COMMUNITY_Community 131]]
+- 1 edge to [[_COMMUNITY_Community 29]]
+- 1 edge to [[_COMMUNITY_Community 119]]
+
+## Top bridge nodes
+- [[run_agent.py]] - degree 64, connects to 18 communities
+- [[HonchoClientConfig]] - degree 235, connects to 5 communities
+- [[TodoStore]] - degree 327, connects to 3 communities
+- [[FailoverReason]] - degree 334, connects to 2 communities
+- [[CheckpointManager]] - degree 244, connects to 2 communities

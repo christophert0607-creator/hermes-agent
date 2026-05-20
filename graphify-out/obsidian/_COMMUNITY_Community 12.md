@@ -1,0 +1,331 @@
+---
+type: community
+cohesion: 0.01
+members: 300
+---
+
+# Community 12
+
+**Cohesion:** 0.01 - loosely connected
+**Members:** 300 nodes
+
+## Members
+- [[.__init__()_165]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[._add_ack_reaction()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[._allow_group_message()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[._apply_settings()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[._build_event_handler()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[._build_lark_client()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[._build_media_post_payload()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[._build_outbound_payload()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[._build_post_payload()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[._cancel_pending_tasks()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[._check_webhook_rate_limit()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[._clear_webhook_anomaly()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[._connect_webhook()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[._connect_websocket()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[._connect_with_retry()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[._disable_websocket_auto_reconnect()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[._dispatch_inbound_event()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[._download_feishu_image()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[._download_feishu_message_resource()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[._download_feishu_message_resources()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[._download_remote_document()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[._download_remote_image()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[._enqueue_media_event()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[._enqueue_text_event()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[._extract_message_content()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[._extract_text_from_raw_content()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[._feishu_send_with_retry()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[._fetch_message_text()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[._finalize_send_result()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[._flush_media_batch()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[._flush_media_batch_now()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[._flush_text_batch()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[._flush_text_batch_now()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[._get_chat_lock()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[._handle_card_action_event()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[._handle_message_event_data()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[._handle_message_with_guards()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[._handle_reaction_event()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[._handle_webhook_request()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[._hydrate_bot_identity()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[._is_card_action_duplicate()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[._is_duplicate()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[._is_webhook_signature_valid()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[._load_seen_message_ids()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[._make_adapter()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu.py
+- [[._maybe_extract_text_document()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[._media_batch_key()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[._message_mentions_bot()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[._normalize_inbound_text()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[._on_bot_added_to_chat()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[._on_bot_removed_from_chat()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[._on_card_action_trigger()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[._on_message_event()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[._on_message_read_event()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[._on_reaction_event()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[._persist_seen_message_ids()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[._post_mentions_bot()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[._process_inbound_message()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[._record_webhook_anomaly()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[._release_app_lock()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[._reset_batch_buffers()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[._resolve_normalized_message_type()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[._resolve_sender_name_from_api()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[._resolve_sender_profile()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[._response_error_result()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[._schedule_media_batch_flush()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[._schedule_text_batch_flush()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[._send_raw_message()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[._send_uploaded_file_message()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[._should_accept_group_message()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[._should_batch_media_event()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[._stop_webhook_server()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[._text_batch_key()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[._update_approval_card()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[.connect()_19]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[.disconnect()_19]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[.edit_message()_4]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[.format_message()_5]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[.get_chat_info()_19]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[.send()_20]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[.send_animation()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[.send_document()_4]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[.send_exec_approval()_2]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[.send_image()_4]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[.send_image_file()_4]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[.send_typing()_11]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[.send_video()_4]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[.send_voice()_4]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[.test_adapter_declares_websocket_scope()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu.py
+- [[.test_adapter_registers_message_read_noop_handler()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu.py
+- [[.test_adapter_registers_reaction_and_card_handlers_for_websocket()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu.py
+- [[.test_adapter_requirement_helper_exists()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu.py
+- [[.test_dedup_state_persists_across_adapter_restart()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu.py
+- [[.test_default_group_policy_fallback_for_chats_without_explicit_rule()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu.py
+- [[.test_global_admins_bypass_all_group_rules()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu.py
+- [[.test_load_settings_accepts_custom_ws_ping_values()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu.py
+- [[.test_load_settings_accepts_custom_ws_reconnect_values()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu.py
+- [[.test_load_settings_ignores_invalid_ws_ping_values()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu.py
+- [[.test_load_settings_uses_sdk_defaults_for_invalid_ws_reconnect_values()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu.py
+- [[.test_per_group_admin_only_policy_requires_admin()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu.py
+- [[.test_per_group_allowlist_policy_gates_by_sender()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu.py
+- [[.test_per_group_blacklist_policy_blocks_specific_users()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu.py
+- [[.test_per_group_disabled_policy_blocks_all()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu.py
+- [[.test_rate_limit_allows_requests_within_window()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu.py
+- [[.test_rate_limit_blocks_after_exceeding_max()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu.py
+- [[.test_rate_limit_resets_after_window_expires()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu.py
+- [[.test_runtime_ws_overrides_reapply_after_sdk_configure()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu.py
+- [[.test_signature_invalid_rejected()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu.py
+- [[.test_signature_missing_headers_rejected()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu.py
+- [[.test_signature_valid_passes()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu.py
+- [[Create a FeishuAdapter with mocked internals.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu_approval_buttons.py
+- [[Create a mock Feishu card action callback data object.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu_approval_buttons.py
+- [[FeishuAdapter]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[FeishuNormalizedMessage]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[Non-approval card actions should still become synthetic commands.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu_approval_buttons.py
+- [[Provide stubs for lark-oapi  aiohttp.web so the import succeeds.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu_approval_buttons.py
+- [[Test send_exec_approval sends an interactive card.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu_approval_buttons.py
+- [[Test the approval intercept in _handle_card_action_event.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu_approval_buttons.py
+- [[Test the card update after approval resolution.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu_approval_buttons.py
+- [[TestAdapterBehavior]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu.py
+- [[TestAdapterModule]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu.py
+- [[TestFeishuApprovalCallback]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu_approval_buttons.py
+- [[TestFeishuExecApproval]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu_approval_buttons.py
+- [[TestFeishuUpdateApprovalCard]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu_approval_buttons.py
+- [[TestWebhookSecurity]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu.py
+- [[Tests for Feishu interactive card approval buttons.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu_approval_buttons.py
+- [[_attachment_placeholder()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[_build_create_message_body()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[_build_create_message_request()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[_build_file_upload_body()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[_build_file_upload_request()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[_build_get_application_request()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[_build_get_chat_request()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[_build_get_message_request()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[_build_image_upload_body()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[_build_image_upload_request()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[_build_markdown_post_payload()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[_build_media_ref_from_payload()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[_build_message_resource_request()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[_build_reply_message_body()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[_build_reply_message_request()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[_build_update_message_body()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[_build_update_message_request()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[_coerce_int()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[_coerce_required_int()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[_collect_action_labels()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[_collect_card_lines()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[_collect_forward_entries()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[_collect_text_segments()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[_default_image_media_type()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[_derive_remote_filename()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[_display_name_from_cached_path()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[_ensure_feishu_mocks()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu_approval_buttons.py
+- [[_escape_markdown_text()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[_extract_response_field()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[_find_first_text()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[_find_header_title()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[_first_non_empty_text()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[_get_response_header()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[_guess_document_media_type()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[_guess_extension()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[_guess_media_type_from_filename()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[_guess_remote_extension()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[_is_style_enabled()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[_load_feishu_payload()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[_load_settings()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[_log_background_failure()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[_make_adapter()_22]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu_approval_buttons.py
+- [[_make_card_action_data()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu_approval_buttons.py
+- [[_map_chat_type()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[_media_batch_is_compatible()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[_mock_event_dispatcher_builder()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu.py
+- [[_namespace_from_mapping()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[_normalize_feishu_text()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[_normalize_interactive_message()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[_normalize_media_type()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[_normalize_merge_forward_message()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[_normalize_share_chat_message()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[_read_binary_response()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[_render_code_block_element()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[_render_nested_post()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[_render_post_element()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[_render_text_element()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[_reschedule_batch_task()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[_resolve_locale_payload()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[_resolve_media_message_type()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[_resolve_outbound_file_routing()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[_resolve_post_payload()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[_resolve_source_chat_type()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[_response_succeeded()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[_run_official_feishu_ws_client()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[_sanitize_fence_language()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[_strip_markdown_to_plain_text()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[_text_batch_is_compatible()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[_to_boolean()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[_to_post_payload()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[_unique_lines()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[_walk_nodes()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[_wrap_inline_code()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[check_feishu_requirements()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[feishu.py]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[normalize_feishu_message()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[parse_feishu_post_content()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[parse_feishu_post_payload()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/platforms/feishu.py
+- [[test_ack_reaction_events_are_ignored_to_avoid_feedback_loops()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu.py
+- [[test_add_ack_reaction_logs_warning_on_failure()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu.py
+- [[test_add_ack_reaction_uses_ok_emoji()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu.py
+- [[test_already_resolved_drops_silently()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu_approval_buttons.py
+- [[test_always_approval()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu_approval_buttons.py
+- [[test_api_failure_returns_none_without_raising()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu.py
+- [[test_at_all_in_content_accepts_without_explicit_bot_mention()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu.py
+- [[test_at_all_still_requires_policy_gate()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu.py
+- [[test_build_event_handler_registers_reaction_and_card_processors()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu.py
+- [[test_build_post_payload_extracts_title_and_links()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu.py
+- [[test_build_post_payload_keeps_full_markdown_text()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu.py
+- [[test_build_post_payload_wraps_markdown_in_md_tag()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu.py
+- [[test_connect_acquires_scoped_lock_and_disconnect_releases_it()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu.py
+- [[test_connect_rejects_existing_app_lock()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu.py
+- [[test_connect_retries_transient_startup_failure()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu.py
+- [[test_connect_webhook_mode_starts_local_server()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu.py
+- [[test_deny_button()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu_approval_buttons.py
+- [[test_duplicate_within_ttl_is_rejected()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu.py
+- [[test_edit_message_falls_back_to_text_when_post_update_is_rejected()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu.py
+- [[test_edit_message_updates_existing_feishu_message()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu.py
+- [[test_expired_cache_triggers_new_api_call()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu.py
+- [[test_expired_entry_is_not_considered_duplicate()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu.py
+- [[test_extract_audio_message_downloads_and_caches()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu.py
+- [[test_extract_file_message_downloads_and_caches()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu.py
+- [[test_extract_image_message_downloads_and_caches()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu.py
+- [[test_extract_interactive_message_as_text_summary()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu.py
+- [[test_extract_media_message_with_image_mime_becomes_photo()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu.py
+- [[test_extract_media_message_with_video_mime_becomes_video()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu.py
+- [[test_extract_merge_forward_message_as_text_summary()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu.py
+- [[test_extract_post_message_as_text()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu.py
+- [[test_extract_post_message_downloads_embedded_resources()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu.py
+- [[test_extract_post_message_uses_first_available_language_block()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu.py
+- [[test_extract_post_message_with_rich_elements_does_not_drop_content()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu.py
+- [[test_extract_share_chat_message_as_text_summary()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu.py
+- [[test_extract_text_file_injects_content()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu.py
+- [[test_extract_text_from_raw_content_uses_relation_message_fallbacks()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu.py
+- [[test_extract_text_message_starting_with_slash_becomes_command()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu.py
+- [[test_feishu.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu.py
+- [[test_feishu_approval_buttons.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu_approval_buttons.py
+- [[test_feishu_config_loaded_from_env()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu.py
+- [[test_feishu_home_channel_loaded()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu.py
+- [[test_feishu_in_connected_platforms()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu.py
+- [[test_fetches_and_caches_name_from_api()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu.py
+- [[test_get_chat_info_uses_real_feishu_chat_api()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu.py
+- [[test_group_message_allowlist_and_mention_both_required()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu.py
+- [[test_group_message_matches_bot_name_when_only_name_available()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu.py
+- [[test_group_message_matches_bot_open_id_when_configured()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu.py
+- [[test_group_message_requires_mentions_even_when_policy_open()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu.py
+- [[test_group_message_with_other_user_mention_is_rejected_when_bot_identity_unknown()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu.py
+- [[test_group_post_message_uses_parsed_mentions_when_sdk_mentions_missing()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu.py
+- [[test_load_backward_compat_list_format()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu.py
+- [[test_media_batch_merges_rapid_photo_messages()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu.py
+- [[test_message_event_submits_to_adapter_loop()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu.py
+- [[test_multiple_approvals_get_unique_ids()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu_approval_buttons.py
+- [[test_non_approval_actions_route_normally()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu_approval_buttons.py
+- [[test_normalize_inbound_text_strips_feishu_mentions()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu.py
+- [[test_not_connected()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu_approval_buttons.py
+- [[test_persist_saves_timestamps_as_dict()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu.py
+- [[test_process_inbound_group_message_keeps_group_type_when_chat_lookup_falls_back()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu.py
+- [[test_process_inbound_message_fetches_reply_to_text()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu.py
+- [[test_process_inbound_message_uses_event_sender_identity_only()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu.py
+- [[test_resolves_approval_on_click()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu_approval_buttons.py
+- [[test_returns_cached_name_within_ttl()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu.py
+- [[test_returns_none_when_client_is_none()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu.py
+- [[test_send_animation_degrades_to_document_send()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu.py
+- [[test_send_document_reply_uses_thread_flag()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu.py
+- [[test_send_document_uploads_file_and_sends_file_message()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu.py
+- [[test_send_document_with_caption_uses_single_post_message()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu.py
+- [[test_send_does_not_retry_deterministic_api_failure()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu.py
+- [[test_send_falls_back_to_text_when_post_payload_is_rejected()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu.py
+- [[test_send_falls_back_to_text_when_post_response_is_unsuccessful()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu.py
+- [[test_send_image_downloads_then_uses_native_image_send()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu.py
+- [[test_send_image_file_uploads_image_and_sends_image_message()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu.py
+- [[test_send_image_file_with_caption_uses_single_post_message()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu.py
+- [[test_send_replies_in_thread_when_thread_metadata_present()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu.py
+- [[test_send_retries_transient_failure()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu.py
+- [[test_send_uses_post_for_advanced_markdown_lines()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu.py
+- [[test_send_uses_post_for_inline_markdown()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu.py
+- [[test_send_video_uploads_file_and_sends_media_message()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu.py
+- [[test_send_voice_uploads_opus_and_sends_audio_message()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu.py
+- [[test_sends_interactive_card()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu_approval_buttons.py
+- [[test_session_approval()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu_approval_buttons.py
+- [[test_skips_update_when_no_message_id()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu_approval_buttons.py
+- [[test_skips_update_when_not_connected()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu_approval_buttons.py
+- [[test_stores_approval_state()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu_approval_buttons.py
+- [[test_swallows_update_errors()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu_approval_buttons.py
+- [[test_text_batch_flushes_when_message_count_limit_is_hit()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu.py
+- [[test_text_batch_merges_rapid_messages_into_single_event()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu.py
+- [[test_truncates_long_command()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu_approval_buttons.py
+- [[test_updates_card_on_approve()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu_approval_buttons.py
+- [[test_updates_card_on_deny()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu_approval_buttons.py
+- [[test_webhook_request_rejects_bad_signature()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu.py
+- [[test_webhook_request_rejects_invalid_json()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu.py
+- [[test_webhook_request_rejects_oversized_body()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu.py
+- [[test_webhook_request_uses_same_message_dispatch_path()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu.py
+- [[test_webhook_url_verification_challenge_passes_without_signature()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_feishu.py
+
+## Live Query (requires Dataview plugin)
+
+```dataview
+TABLE source_file, type FROM #community/Community_12
+SORT file.name ASC
+```
+
+## Connections to other communities
+- 176 edges to [[_COMMUNITY_Community 0]]
+- 103 edges to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 9]]
+
+## Top bridge nodes
+- [[FeishuAdapter]] - degree 274, connects to 2 communities
+- [[feishu.py]] - degree 82, connects to 2 communities
+- [[test_feishu.py]] - degree 92, connects to 1 community
+- [[TestAdapterModule]] - degree 17, connects to 1 community
+- [[TestWebhookSecurity]] - degree 16, connects to 1 community

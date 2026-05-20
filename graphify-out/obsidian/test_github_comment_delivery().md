@@ -1,0 +1,19 @@
+---
+source_file: "/home/tsukii0607/.hermes/hermes-agent/tests/gateway/test_webhook_integration.py"
+type: "code"
+community: "Community 381"
+location: "L274"
+tags:
+  - graphify/code
+  - graphify/INFERRED
+  - community/Community_381
+---
+
+# test_github_comment_delivery()
+
+## Connections
+- [[_create_app()_3]] - `calls` [INFERRED]
+- [[_make_adapter()_26]] - `calls` [INFERRED]
+- [[test_webhook_integration.py]] - `contains` [EXTRACTED]
+
+#graphify/code #graphify/INFERRED #community/Community_381

@@ -1,0 +1,267 @@
+---
+type: community
+cohesion: 0.02
+members: 232
+---
+
+# Community 15
+
+**Cohesion:** 0.02 - loosely connected
+**Members:** 232 nodes
+
+## Members
+- [[.__init__()_129]] - code - /home/tsukii0607/.hermes/hermes-agent/acp_adapter/server.py
+- [[.__init__()_130]] - code - /home/tsukii0607/.hermes/hermes-agent/acp_adapter/session.py
+- [[._cmd_compact()]] - code - /home/tsukii0607/.hermes/hermes-agent/acp_adapter/server.py
+- [[._cmd_context()]] - code - /home/tsukii0607/.hermes/hermes-agent/acp_adapter/server.py
+- [[._cmd_help()]] - code - /home/tsukii0607/.hermes/hermes-agent/acp_adapter/server.py
+- [[._cmd_model()]] - code - /home/tsukii0607/.hermes/hermes-agent/acp_adapter/server.py
+- [[._cmd_reset()]] - code - /home/tsukii0607/.hermes/hermes-agent/acp_adapter/server.py
+- [[._cmd_tools()]] - code - /home/tsukii0607/.hermes/hermes-agent/acp_adapter/server.py
+- [[._cmd_version()]] - code - /home/tsukii0607/.hermes/hermes-agent/acp_adapter/server.py
+- [[._delete_persisted()]] - code - /home/tsukii0607/.hermes/hermes-agent/acp_adapter/session.py
+- [[._get_db()]] - code - /home/tsukii0607/.hermes/hermes-agent/acp_adapter/session.py
+- [[._handle_slash_command()]] - code - /home/tsukii0607/.hermes/hermes-agent/acp_adapter/server.py
+- [[._make_agent()_7]] - code - /home/tsukii0607/.hermes/hermes-agent/acp_adapter/session.py
+- [[._make_state()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_server.py
+- [[._persist()]] - code - /home/tsukii0607/.hermes/hermes-agent/acp_adapter/session.py
+- [[._register_session_mcp_servers()]] - code - /home/tsukii0607/.hermes/hermes-agent/acp_adapter/server.py
+- [[._restore()]] - code - /home/tsukii0607/.hermes/hermes-agent/acp_adapter/session.py
+- [[._schedule_available_commands_update()]] - code - /home/tsukii0607/.hermes/hermes-agent/acp_adapter/server.py
+- [[._send_available_commands_update()]] - code - /home/tsukii0607/.hermes/hermes-agent/acp_adapter/server.py
+- [[.authenticate()]] - code - /home/tsukii0607/.hermes/hermes-agent/acp_adapter/server.py
+- [[.cancel()]] - code - /home/tsukii0607/.hermes/hermes-agent/acp_adapter/server.py
+- [[.cleanup()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/acp_adapter/session.py
+- [[.create_session()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/acp_adapter/session.py
+- [[.fork_session()]] - code - /home/tsukii0607/.hermes/hermes-agent/acp_adapter/server.py
+- [[.fork_session()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/acp_adapter/session.py
+- [[.get_session()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/acp_adapter/session.py
+- [[.initialize()_2]] - code - /home/tsukii0607/.hermes/hermes-agent/acp_adapter/server.py
+- [[.list_sessions()]] - code - /home/tsukii0607/.hermes/hermes-agent/acp_adapter/server.py
+- [[.list_sessions()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/acp_adapter/session.py
+- [[.load_session()]] - code - /home/tsukii0607/.hermes/hermes-agent/acp_adapter/server.py
+- [[.new_session()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/acp_adapter/server.py
+- [[.on_connect()]] - code - /home/tsukii0607/.hermes/hermes-agent/acp_adapter/server.py
+- [[.prompt()]] - code - /home/tsukii0607/.hermes/hermes-agent/acp_adapter/server.py
+- [[.remove_session()]] - code - /home/tsukii0607/.hermes/hermes-agent/acp_adapter/session.py
+- [[.resume_session()]] - code - /home/tsukii0607/.hermes/hermes-agent/acp_adapter/server.py
+- [[.save_session()]] - code - /home/tsukii0607/.hermes/hermes-agent/acp_adapter/session.py
+- [[.set_config_option()]] - code - /home/tsukii0607/.hermes/hermes-agent/acp_adapter/server.py
+- [[.set_session_mode()]] - code - /home/tsukii0607/.hermes/hermes-agent/acp_adapter/server.py
+- [[.set_session_model()]] - code - /home/tsukii0607/.hermes/hermes-agent/acp_adapter/server.py
+- [[.test_acp_agents_route_human_output_to_stderr()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_session.py
+- [[.test_cleanup_clears_all()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_session.py
+- [[.test_cleanup_removes_all_from_db()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_session.py
+- [[.test_compact_compresses_context()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_server.py
+- [[.test_context_empty()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_server.py
+- [[.test_context_with_messages()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_server.py
+- [[.test_create_session_registers_task_cwd()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_session.py
+- [[.test_create_session_returns_state()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_session.py
+- [[.test_create_session_writes_to_db()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_session.py
+- [[.test_fork_nonexistent_returns_none()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_session.py
+- [[.test_fork_restores_source_from_db()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_session.py
+- [[.test_fork_session_deep_copies_history()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_session.py
+- [[.test_fork_session_has_new_id()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_session.py
+- [[.test_get_nonexistent_session_returns_none()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_session.py
+- [[.test_get_session()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_session.py
+- [[.test_get_session_restores_from_db()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_session.py
+- [[.test_help_lists_commands()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_server.py
+- [[.test_list_sessions_empty()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_session.py
+- [[.test_list_sessions_includes_db_only()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_session.py
+- [[.test_list_sessions_returns_created()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_session.py
+- [[.test_model_shows_current()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_server.py
+- [[.test_model_switch_uses_requested_provider()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_server.py
+- [[.test_on_connect_stores_client()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_server.py
+- [[.test_only_restores_acp_sessions()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_session.py
+- [[.test_remove_session()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_session.py
+- [[.test_remove_session_deletes_from_db()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_session.py
+- [[.test_reset_clears_history()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_server.py
+- [[.test_restore_preserves_persisted_provider_snapshot()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_session.py
+- [[.test_save_session_updates_db()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_session.py
+- [[.test_session_ids_are_unique()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_session.py
+- [[.test_sessions_searchable_via_fts()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_session.py
+- [[.test_tool_calls_persisted()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_session.py
+- [[.test_unknown_command_returns_none()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_server.py
+- [[.test_update_cwd_restores_from_db()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_session.py
+- [[.test_version()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_server.py
+- [[.update_cwd()]] - code - /home/tsukii0607/.hermes/hermes-agent/acp_adapter/session.py
+- [[ACP Agent implementation wrapping Hermes AIAgent.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/acp_adapter/server.py
+- [[ACP agent server — exposes Hermes Agent via the Agent Client Protocol.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/acp_adapter/server.py
+- [[ACP agents must keep stdout clean for JSON-RPC stdio transport.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_session.py
+- [[ACP sessions stored in SessionDB are searchable via FTS5.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_session.py
+- [[ACP should map top-level token fields into PromptResponse.usage.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_server.py
+- [[Accept ACP config option updates even when Hermes has no typed ACP config surfac]] - rationale - /home/tsukii0607/.hermes/hermes-agent/acp_adapter/server.py
+- [[Advertise supported slash commands to the connected ACP client.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/acp_adapter/server.py
+- [[After MCP registration, agent.tools and valid_tool_names are refreshed.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_server.py
+- [[After a prompt, session history should be updated.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_server.py
+- [[CLI entry point for the hermes-agent ACP adapter.  Loads environment variables f]] - rationale - /home/tsukii0607/.hermes/hermes-agent/acp_adapter/entry.py
+- [[Dispatch a slash command and return the response text.          Returns ``None``]] - rationale - /home/tsukii0607/.hermes/hermes-agent/acp_adapter/server.py
+- [[End-to-end tests for ACP MCP server registration and tool-result reporting.  Exe]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_mcp_e2e.py
+- [[Entry point load env, configure logging, run the ACP agent.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/acp_adapter/entry.py
+- [[Extract plain text from ACP content blocks.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/acp_adapter/server.py
+- [[Forking a session that is only in DB should work.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_session.py
+- [[Full flow session with MCP servers → prompt with tool calls → ACP events.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_mcp_e2e.py
+- [[HermesACPAgent]] - code - /home/tsukii0607/.hermes/hermes-agent/acp_adapter/server.py
+- [[HermesACPAgent backed by a mock session manager.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_server.py
+- [[If cancel is called during prompt, stop_reason should be 'cancelled'.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_server.py
+- [[If register_mcp_servers raises, warning is logged but no crash.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_server.py
+- [[Load .env from HERMES_HOME (default ``~.hermes``).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/acp_adapter/entry.py
+- [[McpServerHttp servers are converted correctly.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_server.py
+- [[McpServerStdio servers are converted and passed to register_mcp_servers.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_server.py
+- [[Messages with tool_calls should round-trip through the DB.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_session.py
+- [[No-op when mcp_servers is None or empty.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_server.py
+- [[Persist the editor-requested mode so ACP clients do not fail on mode switches.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/acp_adapter/server.py
+- [[Prompt → agent fires callbacks → ACP ToolCallStart + ToolCallUpdate events.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_mcp_e2e.py
+- [[Register ACP-provided MCP servers and refresh the agent tool surface.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/acp_adapter/server.py
+- [[Restored ACP sessions should keep their original runtime provider.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_session.py
+- [[Route all logging to stderr so stdout stays clean for ACP stdio.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/acp_adapter/entry.py
+- [[Run Hermes on the user's prompt and stream events back to the editor.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/acp_adapter/server.py
+- [[Send the command advertisement after the session response is queued.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/acp_adapter/server.py
+- [[Server name 'ai.exaexa' should not crash — tools get sanitized names.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_mcp_e2e.py
+- [[SessionManager]] - code - /home/tsukii0607/.hermes/hermes-agent/acp_adapter/session.py
+- [[SessionManager with a mock agent factory (avoids needing API keys).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_session.py
+- [[SessionManager with a mock agent factory.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_server.py
+- [[SessionState]] - code - /home/tsukii0607/.hermes/hermes-agent/acp_adapter/session.py
+- [[Sessions only in DB (not in memory) appear in list_sessions.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_session.py
+- [[Simulate process restart create session, drop from memory, get again.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_session.py
+- [[Slash commands should be handled without calling the LLM.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_server.py
+- [[Store the client connection for sending session updates.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/acp_adapter/server.py
+- [[Switch the model for a session (called by ACP protocol).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/acp_adapter/server.py
+- [[Test slash command dispatch in the ACP adapter.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_server.py
+- [[TestAuthenticate]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_server.py
+- [[TestCreateSession]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_session.py
+- [[TestForkSession]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_session.py
+- [[TestInitialize]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_server.py
+- [[TestListAndCleanup]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_session.py
+- [[TestListAndFork]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_server.py
+- [[TestMcpRegistrationE2E]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_mcp_e2e.py
+- [[TestMcpSanitizationE2E]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_mcp_e2e.py
+- [[TestOnConnect]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_server.py
+- [[TestPersistence_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_session.py
+- [[TestPrompt]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_server.py
+- [[TestRegisterSessionMcpServers]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_server.py
+- [[TestSessionConfiguration]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_server.py
+- [[TestSessionLifecycleMcpE2E]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_mcp_e2e.py
+- [[TestSessionOps]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_server.py
+- [[TestSlashCommands]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_server.py
+- [[Tests for ACP MCP server registration in session lifecycle.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_server.py
+- [[Tests for acp_adapter.server — HermesACPAgent ACP server.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_server.py
+- [[The ToolCallUpdate's toolCallId must match the ToolCallStart's.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_mcp_e2e.py
+- [[The final response should be sent as an AgentMessageChunk.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_server.py
+- [[The prompt method should call run_conversation on the agent.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_server.py
+- [[Unknown commands should be sent to the LLM, not intercepted.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_server.py
+- [[Verify MCP servers are registered on all session lifecycle methods.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_mcp_e2e.py
+- [[Verify server names with special chars work end-to-end.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_mcp_e2e.py
+- [[Verify that sessions are persisted to SessionDB and can be restored.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_session.py
+- [[Verify the JSON wire format uses correct aliases so ACP clients see the right ke]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_server.py
+- [[_acp_stderr_print()]] - code - /home/tsukii0607/.hermes/hermes-agent/acp_adapter/session.py
+- [[_available_commands()]] - code - /home/tsukii0607/.hermes/hermes-agent/acp_adapter/server.py
+- [[_clear_task_cwd()]] - code - /home/tsukii0607/.hermes/hermes-agent/acp_adapter/session.py
+- [[_extract_text()]] - code - /home/tsukii0607/.hermes/hermes-agent/acp_adapter/server.py
+- [[_format_migration_transcript()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/session.py
+- [[_hash_chat_id()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/session.py
+- [[_hash_id()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/session.py
+- [[_hash_sender_id()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/session.py
+- [[_load_env()]] - code - /home/tsukii0607/.hermes/hermes-agent/acp_adapter/entry.py
+- [[_normalize_card()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/session.py
+- [[_register_task_cwd()]] - code - /home/tsukii0607/.hermes/hermes-agent/acp_adapter/session.py
+- [[_setup_logging()]] - code - /home/tsukii0607/.hermes/hermes-agent/acp_adapter/entry.py
+- [[`model providermodel` should rebuild the ACP agent on that provider.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_server.py
+- [[acp_agent()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_mcp_e2e.py
+- [[agent()_3]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_server.py
+- [[build_session_context()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/session.py
+- [[build_session_context_prompt()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/session.py
+- [[description()]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/session.py
+- [[entry.py]] - code - /home/tsukii0607/.hermes/hermes-agent/acp_adapter/entry.py
+- [[fork_session passes mcp_servers to _register_session_mcp_servers.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_server.py
+- [[fork_session registers MCP servers on the new forked session.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_mcp_e2e.py
+- [[from_dict()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/session.py
+- [[get_session should not restore non-ACP sessions from DB.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_session.py
+- [[honcho()]] - code - /home/tsukii0607/.hermes/hermes-agent/plugins/memory/honcho/session.py
+- [[load_session passes mcp_servers to _register_session_mcp_servers.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_server.py
+- [[load_session re-registers MCP servers (spec says agents may not retain them).]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_mcp_e2e.py
+- [[main()_25]] - code - /home/tsukii0607/.hermes/hermes-agent/acp_adapter/entry.py
+- [[manager()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_session.py
+- [[mock_manager()_1]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_mcp_e2e.py
+- [[mock_manager()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_server.py
+- [[new_session passes mcp_servers to _register_session_mcp_servers.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_server.py
+- [[new_session with mcpServers converts them to Hermes config and registers.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_mcp_e2e.py
+- [[resume_session passes mcp_servers to _register_session_mcp_servers.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_server.py
+- [[resume_session re-registers MCP servers.]] - rationale - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_mcp_e2e.py
+- [[server.py]] - code - /home/tsukii0607/.hermes/hermes-agent/acp_adapter/server.py
+- [[session.py]] - code - /home/tsukii0607/.hermes/hermes-agent/gateway/session.py
+- [[test_authenticate_with_provider_configured()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_server.py
+- [[test_authenticate_without_provider()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_server.py
+- [[test_available_commands_include_help()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_server.py
+- [[test_cancel_nonexistent_session_is_noop()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_server.py
+- [[test_cancel_sets_event()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_server.py
+- [[test_fork_session()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_server.py
+- [[test_fork_session_calls_register()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_server.py
+- [[test_fork_session_registers_mcp()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_mcp_e2e.py
+- [[test_fork_session_schedules_available_commands_update()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_server.py
+- [[test_initialize_capabilities_wire_format()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_server.py
+- [[test_initialize_returns_agent_info()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_server.py
+- [[test_initialize_returns_capabilities()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_server.py
+- [[test_initialize_returns_correct_protocol_version()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_server.py
+- [[test_list_sessions()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_server.py
+- [[test_load_session_calls_register()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_server.py
+- [[test_load_session_not_found_returns_none()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_server.py
+- [[test_load_session_registers_mcp()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_mcp_e2e.py
+- [[test_load_session_returns_response()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_server.py
+- [[test_load_session_schedules_available_commands_update()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_server.py
+- [[test_mcp_e2e.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_mcp_e2e.py
+- [[test_new_session_calls_register()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_server.py
+- [[test_new_session_creates_session()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_server.py
+- [[test_new_session_schedules_available_commands_update()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_server.py
+- [[test_noop_when_no_servers()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_server.py
+- [[test_prompt_cancelled_returns_cancelled_stop_reason()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_server.py
+- [[test_prompt_populates_usage_from_top_level_run_conversation_fields()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_server.py
+- [[test_prompt_returns_end_turn_for_empty_message()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_server.py
+- [[test_prompt_returns_refusal_for_unknown_session()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_server.py
+- [[test_prompt_runs_agent()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_server.py
+- [[test_prompt_sends_final_message_update()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_server.py
+- [[test_prompt_tool_results_paired_by_call_id()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_mcp_e2e.py
+- [[test_prompt_updates_history()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_server.py
+- [[test_prompt_with_tool_calls_emits_acp_events()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_mcp_e2e.py
+- [[test_refreshes_agent_tool_surface()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_server.py
+- [[test_register_failure_logs_warning()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_server.py
+- [[test_registers_http_servers()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_server.py
+- [[test_registers_stdio_servers()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_server.py
+- [[test_resume_session_calls_register()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_server.py
+- [[test_resume_session_creates_new_if_missing()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_server.py
+- [[test_resume_session_registers_mcp()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_mcp_e2e.py
+- [[test_resume_session_returns_response()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_server.py
+- [[test_resume_session_schedules_available_commands_update()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_server.py
+- [[test_router_accepts_stable_session_config_methods()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_server.py
+- [[test_router_accepts_unstable_model_switch_when_enabled()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_server.py
+- [[test_send_available_commands_update()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_server.py
+- [[test_server.py]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_server.py
+- [[test_session_with_mcp_servers_registers_tools()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_mcp_e2e.py
+- [[test_set_config_option_returns_response()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_server.py
+- [[test_set_session_mode_returns_response()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_server.py
+- [[test_slash_command_intercepted_in_prompt()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_server.py
+- [[test_slashed_server_name_registers_cleanly()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_mcp_e2e.py
+- [[test_unknown_slash_falls_through_to_llm()]] - code - /home/tsukii0607/.hermes/hermes-agent/tests/acp/test_server.py
+
+## Live Query (requires Dataview plugin)
+
+```dataview
+TABLE source_file, type FROM #community/Community_15
+SORT file.name ASC
+```
+
+## Connections to other communities
+- 72 edges to [[_COMMUNITY_Community 1]]
+- 18 edges to [[_COMMUNITY_Community 0]]
+- 5 edges to [[_COMMUNITY_Community 3]]
+- 2 edges to [[_COMMUNITY_Community 9]]
+- 2 edges to [[_COMMUNITY_Community 17]]
+- 1 edge to [[_COMMUNITY_Community 29]]
+- 1 edge to [[_COMMUNITY_Community 5]]
+
+## Top bridge nodes
+- [[session.py]] - degree 28, connects to 6 communities
+- [[SessionManager]] - degree 92, connects to 2 communities
+- [[SessionState]] - degree 35, connects to 2 communities
+- [[TestPersistence_1]] - degree 18, connects to 2 communities
+- [[TestCreateSession]] - degree 9, connects to 2 communities
